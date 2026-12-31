@@ -517,7 +517,7 @@ function renderSteps(){
   STEPS.forEach(function(s,k){
     var b=document.createElement("button");b.textContent=s.name;
     if(k===st.step)b.className="on";
-    b.onclick=function(){st.step=k;render()};
+    b.onclick=function(){st.step=k;st.run++;stopAll();render()};   /* switching step cancels any recording */
     $("steps").appendChild(b);
   });
 }
@@ -531,14 +531,14 @@ function renderActions(keep){
   }else if(id==="text"||id==="blind"){
     btn("🎧 Shadowing junto (fones)","main",function(){along()});
     btn("🎙 Ouvir e repetir (2x)","sec",function(){rounds(true)});
-    btn("▶ Só ouvir","sec",function(){speak()});
+    btn("▶ Só ouvir","sec",function(){releaseMic();speak()});
     btn("▶ Só minha voz","sec",function(){playMine(1)},!has2);
     btn("◎ Ambas juntas","sec",function(){together(1)},!has2);
     btn("🎯 Teste de clareza","sec",function(){evalStart()});
   }else{
     btn("🎧 Shadowing junto (fones)","main",function(){along()});
     btn("🎙 Ouvir e repetir (2x)","sec",function(){rounds(true)});
-    btn("▶ Só o original","sec",function(){speak()});
+    btn("▶ Só o original","sec",function(){releaseMic();speak()});
     btn("▶ Só minha voz (1ª)","sec",function(){playMine(0)},!has1);
     btn("▶ Só minha voz (2ª)","sec",function(){playMine(1)},!has2);
     btn("⇄ Uma depois da outra","sec",function(){compareSeq(1)},!has2);
@@ -721,11 +721,24 @@ function count(){
   $("reps").textContent=st.reps;$("done").textContent=Object.keys(st.done).length;
 }
 var curStream=null,mine=null,mineSrc=null;
-function stopStream(){if(curStream){curStream.getTracks().forEach(function(t){t.stop()});curStream=null}}
-function stopAll(){SAYTOK++;
+function stopStream(){if(curStream){curStream.getTracks().forEach(function(t){try{t.stop()}catch(e){}});curStream=null}}
+/* The microphone is only open while a recording is running. releaseMic() closes everything at once: the stream tracks,
+   the MediaRecorders and the speech recognizer. (An open stream keeps iPhones in the quiet "call" volume.) */
+var MICTOK=0,ACTIVE_SR=[],ACTIVE_REC=[];
+function trackRec(r){ACTIVE_REC=ACTIVE_REC.filter(function(x){return x.state!=="inactive"});ACTIVE_REC.push(r);return r}
+function releaseMic(){
+  MICTOK++;
+  ACTIVE_SR.slice().forEach(function(r){try{if(r.abort)r.abort();else if(r.stop)r.stop()}catch(e){}});ACTIVE_SR.length=0;
+  ACTIVE_REC.slice().forEach(function(r){try{if(r.state!=="inactive")r.stop()}catch(e){}});ACTIVE_REC.length=0;
+  stopStream();
+}
+document.addEventListener("visibilitychange",function(){if(document.hidden)releaseMic()});
+window.addEventListener("pagehide",releaseMic);
+function stopAll(keepMic){SAYTOK++;
   if(window.speechSynthesis)speechSynthesis.cancel();
   if(cur)cur.pause();if(mine)mine.pause();
   if(mineSrc){try{mineSrc.stop()}catch(e){}mineSrc=null}
+  if(!keepMic)releaseMic();   /* leaving, cancelling or switching tab always closes the microphone */
   syncGain();   /* switching tabs never leaves the gain at zero: it is set again from the volume controls */
 }
 function getCtx(){return ensureAudio()}
@@ -764,50 +777,53 @@ function rounds(record){
   }
   function recordPhase(idx,ms){
     if(my!==st.run)return;
-    var rec=null,chunks=[];
-    if(curStream){
-      try{
-        var opt={audioBitsPerSecond:128000};
-        if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opt.mimeType="audio/webm;codecs=opus";
-        rec=new MediaRecorder(curStream,opt);
-        rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
-        rec.onstop=function(){
-          if(my===st.run&&chunks.length){
-            var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});
-            st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true);
-          }
-        };
-        rec.start();
-      }catch(e){rec=null}
-    }
-    var left=Math.round(ms/1000),done=false,iv=null;
-    function end(){
-      if(done)return;done=true;clearInterval(iv);
-      if(my!==st.run)return;
-      $("wave").classList.remove("turn");
-      if(rec&&rec.state!=="inactive"){try{rec.stop()}catch(e){}}
-      if(!rec)renderActions(true);
-      setTimeout(listenPhase,rec?400:200);
-    }
-    var b=document.createElement("button");b.className="sec";b.textContent="✓ Terminei";b.onclick=end;$("actions").appendChild(b);
-    setMsg("Sua vez! Repita agora. ("+left+"s)",true);
-    iv=setInterval(function(){
-      if(my!==st.run){clearInterval(iv);return}
-      left--;
-      if(left<=0){end();return}
+    /* the example audio has ended: only now is the microphone opened, and it is closed again as soon as the recording stops */
+    getMic(function(ok){
+      if(my!==st.run){releaseMic();return}
+      var rec=null,chunks=[];
+      if(ok&&curStream){
+        try{
+          var opt={audioBitsPerSecond:128000};
+          if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opt.mimeType="audio/webm;codecs=opus";
+          rec=trackRec(new MediaRecorder(curStream,opt));
+          rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+          rec.onstop=function(){
+            if(my===st.run&&chunks.length){
+              var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});
+              st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true);
+            }
+          };
+          rec.onerror=function(){releaseMic()};
+          rec.start();
+        }catch(e){rec=null;releaseMic()}
+      }
+      if(!rec){
+        $("wave").classList.remove("turn");record=false;releaseMic();
+        setMsg("Sem acesso ao microfone. Faremos só o shadowing.");renderActions(true);setTimeout(listenPhase,400);return;
+      }
+      var left=Math.round(ms/1000),done=false,iv=null;
+      function end(){
+        if(done)return;done=true;clearInterval(iv);
+        $("wave").classList.remove("turn");
+        if(rec.state!=="inactive"){try{rec.stop()}catch(e){}}
+        releaseMic();   /* recording stopped (finished, cancelled or failed): microphone closed right away */
+        if(my!==st.run)return;
+        setTimeout(listenPhase,400);
+      }
+      var b=document.createElement("button");b.className="sec";b.textContent="✓ Terminei";b.onclick=end;$("actions").appendChild(b);
       setMsg("Sua vez! Repita agora. ("+left+"s)",true);
-    },1000);
+      iv=setInterval(function(){
+        if(my!==st.run){end();return}
+        left--;
+        if(left<=0){end();return}
+        setMsg("Sua vez! Repita agora. ("+left+"s)",true);
+      },1000);
+    });
   }
+  releaseMic();   /* starts closed: nothing records while the example plays */
   if(!record){listenPhase();return}
-  if(!navigator.mediaDevices||!window.MediaRecorder){setMsg("Gravação não disponível neste navegador. Faremos só o shadowing.");record=false;listenPhase();return}
-  if(curStream&&curStream.getTracks().some(function(t){return t.readyState==="live"})){listenPhase();return}
-  navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){
-    curStream=s;
-    if(my!==st.run)return;
-    listenPhase();
-  }).catch(function(err){
-    setMsg("Sem acesso ao microfone ("+((err&&err.name)||"erro")+"). Este ambiente pode bloquear o microfone; baixe o app e abra no Chrome para gravar. Faremos só o shadowing.");record=false;listenPhase();
-  });
+  if(!navigator.mediaDevices||!window.MediaRecorder){setMsg("Gravação não disponível neste navegador. Faremos só o shadowing.");record=false}
+  listenPhase();
 }
 function measureClip(blob,idx){
   try{
@@ -835,35 +851,41 @@ function mineAudio(i){
 function getMic(cb){
   if(curStream&&curStream.getTracks().some(function(t){return t.readyState==="live"})){cb(true);return}
   if(!navigator.mediaDevices||!window.MediaRecorder){setMsg(window.isSecureContext===false?"O microfone só funciona em https ou em localhost. Abra http://localhost:8000/svo.html ou use um endereço https.":"Gravação não disponível neste navegador.");cb(false);return}
-  navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){curStream=s;cb(true)}).catch(function(err){setMsg("Sem acesso ao microfone ("+((err&&err.name)||"erro")+"). Use o teste de voz nos Ajustes.");cb(false)});
+  var tok=MICTOK;
+  navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){
+    if(tok!==MICTOK){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});return}   /* the person left while the permission prompt was open */
+    curStream=s;cb(true);
+  }).catch(function(err){stopStream();setMsg("Sem acesso ao microfone ("+((err&&err.name)||"erro")+"). Use o teste de voz nos Ajustes.");cb(false)});
 }
 /* Real shadowing: the microphone is already recording while the original plays, so the learner speaks along with it. */
 function along(){
   var my=++st.run,n=2,r=0;
+  releaseMic();
   st.urls.forEach(function(u){if(u)URL.revokeObjectURL(u)});st.urls=[null,null];st.boost=[1,1];st.buf=[null,null];st.onset=[0,0];
   renderActions(true);
   setMsg("Use fones de ouvido, para o microfone não captar o áudio original. Fale junto, quase ao mesmo tempo.",true);
   getMic(function(ok){
-    if(!ok||my!==st.run)return;
+    if(!ok||my!==st.run){releaseMic();return}
     setTimeout(round,1200);
     function round(){
-      if(my!==st.run)return;
-      if(r>=n){renderActions(true);setMsg("Pronto! Toque em “Ambas juntas” para comparar.",true);return}
+      if(my!==st.run){releaseMic();return}
+      if(r>=n){releaseMic();renderActions(true);setMsg("Pronto! Toque em “Ambas juntas” para comparar.",true);return}
       r++;var idx=r-1,rec=null,chunks=[];
       try{
         var opt={audioBitsPerSecond:128000};
         if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opt.mimeType="audio/webm;codecs=opus";
-        rec=new MediaRecorder(curStream,opt);
+        rec=trackRec(new MediaRecorder(curStream,opt));
         rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
         rec.onstop=function(){
           if(my===st.run&&chunks.length){var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true)}
         };
+        rec.onerror=function(){releaseMic()};
         rec.start();
       }catch(e){rec=null}
       setMsg("Rodada "+r+" de "+n+": fale junto agora!",true);$("wave").classList.add("turn");
       speak(function(){
         $("wave").classList.remove("turn");
-        setTimeout(function(){if(rec&&rec.state!=="inactive"){try{rec.stop()}catch(e){}}setTimeout(round,600)},800);
+        setTimeout(function(){if(rec&&rec.state!=="inactive"){try{rec.stop()}catch(e){}}if(r>=n)releaseMic();setTimeout(round,600)},800);
       });
     }
   });
@@ -879,13 +901,13 @@ function playMine(i,aligned){
     mineSrc=src;src.start(0,aligned?Math.max(0,st.onset[i]-0.1):0);
   }else{mineAudio(i).play()}
 }
-function compareSeq(i){speak(function(){setTimeout(function(){playMine(i)},400)})}
+function compareSeq(i){releaseMic();speak(function(){setTimeout(function(){playMine(i)},400)})}
 function together(i){
   if(!st.urls[i])return;
   playMine(i,true);speak();
   setMsg("Original e sua voz tocando juntos, alinhados no começo da sua fala.",true);
 }
-$("micoff").onclick=function(){stopStream();setMsg("Microfone desligado. Ele será pedido de novo na próxima gravação.")};
+$("micoff").onclick=function(){releaseMic();setMsg("Microfone desligado. Ele será pedido de novo na próxima gravação.")};
 try{$("trans").checked=localStorage.getItem("svo.showpt")!=="0"}catch(e){}
 $("trans").onchange=function(){try{localStorage.setItem("svo.showpt",this.checked?"1":"0")}catch(e){}renderPhrase()};
 $("vol").oninput=function(){
@@ -904,7 +926,7 @@ $("prev").onclick=function(){go(-1)};
 $("next").onclick=function(){go(1)};
 function showMenu(){
   stopAll();st.run++;$("wave").classList.remove("turn");
-  $("player").hidden=true;$("list").hidden=true;$("gram").hidden=true;$("lib").hidden=true;$("game").hidden=true;$("art").hidden=true;$("vocab").hidden=true;$("chat").hidden=true;$("daily").hidden=true;chatLeave();dropStop();wsStop();wcStop();srStop();careerStop();stopStream();lofiStop();$("hub").hidden=true;$("menu").hidden=false;renderGoal();
+  $("player").hidden=true;$("list").hidden=true;$("gram").hidden=true;$("lib").hidden=true;$("game").hidden=true;$("art").hidden=true;$("vocab").hidden=true;$("chat").hidden=true;$("daily").hidden=true;chatLeave();dropStop();wsStop();wcStop();srStop();careerStop();releaseMic();lofiStop();$("hub").hidden=true;$("menu").hidden=false;renderGoal();
   $("cd-frases").textContent="Frases por nível com voz de IA, frases essenciais e "+LIB.frases.length+" frases reais.";
   $("cd-conv").textContent=LIB.conversas.length+" lições em áudio, cortadas em falas para ouvir e repetir.";
 }
@@ -928,7 +950,7 @@ function openCat(kind,ci){
   st.urls=[null,null];st.boost=[1,1];st.buf=[null,null];st.onset=[0,0];
   $("menu").hidden=true;$("list").hidden=true;$("player").hidden=false;render();
 }
-$("back").onclick=function(){stopStream();if(st.from==="gram")showGram();else if(st.kind==="conv")showList();else if(st.kind==="retry")showHub("shadow");else if(st.kind==="career")(st.cback||function(){showHub("career")})();else if((st.kind==="frases"&&st.ci)||st.kind==="ess"||st.kind==="ai")showLevels();else showMenu()};
+$("back").onclick=function(){releaseMic();if(st.from==="gram")showGram();else if(st.kind==="conv")showList();else if(st.kind==="retry")showHub("shadow");else if(st.kind==="career")(st.cback||function(){showHub("career")})();else if((st.kind==="frases"&&st.ci)||st.kind==="ess"||st.kind==="ai")showLevels();else showMenu()};
 $("listback").onclick=showMenu;
 $("cat-frases").onclick=showLevels;
 $("cat-conv").onclick=showList;
@@ -1521,7 +1543,7 @@ function wordClip(p,k){
 function msay(id,text,rate,sentEl){
   LASTACT=Date.now();var m=vmanifest(id,text);
   if(!m){noAudio();return}
-  stopAll();
+  stopAll(true);
   var a=new Audio(MBASE+m.audio),spans=sentEl?[].slice.call(sentEl.querySelectorAll("span")):[];
   cur=a;hook(a);a.playbackRate=rate?Math.max(0.5,rate/0.9):1;
   function clear(){spans.forEach(function(x){x.classList.remove("hl")})}
@@ -1665,9 +1687,15 @@ try{CH.key=sessionStorage.getItem("svo.key")||localStorage.getItem("svo.key")||"
   }catch(e){CH.sample=null}
 })();
 function listenOnce(onPartial,onDone,onInfo){
-  var txt="",done=false,seen=false,un=[];
+  var txt="",done=false,seen=false,un=[],quiet=false,reg=null;
   function info(m){try{if(onInfo)onInfo(m)}catch(e){}}
-  function fin(why){if(done)return;done=true;un.forEach(function(u){try{if(u)u()}catch(e){}});onDone(txt.trim(),why)}
+  function fin(why){
+    if(done)return;done=true;
+    var k=ACTIVE_SR.indexOf(reg);if(k>=0)ACTIVE_SR.splice(k,1);
+    un.forEach(function(u){try{if(u)u()}catch(e){}});
+    if(quiet)return;   /* aborted because the person left: no result to show */
+    onDone(txt.trim(),why);
+  }
   if(EV.d){
     try{
       info("Iniciando o ditado do Claude…");
@@ -1676,6 +1704,7 @@ function listenOnce(onPartial,onDone,onInfo){
       un.push(EV.d.onState(function(s){info("Ditado do Claude: "+s.state+(s.reason?" ("+s.reason+")":""));if(s.state!=="idle")seen=true;else if(seen)fin(s.reason||"stopped")}));
       EV.d.start({language:"en-US"}).catch(function(e){info("Ditado do Claude: erro ("+((e&&e.code)||"error")+")");fin((e&&e.code)||"error")});
     }catch(e){fin("error")}
+    reg={abort:function(){quiet=true;try{EV.d.stop().catch(function(){})}catch(e){}}};ACTIVE_SR.push(reg);
     return {stop:function(){try{EV.d.stop().catch(function(){})}catch(e){}}};
   }
   var SRc=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -1686,6 +1715,7 @@ function listenOnce(onPartial,onDone,onInfo){
     r.onspeechstart=function(){info("Navegador: fala detectada")};
     r.onresult=function(e){var s="";for(var i=0;i<e.results.length;i++)s+=e.results[i][0].transcript+" ";txt=s.trim();onPartial(txt)};
     r.onerror=function(e){err=e.error||"error";info(speechErrMsg(err))};r.onend=function(){fin(err||"stopped")};
+    reg={abort:function(){quiet=true;try{if(r.abort)r.abort();else r.stop()}catch(e){}}};ACTIVE_SR.push(reg);
     try{r.start()}catch(e){fin("error")}
     return {stop:function(){try{r.stop()}catch(e){}}};
   }
@@ -1814,15 +1844,17 @@ function evRecStart(){
   var chunks=[],r=null,types=["audio/webm;codecs=opus","audio/ogg;codecs=opus","audio/mp4"],opt={},i;
   try{
     for(i=0;i<types.length;i++){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(types[i])){opt.mimeType=types[i];break}}
-    r=new MediaRecorder(curStream,opt);
+    r=trackRec(new MediaRecorder(curStream,opt));
     r.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+    r.onerror=function(){releaseMic()};
     r.start();
   }catch(e){return null}
   return {stop:function(){
     return new Promise(function(res){
       function mk(){res(chunks.length?new Blob(chunks,{type:r.mimeType||opt.mimeType||"audio/webm"}):null)}
-      if(!r||r.state==="inactive"){mk();return}
+      if(!r||r.state==="inactive"){mk();stopStream();return}
       r.onstop=mk;try{r.stop()}catch(e){mk()}
+      stopStream();   /* the microphone closes the moment the recording stops */
     });
   }};
 }
@@ -1878,7 +1910,7 @@ function evalStart(){
   var done=el("button","main","✓ Terminei");done.onclick=function(){if(ctl)ctl.stop();else finishWith("","stopped")};
   var row=el("div","actions");row.appendChild(done);box.appendChild(row);
   function boot(ok){
-    if(finished)return;
+    if(finished){releaseMic();return}
     if(ok)rec=evRecStart();
     ctl=listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
     if(finished)return;
@@ -1906,6 +1938,7 @@ function evalStart(){
 }
 
 function evalDone(p,said,why,extra){
+  releaseMic();   /* the result is on screen: nothing may stay open */
   var box=$("evalbox");box.innerHTML="";
   if(!said){
     var m=speechErrMsg(why)+(extra?" "+extra:"");
@@ -3664,7 +3697,7 @@ function cRecord(area,limit,cb){
     }
   }
   tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl)ctl.stop()}},500);
-  function boot(ok){if(finished)return;if(ok)rec=evRecStart();loop()}
+  function boot(ok){if(finished){releaseMic();return}if(ok)rec=evRecStart();loop()}
   /* permission requested directly inside the tap (see evalStart) */
   if(IS_MOBILE&&hasSR())boot(false);else getMic(boot);
 }
