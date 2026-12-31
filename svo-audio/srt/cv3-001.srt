@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,258
+Today, Pete and I are meeting with a
+
+2
+00:00:02,221 --> 00:00:04,087
+consultant who will help us with our new
+
+3
+00:00:04,050 --> 00:00:04,600
+show.

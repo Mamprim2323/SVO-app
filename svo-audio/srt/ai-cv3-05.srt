@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,111
+That’s not fair.
+
+2
+00:00:01,445 --> 00:00:03,205
+Have you talked to Sarah about moving the
+
+3
+00:00:03,168 --> 00:00:03,626
+date?

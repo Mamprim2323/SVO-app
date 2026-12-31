@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,639
+Hello! Have a seat!
+
+2
+00:00:01,971 --> 00:00:04,850
+Welcome to the World’s Best Vacation Travel Agency!

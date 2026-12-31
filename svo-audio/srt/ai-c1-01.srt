@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,284
+Notwithstanding the initial setbacks,
+
+2
+00:00:02,366 --> 00:00:04,455
+the team managed to deliver the product on
+
+3
+00:00:04,418 --> 00:00:05,087
+schedule.

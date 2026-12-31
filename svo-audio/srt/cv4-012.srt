@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,074
+That looks fun,
+
+2
+00:00:01,234 --> 00:00:04,668
+Anna. But I don’t think circus performers are
+
+3
+00:00:04,645 --> 00:00:08,432
+artists. I think they’re athletes with interesting skills
+
+4
+00:00:08,395 --> 00:00:09,274
+and costumes.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,205
+I think I’m lost.
+
+2
+00:00:02,079 --> 00:00:03,800
+Could you show me this on the map?

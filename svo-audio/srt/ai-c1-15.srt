@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,163
+I take your point,
+
+2
+00:00:01,139 --> 00:00:03,663
+but I’d argue that the long-term benefits outweigh
+
+3
+00:00:03,626 --> 00:00:04,966
+the short-term costs.

@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,337
+We shouldn’t gossip.
+
+2
+00:00:02,197 --> 00:00:03,629
+That’s how rumors start.
+
+3
+00:00:04,487 --> 00:00:06,287
+We’ll just go to the meeting and see
+
+4
+00:00:06,250 --> 00:00:07,129
+what happens.

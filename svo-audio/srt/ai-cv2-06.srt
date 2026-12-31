@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,492
+Then walk past the school.
+
+2
+00:00:01,826 --> 00:00:03,889
+The pharmacy is next to the bakery.

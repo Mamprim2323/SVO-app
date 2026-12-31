@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,005
+My neighbor works at the same company as
+
+2
+00:00:01,968 --> 00:00:02,216
+me.

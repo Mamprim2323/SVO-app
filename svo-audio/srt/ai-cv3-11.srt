@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,442
+Deal. And let’s try to leave on time
+
+2
+00:00:02,405 --> 00:00:03,008
+tomorrow.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,255
+Excuse me, can I borrow your map for
+
+2
+00:00:02,218 --> 00:00:02,716
+a minute?

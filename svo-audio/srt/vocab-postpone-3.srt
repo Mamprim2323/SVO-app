@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,111
+I’ll postpone my trip to the gym until
+
+2
+00:00:02,074 --> 00:00:02,597
+tomorrow.

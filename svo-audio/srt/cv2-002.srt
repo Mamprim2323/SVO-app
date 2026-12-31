@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,074
+Wish me luck.
+
+2
+00:00:02,047 --> 00:00:04,426
+I wonder what Anna’s new assignment will be?
+
+3
+00:00:05,065 --> 00:00:06,418
+Professor Bot here!

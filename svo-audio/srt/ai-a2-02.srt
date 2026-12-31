@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,192
+I usually wake up at seven and have
+
+2
+00:00:02,155 --> 00:00:03,232
+breakfast at home.

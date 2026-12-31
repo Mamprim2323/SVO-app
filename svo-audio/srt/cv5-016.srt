@@ -1,0 +1,15 @@
+1
+00:00:00,100 --> 00:00:00,913
+During the day,
+
+2
+00:00:00,955 --> 00:00:02,084
+you’ll see elephants,
+
+3
+00:00:02,074 --> 00:00:03,334
+giraffes and lions.
+
+4
+00:00:03,668 --> 00:00:05,889
+At night, you’ll sleep out under the stars.

@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:03,013
+“Pete had promised he would meet Anna.” Here’s
+
+2
+00:00:02,976 --> 00:00:06,526
+your assignment: find sentences with the past perfect
+
+3
+00:00:06,489 --> 00:00:07,118
+tense.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,955
+Keep the receipt in case you need to
+
+2
+00:00:01,932 --> 00:00:02,600
+return it.

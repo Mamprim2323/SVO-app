@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,468
+So, we decided to meet at eight a.m.
+
+2
+00:00:02,432 --> 00:00:04,324
+Eight a.m. to come to work together.

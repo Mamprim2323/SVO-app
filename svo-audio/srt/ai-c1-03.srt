@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,847
+Rarely have I encountered such a compelling argument
+
+2
+00:00:02,811 --> 00:00:04,032
+for changing course.

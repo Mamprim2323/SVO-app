@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,153
+The Safari Campout looks fun.
+
+2
+00:00:03,013 --> 00:00:04,379
+It is the priciest.
+
+3
+00:00:05,237 --> 00:00:06,734
+But I think you deserve it.

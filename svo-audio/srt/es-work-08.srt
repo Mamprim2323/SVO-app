@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,153
+I see your point,
+
+2
+00:00:01,287 --> 00:00:03,061
+but I have a different perspective.

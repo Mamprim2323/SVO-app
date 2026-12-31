@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:02,032
+Let’s catch up over dinner when I arrive.

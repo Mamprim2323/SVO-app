@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,113
+She was standing behind a tree.
+
+2
+00:00:02,987 --> 00:00:04,432
+I think she was hugging it.
+
+3
+00:00:05,289 --> 00:00:06,787
+I always walk to work.

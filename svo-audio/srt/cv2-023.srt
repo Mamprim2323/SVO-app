@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,455
+I need to find out if you have
+
+2
+00:00:01,418 --> 00:00:02,745
+the skills for this job.
+
+3
+00:00:03,605 --> 00:00:05,747
+And I want you to be completely honest.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,495
+Yes, the table on the left is free.
+
+2
+00:00:03,368 --> 00:00:05,142
+I’ll bring your order in a minute.

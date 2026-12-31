@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,124
+I use my smartphone a lot to listen
+
+2
+00:00:02,087 --> 00:00:03,005
+to podcasts.

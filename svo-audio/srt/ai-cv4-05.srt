@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,850
+How long would it take to resolve them
+
+2
+00:00:01,813 --> 00:00:02,521
+properly?

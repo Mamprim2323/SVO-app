@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,111
+The guide knows how to handle big groups
+
+2
+00:00:02,074 --> 00:00:02,808
+of tourists.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,624
+No, you can walk.
+
+2
+00:00:01,958 --> 00:00:04,021
+Go straight and turn left at the bank.

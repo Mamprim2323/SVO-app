@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,492
+It’s not that I disagree;
+
+2
+00:00:01,639 --> 00:00:03,387
+I just think we need more evidence.

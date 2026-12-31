@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,008
+Did you find any two-word verbs?
+
+2
+00:00:02,647 --> 00:00:04,053
+Here’s one example.
+
+3
+00:00:04,689 --> 00:00:06,674
+Pete can throw the want ads away!

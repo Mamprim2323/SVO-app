@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,508
+That would go a long way.
+
+2
+00:00:02,368 --> 00:00:04,300
+It might slow things down initially,
+
+3
+00:00:04,395 --> 00:00:06,155
+but I suspect it would save us time
+
+4
+00:00:06,118 --> 00:00:06,655
+later.

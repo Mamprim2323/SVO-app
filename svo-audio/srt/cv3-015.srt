@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,666
+After Pete had wasted time waiting for coffee,
+
+2
+00:00:02,879 --> 00:00:03,692
+we were late.
+
+3
+00:00:04,566 --> 00:00:05,932
+I left you a message.

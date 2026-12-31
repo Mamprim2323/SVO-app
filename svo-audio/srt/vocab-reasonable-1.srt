@@ -1,0 +1,3 @@
+1
+00:00:00,103 --> 00:00:02,771
+The prices at this restaurant are very reasonable.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,153
+I’d rather avoid a rushed release.
+
+2
+00:00:03,013 --> 00:00:05,234
+Could we launch a limited version first?

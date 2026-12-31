@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,587
+My favorite way of traveling is by train.
+
+2
+00:00:03,447 --> 00:00:05,208
+Ships can be the scariest!
+
+3
+00:00:06,066 --> 00:00:07,905
+Have you seen the movie “Titanic”?

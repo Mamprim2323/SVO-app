@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,860
+That’s a reasonable compromise,
+
+2
+00:00:02,008 --> 00:00:04,492
+provided the core features are stable by next
+
+3
+00:00:04,455 --> 00:00:04,992
+Thursday.

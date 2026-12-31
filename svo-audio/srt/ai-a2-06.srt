@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,413
+Do you know a good place to buy
+
+2
+00:00:01,376 --> 00:00:02,268
+cheap shoes?

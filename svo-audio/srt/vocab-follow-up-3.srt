@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,942
+The doctor asked me to follow up in
+
+2
+00:00:01,905 --> 00:00:02,639
+two weeks.

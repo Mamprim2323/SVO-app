@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,863
+Are you available for a quick call at
+
+2
+00:00:01,826 --> 00:00:02,284
+three?

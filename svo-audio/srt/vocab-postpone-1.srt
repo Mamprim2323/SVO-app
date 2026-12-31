@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,913
+They had to postpone the tour because of
+
+2
+00:00:01,876 --> 00:00:02,347
+the rain.

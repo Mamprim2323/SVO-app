@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,058
+I could help you with the presentation if
+
+2
+00:00:02,021 --> 00:00:03,558
+you send me the slides tonight.

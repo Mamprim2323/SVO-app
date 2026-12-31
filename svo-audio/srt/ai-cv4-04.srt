@@ -1,0 +1,15 @@
+1
+00:00:00,100 --> 00:00:00,900
+To be frank,
+
+2
+00:00:01,192 --> 00:00:02,334
+I’m not convinced either.
+
+3
+00:00:02,668 --> 00:00:04,810
+We found a couple of serious bugs that
+
+4
+00:00:04,774 --> 00:00:06,113
+need to be fixed first.

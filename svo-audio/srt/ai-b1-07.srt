@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,942
+I used to play the guitar every day
+
+2
+00:00:01,905 --> 00:00:03,218
+when I was a teenager.

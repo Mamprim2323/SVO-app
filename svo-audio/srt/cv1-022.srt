@@ -1,0 +1,15 @@
+1
+00:00:00,100 --> 00:00:02,390
+That’s awful! What should I do?
+
+2
+00:00:02,839 --> 00:00:04,139
+Update your résumé.
+
+3
+00:00:05,012 --> 00:00:06,668
+I’ve already updated mine.
+
+4
+00:00:07,539 --> 00:00:08,904
+I’ll see you at the meeting.

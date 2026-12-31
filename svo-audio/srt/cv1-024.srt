@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,732
+This meeting won’t take long.
+
+2
+00:00:02,592 --> 00:00:03,853
+Then you can all leave.
+
+3
+00:00:04,711 --> 00:00:06,155
+What is wrong with everyone?
+
+4
+00:00:07,013 --> 00:00:08,905
+You look like I’m going to fire you.

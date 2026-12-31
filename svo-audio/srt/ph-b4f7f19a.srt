@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,663
+The weather today is sunny,
+
+2
+00:00:01,666 --> 00:00:03,150
+quite hot, and windy.

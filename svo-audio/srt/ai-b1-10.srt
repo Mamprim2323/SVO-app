@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,045
+I’d rather stay home tonight than go to
+
+2
+00:00:02,008 --> 00:00:03,084
+a crowded restaurant.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,666
+Amelia used to detect,
+
+2
+00:00:02,168 --> 00:00:03,692
+so she was a detective.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,429
+I’m sorry, I don’t speak much English.
+
+2
+00:00:03,289 --> 00:00:04,774
+Could you speak more slowly?

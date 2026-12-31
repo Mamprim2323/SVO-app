@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,534
+I wonder what it’s about.
+
+2
+00:00:02,395 --> 00:00:04,247
+Maybe we’re all getting raises!
+
+3
+00:00:05,105 --> 00:00:06,839
+Ooo, there’s Jonathan!
+
+4
+00:00:07,711 --> 00:00:08,879
+Maybe he knows.

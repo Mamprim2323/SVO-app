@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:02,676
+There is a growing consensus that remote work,
+
+2
+00:00:02,942 --> 00:00:04,124
+if managed properly,
+
+3
+00:00:04,508 --> 00:00:05,663
+boosts productivity.

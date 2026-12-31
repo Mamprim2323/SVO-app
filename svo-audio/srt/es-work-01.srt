@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,308
+Thank you all for joining.
+
+2
+00:00:01,642 --> 00:00:02,574
+Let’s get started.

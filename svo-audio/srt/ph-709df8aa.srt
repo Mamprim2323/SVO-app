@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,992
+I’ve always enjoyed studying and working with computers,
+
+2
+00:00:02,968 --> 00:00:04,584
+in school and out of school.

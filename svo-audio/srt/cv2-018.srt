@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,350
+I’m sorry, Pete,
+
+2
+00:00:01,497 --> 00:00:02,955
+I don’t have time right now.
+
+3
+00:00:03,829 --> 00:00:05,445
+Here’s my boss’s address.
+
+4
+00:00:06,303 --> 00:00:08,945
+Your interview is tomorrow morning at ten a.m.

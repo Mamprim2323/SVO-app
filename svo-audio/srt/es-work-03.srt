@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,061
+I’m sorry, I didn’t catch that.
+
+2
+00:00:02,921 --> 00:00:04,142
+Could you repeat it?

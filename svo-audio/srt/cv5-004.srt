@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,166
+That is used to compare two things.
+
+2
+00:00:02,805 --> 00:00:05,316
+“Best” is a superlative adjective.
+
+3
+00:00:05,966 --> 00:00:07,963
+It shows that one thing has more of
+
+4
+00:00:07,926 --> 00:00:09,661
+something than ALL of the others.

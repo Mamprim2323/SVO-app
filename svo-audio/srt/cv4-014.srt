@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,429
+Anna, Michelangelo was an artist.
+
+2
+00:00:03,303 --> 00:00:04,892
+Rembrandt was an artist.
+
+3
+00:00:05,776 --> 00:00:08,234
+People who swing from ropes are not artists.

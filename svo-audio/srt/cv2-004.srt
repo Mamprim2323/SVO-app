@@ -1,0 +1,11 @@
+1
+00:00:00,053 --> 00:00:01,155
+Some stay together,
+
+2
+00:00:01,276 --> 00:00:04,576
+like “go back” and some can come apart,
+
+3
+00:00:04,987 --> 00:00:07,103
+like “give assignments out.”

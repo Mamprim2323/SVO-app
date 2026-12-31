@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,821
+If we skip the minor improvements,
+
+2
+00:00:02,074 --> 00:00:03,229
+I’d say ten days.
+
+3
+00:00:03,563 --> 00:00:05,587
+Otherwise we’re looking at three weeks.

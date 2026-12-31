@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:02,232
+NO! You can’t get your money back.
+
+2
+00:00:02,563 --> 00:00:03,955
+I don’t care that it was your worst
+
+3
+00:00:03,918 --> 00:00:04,916
+vacation ever!

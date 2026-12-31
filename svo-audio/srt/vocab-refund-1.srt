@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,321
+The airline gave us a full refund for
+
+2
+00:00:02,284 --> 00:00:03,321
+the cancelled flight.

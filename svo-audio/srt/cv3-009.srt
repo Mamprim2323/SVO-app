@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,047
+He had to get his “special” coffee.
+
+2
+00:00:02,921 --> 00:00:04,103
+SPECIAL coffee!

@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,811
+Contrary to popular belief,
+
+2
+00:00:02,011 --> 00:00:04,403
+learning a language as an adult is perfectly
+
+3
+00:00:04,379 --> 00:00:05,074
+possible.

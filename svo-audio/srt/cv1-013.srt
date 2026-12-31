@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,153
+That must be what the meeting is about.
+
+2
+00:00:03,026 --> 00:00:04,445
+When there are budget cuts,
+
+3
+00:00:04,605 --> 00:00:06,103
+people lose their jobs.

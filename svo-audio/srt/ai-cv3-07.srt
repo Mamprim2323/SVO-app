@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,045
+I think she’d rather hear it now than
+
+2
+00:00:02,008 --> 00:00:03,703
+find out on Friday that we’re late.

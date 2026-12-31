@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,189
+The client asked for a refund because of
+
+2
+00:00:02,153 --> 00:00:02,637
+the delay.

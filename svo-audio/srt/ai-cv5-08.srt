@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,192
+Perhaps I could set up short workshops at
+
+2
+00:00:02,168 --> 00:00:03,468
+the start of each project,
+
+3
+00:00:03,668 --> 00:00:06,153
+so people can voice concerns before we commit.

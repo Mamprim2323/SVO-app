@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,310
+The coffee is three dollars and the muffin
+
+2
+00:00:02,274 --> 00:00:05,326
+is two. Five dollars in total.

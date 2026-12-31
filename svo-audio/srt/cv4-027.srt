@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:03,589
+Look! Look at these amazing performers!
+
+2
+00:00:04,567 --> 00:00:05,656
+I will admit.
+
+3
+00:00:06,517 --> 00:00:08,001
+I like their costumes.

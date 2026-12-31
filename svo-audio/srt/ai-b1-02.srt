@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,439
+If I had more free time,
+
+2
+00:00:01,679 --> 00:00:02,992
+I would take a cooking class.

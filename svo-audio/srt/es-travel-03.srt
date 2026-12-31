@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,205
+I’d like to check in,
+
+2
+00:00:01,353 --> 00:00:04,129
+please. I have a reservation.

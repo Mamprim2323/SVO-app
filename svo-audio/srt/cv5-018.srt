@@ -1,0 +1,19 @@
+1
+00:00:00,103 --> 00:00:02,126
+Did you find all of those adjectives?
+
+2
+00:00:02,766 --> 00:00:04,092
+Dan started with good.
+
+3
+00:00:04,729 --> 00:00:05,950
+The mountain getaway;
+
+4
+00:00:06,518 --> 00:00:07,845
+then he moved to better.
+
+5
+00:00:08,482 --> 00:00:09,887
+The Deep Sea Adventure.

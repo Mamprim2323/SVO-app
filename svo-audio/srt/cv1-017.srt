@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,850
+Did you hear any work words?
+
+2
+00:00:02,489 --> 00:00:04,434
+They talked about a lot of jobs.
+
+3
+00:00:05,071 --> 00:00:06,805
+You can make the name of a job
+
+4
+00:00:06,768 --> 00:00:08,660
+by adding an ending to a verb!

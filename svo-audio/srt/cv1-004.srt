@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,482
+Your assignment is to find as many work
+
+2
+00:00:02,445 --> 00:00:03,666
+words as you can.
+
+3
+00:00:04,318 --> 00:00:05,645
+Don’t worry, I’ll help.

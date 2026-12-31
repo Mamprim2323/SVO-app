@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,697
+Hi! I’m Professor Bot!
+
+2
+00:00:03,334 --> 00:00:05,332
+This video is all about work.
+
+3
+00:00:05,968 --> 00:00:08,611
+People talk about jobs and things that happen
+
+4
+00:00:08,574 --> 00:00:09,229
+at work.

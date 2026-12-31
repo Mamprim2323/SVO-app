@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,821
+It is our priciest vacation.
+
+2
+00:00:02,155 --> 00:00:03,547
+But I think it’s the best one for
+
+3
+00:00:03,511 --> 00:00:03,771
+you.

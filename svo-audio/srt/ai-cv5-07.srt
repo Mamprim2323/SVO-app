@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,995
+That’s understandable, and it’s clearly something you can
+
+2
+00:00:02,958 --> 00:00:05,813
+improve. The question is how.

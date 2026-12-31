@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,534
+A password is required to use the Wi-Fi
+
+2
+00:00:02,497 --> 00:00:03,008
+here.

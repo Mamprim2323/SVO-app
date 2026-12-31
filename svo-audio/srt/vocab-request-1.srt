@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,942
+You can request a late check-out at the
+
+2
+00:00:01,905 --> 00:00:02,811
+front desk.

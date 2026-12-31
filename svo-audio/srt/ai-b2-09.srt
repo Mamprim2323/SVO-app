@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,666
+The company is expected to announce its results
+
+2
+00:00:02,642 --> 00:00:03,745
+in the coming weeks.

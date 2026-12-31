@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,495
+Ms. Weaver is giving new assignments out.
+
+2
+00:00:03,355 --> 00:00:05,300
+I am ready to take on anything she
+
+3
+00:00:05,263 --> 00:00:07,208
+gives me. Well,
+
+4
+00:00:07,316 --> 00:00:09,787
+except reporting traffic from a helicopter.

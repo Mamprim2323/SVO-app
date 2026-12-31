@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,913
+Hey Mark, you look exhausted.
+
+2
+00:00:02,247 --> 00:00:03,468
+Is everything all right?

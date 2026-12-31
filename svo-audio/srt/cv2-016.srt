@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:03,542
+I’m listening. My boss wants me to team
+
+2
+00:00:03,505 --> 00:00:05,555
+up with someone to host a talk show.
+
+3
+00:00:06,429 --> 00:00:08,478
+But the person must be different from me.

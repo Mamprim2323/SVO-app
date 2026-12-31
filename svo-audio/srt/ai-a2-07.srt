@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,821
+I can’t come today because I have a
+
+2
+00:00:01,784 --> 00:00:02,808
+doctor’s appointment.

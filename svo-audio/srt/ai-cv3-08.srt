@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,376
+You’re right. Maybe I should ask for another
+
+2
+00:00:02,339 --> 00:00:03,468
+person on the team.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,863
+Let’s meet in front of the station at
+
+2
+00:00:01,839 --> 00:00:02,692
+six o’clock.

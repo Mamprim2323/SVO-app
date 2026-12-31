@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,416
+Look, I think this was a bad idea.
+
+2
+00:00:03,388 --> 00:00:04,701
+Sure, you can leave.
+
+3
+00:00:05,035 --> 00:00:07,112
+But then you won’t see the latest vacation
+
+4
+00:00:07,075 --> 00:00:07,848
+technology.

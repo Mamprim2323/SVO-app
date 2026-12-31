@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:01,887
+Having weighed the pros and cons,
+
+2
+00:00:01,863 --> 00:00:03,426
+I’ve opted to stay where I am for
+
+3
+00:00:03,389 --> 00:00:04,137
+the time being.

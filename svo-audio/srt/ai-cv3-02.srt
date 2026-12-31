@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,650
+Honestly, I’ve been working late all week because
+
+2
+00:00:02,613 --> 00:00:03,426
+of the new client.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,192
+I lost the receipt,
+
+2
+00:00:01,379 --> 00:00:02,942
+so I can’t exchange the shirt.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,403
+Our flight has a two-hour delay because of
+
+2
+00:00:02,366 --> 00:00:03,034
+the storm.

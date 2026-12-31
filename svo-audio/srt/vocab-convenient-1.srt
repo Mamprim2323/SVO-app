@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,679
+The hotel is convenient: it’s next to the
+
+2
+00:00:02,642 --> 00:00:03,284
+station.

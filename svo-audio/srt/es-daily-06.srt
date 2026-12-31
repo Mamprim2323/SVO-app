@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,650
+I’m not feeling well today.
+
+2
+00:00:01,984 --> 00:00:03,508
+I think I need some rest.

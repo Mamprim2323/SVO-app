@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,126
+The company can’t afford to lose such a
+
+2
+00:00:02,103 --> 00:00:03,008
+good employee.

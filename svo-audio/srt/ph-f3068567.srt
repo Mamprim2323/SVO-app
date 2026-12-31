@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,284
+A city break with visits to museums,
+
+2
+00:00:02,405 --> 00:00:03,600
+and things like that.

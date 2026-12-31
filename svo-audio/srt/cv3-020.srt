@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,995
+Yeah, that’s not why we’re late.
+
+2
+00:00:02,868 --> 00:00:04,826
+This is why we’re late: I had arrived
+
+3
+00:00:04,803 --> 00:00:05,932
+on time at eight a.m.
+
+4
+00:00:05,908 --> 00:00:06,945
+but didn’t see Anna.

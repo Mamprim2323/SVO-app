@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,637
+Could you do me a favor and hold
+
+2
+00:00:01,600 --> 00:00:02,505
+this for a second?

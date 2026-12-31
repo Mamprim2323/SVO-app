@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,689
+My schedule is full this week,
+
+2
+00:00:01,666 --> 00:00:02,808
+so I can’t go out.

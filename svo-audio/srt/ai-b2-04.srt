@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,363
+Despite the heavy rain,
+
+2
+00:00:01,497 --> 00:00:03,166
+the match went ahead as planned.

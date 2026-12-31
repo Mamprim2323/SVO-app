@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,218
+Sand is not good for robots!
+
+2
+00:00:02,858 --> 00:00:04,197
+When we compare things,
+
+3
+00:00:04,700 --> 00:00:06,960
+we use special forms of adjectives.
+
+4
+00:00:07,597 --> 00:00:10,095
+“Better” is a comparative adjective.

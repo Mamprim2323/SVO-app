@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,482
+Ms. Weaver’s team is doing a good job!
+
+2
+00:00:03,134 --> 00:00:04,158
+How did you do?
+
+3
+00:00:04,795 --> 00:00:06,792
+Did you find all of the work words?
+
+4
+00:00:07,429 --> 00:00:08,966
+Here’s a list you can check.

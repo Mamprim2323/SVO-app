@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,916
+There was a huge circus tent.
+
+2
+00:00:02,776 --> 00:00:05,050
+And many different circus performers.
+
+3
+00:00:05,908 --> 00:00:08,195
+It was a celebration of circus arts!

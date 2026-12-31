@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,771
+Yesterday, Pete had promised to meet me here
+
+2
+00:00:02,734 --> 00:00:03,455
+at eight a.m.
+
+3
+00:00:03,418 --> 00:00:05,008
+but he did not come on time.

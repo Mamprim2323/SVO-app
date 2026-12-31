@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,429
+Sorry for the delay.
+
+2
+00:00:02,303 --> 00:00:03,761
+I was stuck in traffic.

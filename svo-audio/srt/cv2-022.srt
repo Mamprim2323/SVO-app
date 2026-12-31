@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,232
+Thanks for coming in,
+
+2
+00:00:01,353 --> 00:00:04,321
+Pete. Thanks for the opportunity,
+
+3
+00:00:04,481 --> 00:00:05,255
+Ms. Weaver.

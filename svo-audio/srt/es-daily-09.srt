@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,482
+It was nice meeting you.
+
+2
+00:00:02,355 --> 00:00:03,589
+Let’s keep in touch.

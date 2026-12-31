@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,245
+You two are late.
+
+2
+00:00:02,105 --> 00:00:04,274
+Exactly forty three minutes late!
+
+3
+00:00:05,132 --> 00:00:06,037
+What happened?

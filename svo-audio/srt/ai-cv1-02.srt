@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,129
+Hi. Can I have a large coffee with
+
+2
+00:00:03,105 --> 00:00:04,116
+milk, please?

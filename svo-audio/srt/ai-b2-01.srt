@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,505
+Had I known about the traffic,
+
+2
+00:00:01,482 --> 00:00:03,111
+I would have left an hour earlier.

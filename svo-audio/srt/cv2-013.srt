@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:03,274
+Pete, hi! Thanks for meeting me.
+
+2
+00:00:04,255 --> 00:00:07,360
+Sure. But I don’t have lots of time,
+
+3
+00:00:07,494 --> 00:00:10,413
+Anna. I’m busy looking for work.

@@ -1,0 +1,19 @@
+1
+00:00:00,100 --> 00:00:01,679
+Great. Tell me more.
+
+2
+00:00:02,119 --> 00:00:04,050
+I like traveling in a plane but not
+
+3
+00:00:04,013 --> 00:00:05,063
+in a helicopter!
+
+4
+00:00:05,924 --> 00:00:08,421
+Planes are a little scary but helicopters are
+
+5
+00:00:08,384 --> 00:00:09,105
+scarier!

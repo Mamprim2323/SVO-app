@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,903
+James, do you have a minute?
+
+2
+00:00:02,763 --> 00:00:04,800
+I’d like to discuss the launch date.

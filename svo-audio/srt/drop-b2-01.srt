@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,271
+If I had more time,
+
+2
+00:00:01,432 --> 00:00:02,837
+I would travel more often

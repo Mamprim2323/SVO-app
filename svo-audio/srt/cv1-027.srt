@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,745
+We’ve been worrying that you are going to
+
+2
+00:00:01,708 --> 00:00:02,574
+fire us!

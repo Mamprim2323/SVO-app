@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,205
+The delay in the project was caused by
+
+2
+00:00:02,168 --> 00:00:03,087
+missing data.

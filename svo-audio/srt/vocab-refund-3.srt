@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,334
+I returned the shoes and got my refund
+
+2
+00:00:02,297 --> 00:00:03,203
+in three days.

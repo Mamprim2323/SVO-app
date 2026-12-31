@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,992
+I can’t figure out why the numbers don’t
+
+2
+00:00:01,955 --> 00:00:02,400
+match.

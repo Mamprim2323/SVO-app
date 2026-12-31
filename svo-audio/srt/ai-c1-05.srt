@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,600
+I’m inclined to think that we’ve underestimated the
+
+2
+00:00:02,563 --> 00:00:03,982
+complexity of the issue.

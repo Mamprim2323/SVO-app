@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,850
+I lost my keys this morning.
+
+2
+00:00:02,711 --> 00:00:03,668
+Have you seen them?

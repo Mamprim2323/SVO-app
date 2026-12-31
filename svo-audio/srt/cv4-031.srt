@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,850
+Kate says circus performing may be athletic but
+
+2
+00:00:02,813 --> 00:00:04,074
+it’s not competitive.
+
+3
+00:00:04,947 --> 00:00:06,089
+With most sports,
+
+4
+00:00:06,211 --> 00:00:07,024
+you compete.

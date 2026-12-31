@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,137
+I would learn how to speak every language
+
+2
+00:00:02,100 --> 00:00:02,689
+perfectly.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,308
+It goes without saying that this decision will
+
+2
+00:00:02,271 --> 00:00:04,242
+have far-reaching consequences.

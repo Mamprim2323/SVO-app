@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,900
+We need to book our hotel before the
+
+2
+00:00:01,863 --> 00:00:02,874
+prices go up.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,416
+I’ve been studying English for almost two years
+
+2
+00:00:02,379 --> 00:00:02,797
+now.

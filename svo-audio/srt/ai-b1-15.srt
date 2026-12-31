@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,453
+She suggested going for a walk instead of
+
+2
+00:00:02,416 --> 00:00:03,439
+watching TV.

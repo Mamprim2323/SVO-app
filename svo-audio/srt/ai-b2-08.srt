@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,087
+I’m afraid I’m going to have to postpone
+
+2
+00:00:02,050 --> 00:00:03,613
+our meeting until next week.

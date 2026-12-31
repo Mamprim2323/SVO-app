@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,782
+Sorry, I’m busy right now.
+
+2
+00:00:02,116 --> 00:00:03,403
+Can I call you back later?

@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,311
+Sorry to interrupt,
+
+2
+00:00:01,392 --> 00:00:02,850
+but I think there’s a problem with the
+
+3
+00:00:02,813 --> 00:00:03,534
+numbers.

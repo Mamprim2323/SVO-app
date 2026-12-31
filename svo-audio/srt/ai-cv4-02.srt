@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,508
+Of course. I assume it’s about the delay
+
+2
+00:00:02,471 --> 00:00:03,666
+in the testing phase.

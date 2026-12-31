@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,008
+The reason for this meeting is to tell
+
+2
+00:00:01,971 --> 00:00:03,679
+you what a good job you’ve been doing
+
+3
+00:00:03,642 --> 00:00:05,100
+and give out new assignments.

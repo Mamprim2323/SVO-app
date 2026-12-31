@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,755
+He came across as confident,
+
+2
+00:00:01,745 --> 00:00:03,255
+though he was clearly nervous.

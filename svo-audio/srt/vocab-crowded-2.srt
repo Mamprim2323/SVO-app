@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,663
+The conference room was crowded,
+
+2
+00:00:01,982 --> 00:00:02,742
+so we moved.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,413
+By the time we arrived,
+
+2
+00:00:01,389 --> 00:00:02,992
+the meeting had already started.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,192
+The project turned out to be far more
+
+2
+00:00:02,155 --> 00:00:04,297
+complicated than we had anticipated.

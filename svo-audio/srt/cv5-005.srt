@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,205
+Try to find more of these adjectives.
+
+2
+00:00:02,845 --> 00:00:05,197
+Look for ER or EST at the end.

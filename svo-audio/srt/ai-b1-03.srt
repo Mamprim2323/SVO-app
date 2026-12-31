@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,255
+She told me she was thinking about changing
+
+2
+00:00:02,218 --> 00:00:02,821
+jobs.

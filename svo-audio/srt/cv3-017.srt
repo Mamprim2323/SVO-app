@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:03,393
+Pete? Anna left a message.
+
+2
+00:00:04,033 --> 00:00:05,609
+That’s the right thing to do.
+
+3
+00:00:06,246 --> 00:00:08,704
+Did you find some examples of the past
+
+4
+00:00:08,667 --> 00:00:09,954
+perfect sentences?

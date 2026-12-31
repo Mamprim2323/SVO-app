@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,324
+Updates are useful,
+
+2
+00:00:01,445 --> 00:00:03,811
+but they’re not quite the same as consultation.
+
+3
+00:00:04,671 --> 00:00:07,550
+Some colleagues felt the outcome was already decided.
