@@ -1,0 +1,27 @@
+1
+00:00:00,103 --> 00:00:01,534
+I keep a daily plan,
+
+2
+00:00:01,695 --> 00:00:03,113
+set clear working hours,
+
+3
+00:00:03,234 --> 00:00:04,613
+and use a task list.
+
+4
+00:00:05,474 --> 00:00:07,866
+I also communicate often with my team,
+
+5
+00:00:08,158 --> 00:00:10,168
+so nobody has to guess what I’m doing.
+
+6
+00:00:11,039 --> 00:00:13,458
+A tidy workspace and short breaks help me
+
+7
+00:00:13,421 --> 00:00:14,471
+stay focused.

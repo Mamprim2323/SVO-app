@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,468
+I try to avoid technical terms and use
+
+2
+00:00:02,432 --> 00:00:03,390
+short steps.

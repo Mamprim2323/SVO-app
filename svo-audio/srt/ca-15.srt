@@ -1,0 +1,27 @@
+1
+00:00:00,103 --> 00:00:02,324
+I listen carefully and write only what was
+
+2
+00:00:02,287 --> 00:00:03,074
+said or done.
+
+3
+00:00:03,934 --> 00:00:05,668
+I use clear medical terms,
+
+4
+00:00:05,842 --> 00:00:07,760
+review my notes before submitting them,
+
+5
+00:00:08,013 --> 00:00:10,576
+and ask the provider when something is unclear.
+
+6
+00:00:11,434 --> 00:00:14,392
+Accuracy matters because other people rely on those
+
+7
+00:00:14,355 --> 00:00:14,958
+notes.

@@ -1,0 +1,23 @@
+1
+00:00:00,103 --> 00:00:02,524
+Sure. Last month,
+
+2
+00:00:02,645 --> 00:00:04,300
+a supplier delayed a shipment.
+
+3
+00:00:05,171 --> 00:00:06,853
+I called our customers early,
+
+4
+00:00:06,961 --> 00:00:08,037
+offered new dates,
+
+5
+00:00:08,145 --> 00:00:09,813
+and found a backup supplier.
+
+6
+00:00:10,671 --> 00:00:13,037
+Everyone was happy with how we handled it.

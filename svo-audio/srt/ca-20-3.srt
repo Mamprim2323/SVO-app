@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,521
+A tidy workspace and short breaks help me
+
+2
+00:00:02,484 --> 00:00:03,534
+stay focused.

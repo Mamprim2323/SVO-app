@@ -1,0 +1,27 @@
+1
+00:00:00,103 --> 00:00:02,758
+I start by checking what affects safety first.
+
+2
+00:00:03,618 --> 00:00:05,642
+Then I sort the rest by how quickly
+
+3
+00:00:05,605 --> 00:00:06,695
+it needs attention.
+
+4
+00:00:07,553 --> 00:00:08,576
+If I’m unsure,
+
+5
+00:00:08,763 --> 00:00:10,892
+I ask a colleague or a supervisor.
+
+6
+00:00:11,763 --> 00:00:14,076
+This way, nothing important is missed,
+
+7
+00:00:14,237 --> 00:00:16,274
+and I stay organized under pressure.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,100
+I’ve been working on it by sharing clear
+
+2
+00:00:02,063 --> 00:00:04,521
+instructions and trusting my teammates.

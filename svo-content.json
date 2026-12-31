@@ -18576,6 +18576,1455 @@
    "pt": "girafa",
    "native": false,
    "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cp-01",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Thanks for having me. I’m really glad to be here.",
+   "pt": "Obrigado por me receber. Estou muito feliz por estar aqui.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-02",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Right now, I’m working as a nurse at a large hospital.",
+   "pt": "Atualmente, trabalho como enfermeiro em um hospital grande.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-03",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Before that, I spent two years in customer support.",
+   "pt": "Antes disso, passei dois anos em atendimento ao cliente.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-04",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "That’s where I learned to stay calm under pressure.",
+   "pt": "Foi lá que aprendi a manter a calma sob pressão.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-05",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I’m excited about this role because it fits what I do best.",
+   "pt": "Estou animado com esta vaga porque combina com o que faço de melhor.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-06",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "It’s nice to meet you. Thank you for taking the time to talk with me today.",
+   "pt": "Prazer em conhecê-lo. Obrigado por reservar um tempo para falar comigo hoje.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-07",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Could you say that again, please? I want to make sure I understand.",
+   "pt": "Você pode repetir, por favor? Quero ter certeza de que entendi.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-08",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Just to make sure I understand, are you asking about my last job?",
+   "pt": "Só para confirmar que entendi, você está perguntando sobre o meu último emprego?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-09",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "That’s a great question. Let me think about it for a second.",
+   "pt": "Ótima pergunta. Deixe-me pensar por um segundo.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-10",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Sorry, the connection dropped for a moment. Could you repeat the last part?",
+   "pt": "Desculpe, a conexão caiu por um momento. Você pode repetir a última parte?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-11",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Last year, our team was short-staffed during a very busy week.",
+   "pt": "No ano passado, nossa equipe estava com pouca gente durante uma semana muito movimentada.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-12",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "My task was to organize the schedule so nobody was overloaded.",
+   "pt": "Minha tarefa era organizar a escala para que ninguém ficasse sobrecarregado.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-13",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I talked to each person and built a plan that worked for everyone.",
+   "pt": "Conversei com cada pessoa e montei um plano que funcionou para todos.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-14",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "As a result, we finished on time and the team felt supported.",
+   "pt": "Como resultado, terminamos no prazo e a equipe se sentiu apoiada.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-15",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "If I’m honest, I learned a lot from that experience.",
+   "pt": "Para ser sincero, aprendi muito com essa experiência.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-16",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "One area I’m working on is delegating tasks more often.",
+   "pt": "Um ponto que estou trabalhando é delegar tarefas com mais frequência.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-17",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I made a mistake once, and I took responsibility right away.",
+   "pt": "Já cometi um erro, e assumi a responsabilidade na hora.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-18",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I handle pressure by breaking big problems into small steps.",
+   "pt": "Lido com pressão dividindo problemas grandes em passos pequenos.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-19",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I’m looking for a place where I can keep growing.",
+   "pt": "Estou procurando um lugar onde eu possa continuar crescendo.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-20",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I left my last job because I wanted new challenges.",
+   "pt": "Saí do meu último emprego porque queria novos desafios.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-21",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I document every patient interaction carefully and accurately.",
+   "pt": "Registro cada atendimento ao paciente com cuidado e precisão.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-22",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I’m comfortable working with medical terminology.",
+   "pt": "Tenho facilidade para trabalhar com terminologia médica.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-23",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I always try to understand the problem before I offer a solution.",
+   "pt": "Sempre tento entender o problema antes de oferecer uma solução.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-24",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "When a customer is upset, I listen first and then explain what I can do.",
+   "pt": "Quando um cliente está chateado, escuto primeiro e depois explico o que posso fazer.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-25",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Can you hear me okay? Let me turn my camera on.",
+   "pt": "Está me ouvindo bem? Vou ligar a minha câmera.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-26",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "What does a typical day look like in this role?",
+   "pt": "Como é um dia típico nesta função?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-27",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "What are the next steps in the process?",
+   "pt": "Quais são os próximos passos do processo?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-28",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "Thank you again for your time. I really enjoyed our conversation.",
+   "pt": "Obrigado novamente pelo seu tempo. Gostei muito da nossa conversa.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-29",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I’d be happy to send any other information you need.",
+   "pt": "Terei prazer em enviar qualquer outra informação de que precisarem.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cp-30",
+   "kind": "career-phrase",
+   "group": "phrase",
+   "text": "I look forward to hearing from you.",
+   "pt": "Aguardo o seu retorno.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cq-01",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Tell me about yourself.",
+   "pt": "Fale um pouco sobre você.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-02",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Why do you want this job?",
+   "pt": "Por que você quer este emprego?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-03",
+   "kind": "career-question",
+   "group": "core",
+   "text": "What are your greatest strengths?",
+   "pt": "Quais são os seus maiores pontos fortes?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-04",
+   "kind": "career-question",
+   "group": "core",
+   "text": "What is your biggest weakness?",
+   "pt": "Qual é o seu maior ponto fraco?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-05",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Tell me about a time you made a mistake.",
+   "pt": "Conte sobre uma vez em que você cometeu um erro.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-06",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Tell me about a time you worked as part of a team.",
+   "pt": "Conte sobre uma vez em que você trabalhou em equipe.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-07",
+   "kind": "career-question",
+   "group": "core",
+   "text": "How do you handle stress or pressure?",
+   "pt": "Como você lida com estresse ou pressão?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-08",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Why did you leave your last job?",
+   "pt": "Por que você saiu do seu último emprego?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-09",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Why should we hire you?",
+   "pt": "Por que devemos contratar você?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-10",
+   "kind": "career-question",
+   "group": "core",
+   "text": "Do you have any questions for us?",
+   "pt": "Você tem alguma pergunta para nós?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-11",
+   "kind": "career-question",
+   "group": "health",
+   "text": "Why did you choose healthcare?",
+   "pt": "Por que você escolheu a área da saúde?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-12",
+   "kind": "career-question",
+   "group": "health",
+   "text": "How do you handle a difficult patient or a worried family member?",
+   "pt": "Como você lida com um paciente difícil ou um familiar preocupado?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-13",
+   "kind": "career-question",
+   "group": "health",
+   "text": "How do you prioritize when everything seems urgent?",
+   "pt": "Como você prioriza quando tudo parece urgente?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-14",
+   "kind": "career-question",
+   "group": "health",
+   "text": "How do you protect patient privacy?",
+   "pt": "Como você protege a privacidade dos pacientes?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-15",
+   "kind": "career-question",
+   "group": "health",
+   "text": "How do you make sure your documentation is accurate?",
+   "pt": "Como você garante que a sua documentação seja precisa?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-16",
+   "kind": "career-question",
+   "group": "support",
+   "text": "Tell me about a time you helped an upset customer.",
+   "pt": "Conte sobre uma vez em que você ajudou um cliente chateado.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-17",
+   "kind": "career-question",
+   "group": "support",
+   "text": "How do you explain a complicated problem in simple words?",
+   "pt": "Como você explica um problema complicado com palavras simples?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-18",
+   "kind": "career-question",
+   "group": "support",
+   "text": "What would you do if you didn’t know the answer?",
+   "pt": "O que você faria se não soubesse a resposta?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-19",
+   "kind": "career-question",
+   "group": "support",
+   "text": "How do you stay patient when customers repeat the same question?",
+   "pt": "Como você mantém a paciência quando os clientes repetem a mesma pergunta?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cq-20",
+   "kind": "career-question",
+   "group": "support",
+   "text": "How do you stay organized when you work remotely?",
+   "pt": "Como você se mantém organizado trabalhando de forma remota?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "ca-01",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "Sure. Right now I’m an operations coordinator at a logistics company, where I manage schedules and keep our team on track. Before that, I worked in customer support, which taught me how to stay calm and explain things clearly. I’m excited about this role because it combines both, and I’d love to grow with your team.",
+   "pt": "Claro. Atualmente sou coordenador de operações em uma empresa de logística, onde cuido de escalas e mantenho a equipe no ritmo. Antes disso, trabalhei em atendimento ao cliente, o que me ensinou a manter a calma e a explicar as coisas com clareza. Estou animado com esta vaga porque ela une as duas coisas, e adoraria crescer com a sua equipe.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-02",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "Honestly, a few things stand out. The role matches my experience, and I like that your team puts customers first. I also want to work somewhere I can keep learning. From what I’ve read, your company does that well, and I’d be glad to contribute.",
+   "pt": "Sinceramente, alguns pontos me chamam a atenção. A vaga combina com a minha experiência, e gosto de que a sua equipe coloque o cliente em primeiro lugar. Também quero trabalhar num lugar onde eu continue aprendendo. Pelo que li, a sua empresa faz isso bem, e ficaria feliz em contribuir.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-03",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "I’d say I’m organized and I communicate clearly. For example, last quarter I created a shared tracker that cut missed deadlines in half. People on my team told me it made their work much easier.",
+   "pt": "Diria que sou organizado e me comunico com clareza. Por exemplo, no último trimestre criei um painel compartilhado que reduziu pela metade os prazos perdidos. As pessoas da equipe me disseram que isso facilitou muito o trabalho delas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-04",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "I used to struggle with delegating, because I wanted everything done my way. I’ve been working on it by sharing clear instructions and trusting my teammates. It’s made me faster, and my team has grown more confident too.",
+   "pt": "Eu tinha dificuldade em delegar, porque queria tudo feito do meu jeito. Venho trabalhando nisso passando instruções claras e confiando nos colegas. Isso me deixou mais rápido, e a equipe também ganhou confiança.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-05",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "Last year I sent a report with the wrong numbers. As soon as I noticed, I told my manager and sent a corrected version within the hour. Then I added a quick double-check step to my process. Since then, I haven’t had that problem again, and I learned to catch errors early.",
+   "pt": "No ano passado enviei um relatório com números errados. Assim que percebi, avisei o meu gestor e mandei uma versão corrigida em menos de uma hora. Depois, incluí uma etapa rápida de conferência no meu processo. Desde então, não tive mais esse problema, e aprendi a perceber erros cedo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-06",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "During a busy season, our team had to move to a new system in just three weeks. I organized short daily check-ins so everyone knew their tasks. We finished two days early, and the new system ran without major problems.",
+   "pt": "Em uma época movimentada, nossa equipe teve que migrar para um sistema novo em apenas três semanas. Organizei reuniões rápidas todos os dias para que todos soubessem as suas tarefas. Terminamos dois dias antes, e o sistema novo funcionou sem grandes problemas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-07",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "I try to break big problems into small steps and focus on one at a time. When things get busy, I make a quick list of priorities and ask for help if I need it. That keeps me calm, and it usually helps the whole team.",
+   "pt": "Procuro dividir problemas grandes em passos pequenos e focar em um de cada vez. Quando o trabalho aperta, faço uma lista rápida de prioridades e peço ajuda se precisar. Isso me mantém calmo e, em geral, ajuda a equipe toda.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-08",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "I enjoyed my last job and learned a lot there. But I was ready for new challenges, and there wasn’t much room to grow. I’m looking for a place where I can take on more responsibility, and this role looks like a great step.",
+   "pt": "Gostei do meu último emprego e aprendi muito lá. Mas eu estava pronto para novos desafios, e não havia muito espaço para crescer. Busco um lugar onde eu possa assumir mais responsabilidade, e esta vaga parece um ótimo passo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-09",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "I bring experience, a strong sense of responsibility, and a real interest in helping the team succeed. I learn quickly, I communicate clearly, and I follow through. I believe I could start contributing quickly and keep improving over time.",
+   "pt": "Trago experiência, um forte senso de responsabilidade e interesse real em ajudar a equipe a ter sucesso. Aprendo rápido, me comunico com clareza e cumpro o que prometo. Acredito que poderia começar a contribuir logo e continuar melhorando com o tempo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-10",
+   "kind": "career-answer",
+   "group": "core",
+   "text": "Yes, I do. What does a typical day look like in this role? And what would success look like in the first three months? I’d also love to hear what you enjoy most about working here.",
+   "pt": "Sim, tenho. Como é um dia típico nesta função? E como seria o sucesso nos primeiros três meses? Também adoraria saber do que você mais gosta em trabalhar aqui.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-11",
+   "kind": "career-answer",
+   "group": "health",
+   "text": "I’ve always wanted to help people in a very practical way. During my training, I saw how much a calm, kind professional can change someone’s day. That’s what keeps me motivated, and it’s why I want to keep working in this field.",
+   "pt": "Sempre quis ajudar as pessoas de um jeito bem prático. Durante a formação, vi o quanto um profissional calmo e gentil pode mudar o dia de alguém. É isso que me mantém motivado, e é por isso que quero continuar nesta área.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-12",
+   "kind": "career-answer",
+   "group": "health",
+   "text": "I once cared for a patient who was very upset about waiting. I listened first, apologized for the delay, and explained what was happening. He calmed down, and later he thanked me. I’ve learned that listening is often the most important step.",
+   "pt": "Certa vez cuidei de um paciente muito irritado com a espera. Primeiro ouvi, pedi desculpas pelo atraso e expliquei o que estava acontecendo. Ele se acalmou e depois me agradeceu. Aprendi que ouvir costuma ser o passo mais importante.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-13",
+   "kind": "career-answer",
+   "group": "health",
+   "text": "I start by checking what affects safety first. Then I sort the rest by how quickly it needs attention. If I’m unsure, I ask a colleague or a supervisor. This way, nothing important is missed, and I stay organized under pressure.",
+   "pt": "Começo verificando o que afeta a segurança. Depois organizo o resto pela urgência. Se tenho dúvida, pergunto a um colega ou supervisor. Assim, nada importante é esquecido, e me mantenho organizado sob pressão.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-14",
+   "kind": "career-answer",
+   "group": "health",
+   "text": "I treat every patient’s information as confidential. I only share it with people who need it for care, I log out of systems when I step away, and I never discuss cases in public places. Privacy is part of building trust.",
+   "pt": "Trato as informações de cada paciente como confidenciais. Só compartilho com quem precisa para o cuidado, saio dos sistemas quando me afasto e nunca converso sobre casos em lugares públicos. A privacidade faz parte de construir confiança.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-15",
+   "kind": "career-answer",
+   "group": "health",
+   "text": "I listen carefully and write only what was said or done. I use clear medical terms, review my notes before submitting them, and ask the provider when something is unclear. Accuracy matters because other people rely on those notes.",
+   "pt": "Escuto com atenção e escrevo apenas o que foi dito ou feito. Uso termos médicos claros, reviso minhas anotações antes de enviar e pergunto ao profissional quando algo não está claro. A precisão importa porque outras pessoas dependem dessas anotações.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-16",
+   "kind": "career-answer",
+   "group": "support",
+   "text": "A customer once contacted us angry about a late delivery. I apologized, checked the order, and found it was stuck at a depot. I arranged a new shipment and called her the next day to confirm. She stayed with us and left a very kind review.",
+   "pt": "Uma cliente entrou em contato muito brava com um atraso na entrega. Pedi desculpas, verifiquei o pedido e descobri que estava parado num depósito. Providenciei um novo envio e liguei para ela no dia seguinte para confirmar. Ela continuou conosco e deixou uma avaliação muito gentil.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-17",
+   "kind": "career-answer",
+   "group": "support",
+   "text": "I try to avoid technical terms and use short steps. I also check that the person understands before moving on, with a quick question like, does that make sense so far? If needed, I send the steps in writing so they can follow along.",
+   "pt": "Evito termos técnicos e uso passos curtos. Também confirmo que a pessoa entendeu antes de seguir, com uma pergunta rápida como: faz sentido até aqui? Se for preciso, envio os passos por escrito para ela acompanhar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-18",
+   "kind": "career-answer",
+   "group": "support",
+   "text": "I’d be honest and tell the customer I’m going to find out. Then I’d check our resources or ask a teammate, and I’d follow up as soon as I have the answer. Being honest builds more trust than guessing.",
+   "pt": "Eu seria honesto e diria ao cliente que vou descobrir. Depois consultaria os nossos recursos ou perguntaria a um colega, e retornaria assim que tivesse a resposta. Ser honesto gera mais confiança do que adivinhar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-19",
+   "kind": "career-answer",
+   "group": "support",
+   "text": "I remind myself that it’s new for them, even if it’s the hundredth time for me. I take a breath, stay friendly, and try a different explanation. Sometimes a small change in wording makes everything click.",
+   "pt": "Lembro a mim mesmo que é novidade para eles, mesmo que seja a centésima vez para mim. Respiro, continuo simpático e tento explicar de outro jeito. Às vezes uma pequena mudança nas palavras faz tudo fazer sentido.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-20",
+   "kind": "career-answer",
+   "group": "support",
+   "text": "I keep a daily plan, set clear working hours, and use a task list. I also communicate often with my team, so nobody has to guess what I’m doing. A tidy workspace and short breaks help me stay focused.",
+   "pt": "Mantenho um plano diário, defino horários de trabalho claros e uso uma lista de tarefas. Também me comunico com frequência com a equipe, para ninguém ter que adivinhar o que estou fazendo. Um espaço arrumado e pausas curtas me ajudam a manter o foco.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-01",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Hi, this is Mark from Brightline. Thanks for taking my call.",
+   "pt": "Oi, aqui é o Mark, da Brightline. Obrigado por atender a minha ligação.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-02",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Hi Mark, thanks for calling. I’m glad to talk with you.",
+   "pt": "Oi, Mark, obrigada pela ligação. Fico feliz em conversar com você.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-03",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Great. Let’s start simple. Can you tell me a little about yourself?",
+   "pt": "Ótimo. Vamos começar de forma simples. Pode me contar um pouco sobre você?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-04",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Of course. I’m an operations coordinator, and I’ve spent the last four years keeping schedules and teams on track. I enjoy solving problems and working with people.",
+   "pt": "Claro. Sou coordenadora de operações e passei os últimos quatro anos mantendo escalas e equipes no ritmo. Gosto de resolver problemas e de trabalhar com pessoas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-05",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Nice. What interests you about this position?",
+   "pt": "Legal. O que lhe interessa nesta vaga?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-06",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "I like that it’s customer-focused, and it matches my experience. I’m also looking for a team where I can keep learning.",
+   "pt": "Gosto de que seja focada no cliente e combina com a minha experiência. Também busco uma equipe onde eu continue aprendendo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-07",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Tell me about a challenge you handled recently.",
+   "pt": "Conte sobre um desafio que você resolveu recentemente.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-08",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Sure. Last month, a supplier delayed a shipment. I called our customers early, offered new dates, and found a backup supplier. Everyone was happy with how we handled it.",
+   "pt": "Claro. No mês passado, um fornecedor atrasou uma remessa. Avisei os clientes cedo, ofereci novas datas e encontrei um fornecedor reserva. Todos ficaram satisfeitos com a forma como lidamos.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-09",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "That’s great to hear. Do you have any questions for me?",
+   "pt": "Que bom ouvir isso. Você tem alguma pergunta para mim?",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-10",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Yes. What would success look like in the first three months?",
+   "pt": "Sim. Como seria o sucesso nos primeiros três meses?",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc1-11",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Good question. We’d like you to be fully comfortable with our tools and leading small projects. I’ll send you the next steps by email.",
+   "pt": "Boa pergunta. Queremos que você esteja bem à vontade com as nossas ferramentas e liderando pequenos projetos. Vou enviar os próximos passos por e-mail.",
+   "native": false,
+   "voice": "en-US-AndrewNeural"
+  },
+  {
+   "id": "cc1-12",
+   "kind": "career-conversation",
+   "group": "cc1",
+   "text": "Thank you so much. I really enjoyed our conversation.",
+   "pt": "Muito obrigada. Gostei muito da nossa conversa.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "cc2-01",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Welcome, and thanks for joining us today. Can you hear me okay?",
+   "pt": "Bem-vindo, e obrigada por participar hoje. Está me ouvindo bem?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-02",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Yes, loud and clear. Thank you for having me.",
+   "pt": "Sim, perfeitamente. Obrigado por me receber.",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "cc2-03",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Perfect. Tell me what draws you to medical scribing.",
+   "pt": "Perfeito. Conte o que o atrai no trabalho de medical scribe.",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-04",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "I’ve worked in healthcare for years, and I enjoy the details of patient care. I’d like to support providers so they can focus on their patients.",
+   "pt": "Trabalho na área da saúde há anos e gosto dos detalhes do cuidado ao paciente. Quero apoiar os profissionais para que eles possam focar nos pacientes.",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "cc2-05",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "How comfortable are you with medical terminology?",
+   "pt": "Qual é o seu nível de conforto com a terminologia médica?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-06",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Very comfortable. I use it every day, and I’m always learning new terms. If I’m unsure, I ask for clarification.",
+   "pt": "Bastante confortável. Uso todos os dias e estou sempre aprendendo termos novos. Se tenho dúvida, peço esclarecimento.",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "cc2-07",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "This job needs fast and accurate typing. How do you make sure your notes are correct?",
+   "pt": "Este trabalho exige digitação rápida e precisa. Como você garante que as suas anotações estejam corretas?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-08",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "I listen carefully, write only what I hear, and review before I submit. Accuracy matters because other people rely on those notes.",
+   "pt": "Escuto com atenção, escrevo só o que ouço e reviso antes de enviar. A precisão importa porque outras pessoas dependem dessas anotações.",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "cc2-09",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "How do you handle patient privacy?",
+   "pt": "Como você lida com a privacidade do paciente?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-10",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "I treat everything as confidential and only share information with people who need it for care.",
+   "pt": "Trato tudo como confidencial e só compartilho informações com quem precisa delas para o cuidado.",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "cc2-11",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Wonderful. Do you have any questions for us?",
+   "pt": "Ótimo. Você tem alguma pergunta para nós?",
+   "native": false,
+   "voice": "en-US-JennyNeural"
+  },
+  {
+   "id": "cc2-12",
+   "kind": "career-conversation",
+   "group": "cc2",
+   "text": "Yes. How is the training structured for new scribes?",
+   "pt": "Sim. Como é estruturado o treinamento para novos scribes?",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "ca-01-1",
+   "kind": "career-answer-part",
+   "group": "ca-01",
+   "text": "Sure.",
+   "pt": "Claro.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-01-2",
+   "kind": "career-answer-part",
+   "group": "ca-01",
+   "text": "Right now I’m an operations coordinator at a logistics company, where I manage schedules and keep our team on track.",
+   "pt": "Atualmente sou coordenador de operações em uma empresa de logística, onde cuido de escalas e mantenho a equipe no ritmo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-01-3",
+   "kind": "career-answer-part",
+   "group": "ca-01",
+   "text": "Before that, I worked in customer support, which taught me how to stay calm and explain things clearly.",
+   "pt": "Antes disso, trabalhei em atendimento ao cliente, o que me ensinou a manter a calma e a explicar as coisas com clareza.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-01-4",
+   "kind": "career-answer-part",
+   "group": "ca-01",
+   "text": "I’m excited about this role because it combines both, and I’d love to grow with your team.",
+   "pt": "Estou animado com esta vaga porque ela une as duas coisas, e adoraria crescer com a sua equipe.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-02-1",
+   "kind": "career-answer-part",
+   "group": "ca-02",
+   "text": "Honestly, a few things stand out.",
+   "pt": "Sinceramente, alguns pontos me chamam a atenção.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-02-2",
+   "kind": "career-answer-part",
+   "group": "ca-02",
+   "text": "The role matches my experience, and I like that your team puts customers first.",
+   "pt": "A vaga combina com a minha experiência, e gosto de que a sua equipe coloque o cliente em primeiro lugar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-02-3",
+   "kind": "career-answer-part",
+   "group": "ca-02",
+   "text": "I also want to work somewhere I can keep learning.",
+   "pt": "Também quero trabalhar num lugar onde eu continue aprendendo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-02-4",
+   "kind": "career-answer-part",
+   "group": "ca-02",
+   "text": "From what I’ve read, your company does that well, and I’d be glad to contribute.",
+   "pt": "Pelo que li, a sua empresa faz isso bem, e ficaria feliz em contribuir.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-03-1",
+   "kind": "career-answer-part",
+   "group": "ca-03",
+   "text": "I’d say I’m organized and I communicate clearly.",
+   "pt": "Diria que sou organizado e me comunico com clareza.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-03-2",
+   "kind": "career-answer-part",
+   "group": "ca-03",
+   "text": "For example, last quarter I created a shared tracker that cut missed deadlines in half.",
+   "pt": "Por exemplo, no último trimestre criei um painel compartilhado que reduziu pela metade os prazos perdidos.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-03-3",
+   "kind": "career-answer-part",
+   "group": "ca-03",
+   "text": "People on my team told me it made their work much easier.",
+   "pt": "As pessoas da equipe me disseram que isso facilitou muito o trabalho delas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-04-1",
+   "kind": "career-answer-part",
+   "group": "ca-04",
+   "text": "I used to struggle with delegating, because I wanted everything done my way.",
+   "pt": "Eu tinha dificuldade em delegar, porque queria tudo feito do meu jeito.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-04-2",
+   "kind": "career-answer-part",
+   "group": "ca-04",
+   "text": "I’ve been working on it by sharing clear instructions and trusting my teammates.",
+   "pt": "Venho trabalhando nisso passando instruções claras e confiando nos colegas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-04-3",
+   "kind": "career-answer-part",
+   "group": "ca-04",
+   "text": "It’s made me faster, and my team has grown more confident too.",
+   "pt": "Isso me deixou mais rápido, e a equipe também ganhou confiança.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-05-1",
+   "kind": "career-answer-part",
+   "group": "ca-05",
+   "text": "Last year I sent a report with the wrong numbers.",
+   "pt": "No ano passado enviei um relatório com números errados.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-05-2",
+   "kind": "career-answer-part",
+   "group": "ca-05",
+   "text": "As soon as I noticed, I told my manager and sent a corrected version within the hour.",
+   "pt": "Assim que percebi, avisei o meu gestor e mandei uma versão corrigida em menos de uma hora.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-05-3",
+   "kind": "career-answer-part",
+   "group": "ca-05",
+   "text": "Then I added a quick double-check step to my process.",
+   "pt": "Depois, incluí uma etapa rápida de conferência no meu processo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-05-4",
+   "kind": "career-answer-part",
+   "group": "ca-05",
+   "text": "Since then, I haven’t had that problem again, and I learned to catch errors early.",
+   "pt": "Desde então, não tive mais esse problema, e aprendi a perceber erros cedo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-06-1",
+   "kind": "career-answer-part",
+   "group": "ca-06",
+   "text": "During a busy season, our team had to move to a new system in just three weeks.",
+   "pt": "Em uma época movimentada, nossa equipe teve que migrar para um sistema novo em apenas três semanas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-06-2",
+   "kind": "career-answer-part",
+   "group": "ca-06",
+   "text": "I organized short daily check-ins so everyone knew their tasks.",
+   "pt": "Organizei reuniões rápidas todos os dias para que todos soubessem as suas tarefas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-06-3",
+   "kind": "career-answer-part",
+   "group": "ca-06",
+   "text": "We finished two days early, and the new system ran without major problems.",
+   "pt": "Terminamos dois dias antes, e o sistema novo funcionou sem grandes problemas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-07-1",
+   "kind": "career-answer-part",
+   "group": "ca-07",
+   "text": "I try to break big problems into small steps and focus on one at a time.",
+   "pt": "Procuro dividir problemas grandes em passos pequenos e focar em um de cada vez.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-07-2",
+   "kind": "career-answer-part",
+   "group": "ca-07",
+   "text": "When things get busy, I make a quick list of priorities and ask for help if I need it.",
+   "pt": "Quando o trabalho aperta, faço uma lista rápida de prioridades e peço ajuda se precisar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-07-3",
+   "kind": "career-answer-part",
+   "group": "ca-07",
+   "text": "That keeps me calm, and it usually helps the whole team.",
+   "pt": "Isso me mantém calmo e, em geral, ajuda a equipe toda.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-08-1",
+   "kind": "career-answer-part",
+   "group": "ca-08",
+   "text": "I enjoyed my last job and learned a lot there.",
+   "pt": "Gostei do meu último emprego e aprendi muito lá.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-08-2",
+   "kind": "career-answer-part",
+   "group": "ca-08",
+   "text": "But I was ready for new challenges, and there wasn’t much room to grow.",
+   "pt": "Mas eu estava pronto para novos desafios, e não havia muito espaço para crescer.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-08-3",
+   "kind": "career-answer-part",
+   "group": "ca-08",
+   "text": "I’m looking for a place where I can take on more responsibility, and this role looks like a great step.",
+   "pt": "Busco um lugar onde eu possa assumir mais responsabilidade, e esta vaga parece um ótimo passo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-09-1",
+   "kind": "career-answer-part",
+   "group": "ca-09",
+   "text": "I bring experience, a strong sense of responsibility, and a real interest in helping the team succeed.",
+   "pt": "Trago experiência, um forte senso de responsabilidade e interesse real em ajudar a equipe a ter sucesso.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-09-2",
+   "kind": "career-answer-part",
+   "group": "ca-09",
+   "text": "I learn quickly, I communicate clearly, and I follow through.",
+   "pt": "Aprendo rápido, me comunico com clareza e cumpro o que prometo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-09-3",
+   "kind": "career-answer-part",
+   "group": "ca-09",
+   "text": "I believe I could start contributing quickly and keep improving over time.",
+   "pt": "Acredito que poderia começar a contribuir logo e continuar melhorando com o tempo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-10-1",
+   "kind": "career-answer-part",
+   "group": "ca-10",
+   "text": "Yes, I do.",
+   "pt": "Sim, tenho.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-10-2",
+   "kind": "career-answer-part",
+   "group": "ca-10",
+   "text": "What does a typical day look like in this role?",
+   "pt": "Como é um dia típico nesta função?",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-10-3",
+   "kind": "career-answer-part",
+   "group": "ca-10",
+   "text": "And what would success look like in the first three months?",
+   "pt": "E como seria o sucesso nos primeiros três meses?",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-10-4",
+   "kind": "career-answer-part",
+   "group": "ca-10",
+   "text": "I’d also love to hear what you enjoy most about working here.",
+   "pt": "Também adoraria saber do que você mais gosta em trabalhar aqui.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-11-1",
+   "kind": "career-answer-part",
+   "group": "ca-11",
+   "text": "I’ve always wanted to help people in a very practical way.",
+   "pt": "Sempre quis ajudar as pessoas de um jeito bem prático.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-11-2",
+   "kind": "career-answer-part",
+   "group": "ca-11",
+   "text": "During my training, I saw how much a calm, kind professional can change someone’s day.",
+   "pt": "Durante a formação, vi o quanto um profissional calmo e gentil pode mudar o dia de alguém.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-11-3",
+   "kind": "career-answer-part",
+   "group": "ca-11",
+   "text": "That’s what keeps me motivated, and it’s why I want to keep working in this field.",
+   "pt": "É isso que me mantém motivado, e é por isso que quero continuar nesta área.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-12-1",
+   "kind": "career-answer-part",
+   "group": "ca-12",
+   "text": "I once cared for a patient who was very upset about waiting.",
+   "pt": "Certa vez cuidei de um paciente muito irritado com a espera.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-12-2",
+   "kind": "career-answer-part",
+   "group": "ca-12",
+   "text": "I listened first, apologized for the delay, and explained what was happening.",
+   "pt": "Primeiro ouvi, pedi desculpas pelo atraso e expliquei o que estava acontecendo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-12-3",
+   "kind": "career-answer-part",
+   "group": "ca-12",
+   "text": "He calmed down, and later he thanked me.",
+   "pt": "Ele se acalmou e depois me agradeceu.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-12-4",
+   "kind": "career-answer-part",
+   "group": "ca-12",
+   "text": "I’ve learned that listening is often the most important step.",
+   "pt": "Aprendi que ouvir costuma ser o passo mais importante.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-13-1",
+   "kind": "career-answer-part",
+   "group": "ca-13",
+   "text": "I start by checking what affects safety first.",
+   "pt": "Começo verificando o que afeta a segurança.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-13-2",
+   "kind": "career-answer-part",
+   "group": "ca-13",
+   "text": "Then I sort the rest by how quickly it needs attention.",
+   "pt": "Depois organizo o resto pela urgência.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-13-3",
+   "kind": "career-answer-part",
+   "group": "ca-13",
+   "text": "If I’m unsure, I ask a colleague or a supervisor.",
+   "pt": "Se tenho dúvida, pergunto a um colega ou supervisor.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-13-4",
+   "kind": "career-answer-part",
+   "group": "ca-13",
+   "text": "This way, nothing important is missed, and I stay organized under pressure.",
+   "pt": "Assim, nada importante é esquecido, e me mantenho organizado sob pressão.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-14-1",
+   "kind": "career-answer-part",
+   "group": "ca-14",
+   "text": "I treat every patient’s information as confidential.",
+   "pt": "Trato as informações de cada paciente como confidenciais.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-14-2",
+   "kind": "career-answer-part",
+   "group": "ca-14",
+   "text": "I only share it with people who need it for care, I log out of systems when I step away, and I never discuss cases in public places.",
+   "pt": "Só compartilho com quem precisa para o cuidado, saio dos sistemas quando me afasto e nunca converso sobre casos em lugares públicos.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-14-3",
+   "kind": "career-answer-part",
+   "group": "ca-14",
+   "text": "Privacy is part of building trust.",
+   "pt": "A privacidade faz parte de construir confiança.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-15-1",
+   "kind": "career-answer-part",
+   "group": "ca-15",
+   "text": "I listen carefully and write only what was said or done.",
+   "pt": "Escuto com atenção e escrevo apenas o que foi dito ou feito.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-15-2",
+   "kind": "career-answer-part",
+   "group": "ca-15",
+   "text": "I use clear medical terms, review my notes before submitting them, and ask the provider when something is unclear.",
+   "pt": "Uso termos médicos claros, reviso minhas anotações antes de enviar e pergunto ao profissional quando algo não está claro.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-15-3",
+   "kind": "career-answer-part",
+   "group": "ca-15",
+   "text": "Accuracy matters because other people rely on those notes.",
+   "pt": "A precisão importa porque outras pessoas dependem dessas anotações.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-16-1",
+   "kind": "career-answer-part",
+   "group": "ca-16",
+   "text": "A customer once contacted us angry about a late delivery.",
+   "pt": "Uma cliente entrou em contato muito brava com um atraso na entrega.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-16-2",
+   "kind": "career-answer-part",
+   "group": "ca-16",
+   "text": "I apologized, checked the order, and found it was stuck at a depot.",
+   "pt": "Pedi desculpas, verifiquei o pedido e descobri que estava parado num depósito.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-16-3",
+   "kind": "career-answer-part",
+   "group": "ca-16",
+   "text": "I arranged a new shipment and called her the next day to confirm.",
+   "pt": "Providenciei um novo envio e liguei para ela no dia seguinte para confirmar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-16-4",
+   "kind": "career-answer-part",
+   "group": "ca-16",
+   "text": "She stayed with us and left a very kind review.",
+   "pt": "Ela continuou conosco e deixou uma avaliação muito gentil.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-17-1",
+   "kind": "career-answer-part",
+   "group": "ca-17",
+   "text": "I try to avoid technical terms and use short steps.",
+   "pt": "Evito termos técnicos e uso passos curtos.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-17-2",
+   "kind": "career-answer-part",
+   "group": "ca-17",
+   "text": "I also check that the person understands before moving on, with a quick question like, does that make sense so far?",
+   "pt": "Também confirmo que a pessoa entendeu antes de seguir, com uma pergunta rápida como: faz sentido até aqui?",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-17-3",
+   "kind": "career-answer-part",
+   "group": "ca-17",
+   "text": "If needed, I send the steps in writing so they can follow along.",
+   "pt": "Se for preciso, envio os passos por escrito para ela acompanhar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-18-1",
+   "kind": "career-answer-part",
+   "group": "ca-18",
+   "text": "I’d be honest and tell the customer I’m going to find out.",
+   "pt": "Eu seria honesto e diria ao cliente que vou descobrir.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-18-2",
+   "kind": "career-answer-part",
+   "group": "ca-18",
+   "text": "Then I’d check our resources or ask a teammate, and I’d follow up as soon as I have the answer.",
+   "pt": "Depois consultaria os nossos recursos ou perguntaria a um colega, e retornaria assim que tivesse a resposta.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-18-3",
+   "kind": "career-answer-part",
+   "group": "ca-18",
+   "text": "Being honest builds more trust than guessing.",
+   "pt": "Ser honesto gera mais confiança do que adivinhar.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-19-1",
+   "kind": "career-answer-part",
+   "group": "ca-19",
+   "text": "I remind myself that it’s new for them, even if it’s the hundredth time for me.",
+   "pt": "Lembro a mim mesmo que é novidade para eles, mesmo que seja a centésima vez para mim.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-19-2",
+   "kind": "career-answer-part",
+   "group": "ca-19",
+   "text": "I take a breath, stay friendly, and try a different explanation.",
+   "pt": "Respiro, continuo simpático e tento explicar de outro jeito.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-19-3",
+   "kind": "career-answer-part",
+   "group": "ca-19",
+   "text": "Sometimes a small change in wording makes everything click.",
+   "pt": "Às vezes uma pequena mudança nas palavras faz tudo fazer sentido.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-20-1",
+   "kind": "career-answer-part",
+   "group": "ca-20",
+   "text": "I keep a daily plan, set clear working hours, and use a task list.",
+   "pt": "Mantenho um plano diário, defino horários de trabalho claros e uso uma lista de tarefas.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-20-2",
+   "kind": "career-answer-part",
+   "group": "ca-20",
+   "text": "I also communicate often with my team, so nobody has to guess what I’m doing.",
+   "pt": "Também me comunico com frequência com a equipe, para ninguém ter que adivinhar o que estou fazendo.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "ca-20-3",
+   "kind": "career-answer-part",
+   "group": "ca-20",
+   "text": "A tidy workspace and short breaks help me stay focused.",
+   "pt": "Um espaço arrumado e pausas curtas me ajudam a manter o foco.",
+   "native": false,
+   "voice": "en-US-AriaNeural"
   }
  ]
 }

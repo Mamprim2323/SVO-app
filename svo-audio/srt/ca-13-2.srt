@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,126
+Then I sort the rest by how quickly
+
+2
+00:00:02,089 --> 00:00:03,179
+it needs attention.

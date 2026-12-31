@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,242
+Hi, this is Mark from Brightline.
+
+2
+00:00:02,576 --> 00:00:03,903
+Thanks for taking my call.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,337
+My task was to organize the schedule so
+
+2
+00:00:02,300 --> 00:00:03,653
+nobody was overloaded.

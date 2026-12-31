@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,758
+We finished two days early,
+
+2
+00:00:01,958 --> 00:00:04,666
+and the new system ran without major problems.

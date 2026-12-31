@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,600
+Sorry, the connection dropped for a moment.
+
+2
+00:00:03,461 --> 00:00:05,142
+Could you repeat the last part?

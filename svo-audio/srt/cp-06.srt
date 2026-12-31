@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,363
+It’s nice to meet you.
+
+2
+00:00:02,224 --> 00:00:03,971
+Thank you for taking the time to talk
+
+3
+00:00:03,934 --> 00:00:04,774
+with me today.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,495
+I also communicate often with my team,
+
+2
+00:00:02,787 --> 00:00:04,797
+so nobody has to guess what I’m doing.

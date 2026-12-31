@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,347
+How do you explain a complicated problem in
+
+2
+00:00:02,311 --> 00:00:03,229
+simple words?

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,587
+I handle pressure by breaking big problems into
+
+2
+00:00:02,550 --> 00:00:03,561
+small steps.

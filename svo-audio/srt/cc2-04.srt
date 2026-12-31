@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:01,824
+I’ve worked in healthcare for years,
+
+2
+00:00:01,958 --> 00:00:04,218
+and I enjoy the details of patient care.
+
+3
+00:00:05,105 --> 00:00:07,155
+I’d like to support providers so they can
+
+4
+00:00:07,132 --> 00:00:08,524
+focus on their patients.

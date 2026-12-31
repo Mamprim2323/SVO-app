@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,732
+Yes, loud and clear.
+
+2
+00:00:02,592 --> 00:00:04,011
+Thank you for having me.

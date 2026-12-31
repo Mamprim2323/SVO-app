@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,824
+Sometimes a small change in wording makes everything
+
+2
+00:00:02,787 --> 00:00:03,310
+click.

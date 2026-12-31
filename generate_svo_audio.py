@@ -224,6 +224,8 @@ async def main_async(args):
     kinds = {aliases.get(k.strip(), k.strip()) for k in args.only.split(",")} if args.only else None
     if kinds and "ai" in kinds:  # --only ai = AI phrases + AI conversations
         kinds |= {"ai-phrase", "ai-conversation"}
+    if kinds and "career" in kinds:  # --only career = interview phrases, questions, model answers (whole and sentence by sentence) and the two interviews
+        kinds |= {"career-phrase", "career-question", "career-answer", "career-answer-part", "career-conversation"}
     if kinds and "games" in kinds:  # --only games = word search terms + SVO Drop sentences + Word Chain words
         kinds |= {"wordsearch", "drop", "wordchain"}
     wanted = {i.strip() for i in args.ids.split(",")} if args.ids else None
@@ -324,7 +326,7 @@ def main():
     ap = argparse.ArgumentParser(description="Pre-generate SVO audio (.mp3), subtitles (.srt) and manifest.json with Edge TTS.")
     ap.add_argument("--content", help="path to svo-content.json (default: next to this script)")
     ap.add_argument("--out", help="output folder (default: svo-audio next to this script)")
-    ap.add_argument("--only", help="comma list: phrase,essential,conversation,vocab,ai-phrases,ai-convs,wordsearch (ws),drop,wordchain (wc)  or an essential group: daily,travel,work  (ai = ai-phrases + ai-convs, games = wordsearch + drop)")
+    ap.add_argument("--only", help="comma list: phrase,essential,conversation,vocab,ai-phrases,ai-convs,wordsearch (ws),drop,wordchain (wc),career  or an essential group: daily,travel,work  (ai = ai-phrases + ai-convs, games = wordsearch + drop)")
     ap.add_argument("--ids", help="comma list of ids to (re)generate, e.g. es-travel-01,cv1-001")
     ap.add_argument("--limit", type=int, help="generate only the first N items (good for a quick test)")
     ap.add_argument("--voice", help="force one voice for everything, e.g. en-US-AriaNeural")

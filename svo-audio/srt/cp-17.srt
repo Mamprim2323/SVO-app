@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,468
+I made a mistake once,
+
+2
+00:00:01,616 --> 00:00:03,666
+and I took responsibility right away.

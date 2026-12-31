@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,403
+If needed, I send the steps in writing
+
+2
+00:00:02,366 --> 00:00:03,732
+so they can follow along.

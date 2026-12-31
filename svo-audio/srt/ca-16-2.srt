@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,232
+I apologized, checked the order,
+
+2
+00:00:02,445 --> 00:00:04,258
+and found it was stuck at a depot.

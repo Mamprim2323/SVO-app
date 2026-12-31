@@ -1,0 +1,31 @@
+1
+00:00:00,103 --> 00:00:02,705
+A customer once contacted us angry about a
+
+2
+00:00:02,668 --> 00:00:05,603
+late delivery. I apologized,
+
+3
+00:00:05,737 --> 00:00:06,629
+checked the order,
+
+4
+00:00:06,842 --> 00:00:08,655
+and found it was stuck at a depot.
+
+5
+00:00:09,526 --> 00:00:11,629
+I arranged a new shipment and called her
+
+6
+00:00:11,592 --> 00:00:13,089
+the next day to confirm.
+
+7
+00:00:13,947 --> 00:00:15,932
+She stayed with us and left a very
+
+8
+00:00:15,895 --> 00:00:16,774
+kind review.

@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,732
+I also check that the person understands before
+
+2
+00:00:02,695 --> 00:00:04,995
+moving on, with a quick question like,
+
+3
+00:00:05,168 --> 00:00:06,758
+does that make sense so far?

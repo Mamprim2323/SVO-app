@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,376
+I try to break big problems into small
+
+2
+00:00:02,339 --> 00:00:04,600
+steps and focus on one at a time.

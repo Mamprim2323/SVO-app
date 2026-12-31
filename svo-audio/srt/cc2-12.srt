@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,537
+Yes. How is the training structured for new
+
+2
+00:00:03,500 --> 00:00:04,208
+scribes?

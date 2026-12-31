@@ -1,0 +1,27 @@
+1
+00:00:00,103 --> 00:00:02,468
+I try to avoid technical terms and use
+
+2
+00:00:02,432 --> 00:00:05,866
+short steps. I also check that the person
+
+3
+00:00:05,829 --> 00:00:07,497
+understands before moving on,
+
+4
+00:00:07,737 --> 00:00:09,155
+with a quick question like,
+
+5
+00:00:09,329 --> 00:00:10,918
+does that make sense so far?
+
+6
+00:00:11,789 --> 00:00:14,089
+If needed, I send the steps in writing
+
+7
+00:00:14,053 --> 00:00:15,418
+so they can follow along.

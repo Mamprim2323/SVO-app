@@ -1,0 +1,31 @@
+1
+00:00:00,103 --> 00:00:02,047
+Last year I sent a report with the
+
+2
+00:00:02,011 --> 00:00:05,089
+wrong numbers. As soon as I noticed,
+
+3
+00:00:05,303 --> 00:00:07,537
+I told my manager and sent a corrected
+
+4
+00:00:07,500 --> 00:00:08,761
+version within the hour.
+
+5
+00:00:09,618 --> 00:00:11,918
+Then I added a quick double-check step to
+
+6
+00:00:11,882 --> 00:00:14,576
+my process. Since then,
+
+7
+00:00:14,724 --> 00:00:16,484
+I haven’t had that problem again,
+
+8
+00:00:16,671 --> 00:00:18,445
+and I learned to catch errors early.

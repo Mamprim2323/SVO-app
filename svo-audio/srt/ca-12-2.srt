@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,205
+I listened first,
+
+2
+00:00:01,353 --> 00:00:02,811
+apologized for the delay,
+
+3
+00:00:03,024 --> 00:00:04,718
+and explained what was happening.

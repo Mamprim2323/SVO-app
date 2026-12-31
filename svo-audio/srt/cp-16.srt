@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,837
+One area I’m working on is delegating tasks
+
+2
+00:00:02,800 --> 00:00:03,626
+more often.

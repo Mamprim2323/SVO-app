@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,297
+Thanks for having me.
+
+2
+00:00:02,158 --> 00:00:03,708
+I’m really glad to be here.

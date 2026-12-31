@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,008
+I once cared for a patient who was
+
+2
+00:00:01,971 --> 00:00:03,482
+very upset about waiting.

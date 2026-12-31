@@ -1,0 +1,35 @@
+1
+00:00:00,103 --> 00:00:02,008
+I once cared for a patient who was
+
+2
+00:00:01,971 --> 00:00:03,482
+very upset about waiting.
+
+3
+00:00:04,342 --> 00:00:05,445
+I listened first,
+
+4
+00:00:05,592 --> 00:00:07,050
+apologized for the delay,
+
+5
+00:00:07,263 --> 00:00:08,958
+and explained what was happening.
+
+6
+00:00:09,829 --> 00:00:10,826
+He calmed down,
+
+7
+00:00:10,961 --> 00:00:12,287
+and later he thanked me.
+
+8
+00:00:13,158 --> 00:00:15,366
+I’ve learned that listening is often the most
+
+9
+00:00:15,329 --> 00:00:16,392
+important step.

@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:01,955
+Great. Let’s start simple.
+
+2
+00:00:02,287 --> 00:00:04,021
+Can you tell me a little about yourself?

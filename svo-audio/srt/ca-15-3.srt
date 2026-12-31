@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,061
+Accuracy matters because other people rely on those
+
+2
+00:00:03,024 --> 00:00:03,626
+notes.

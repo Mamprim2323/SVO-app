@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,692
+Last year, our team was short-staffed during a
+
+2
+00:00:02,655 --> 00:00:03,797
+very busy week.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,179
+I left my last job because I wanted
+
+2
+00:00:02,142 --> 00:00:03,205
+new challenges.

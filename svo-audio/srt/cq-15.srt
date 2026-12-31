@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:02,203
+How do you make sure your documentation is
+
+2
+00:00:02,166 --> 00:00:02,716
+accurate?

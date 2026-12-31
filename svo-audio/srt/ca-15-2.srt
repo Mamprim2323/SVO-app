@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,837
+I use clear medical terms,
+
+2
+00:00:02,011 --> 00:00:03,929
+review my notes before submitting them,
+
+3
+00:00:04,182 --> 00:00:06,745
+and ask the provider when something is unclear.

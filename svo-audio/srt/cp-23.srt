@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,495
+I always try to understand the problem before
+
+2
+00:00:02,458 --> 00:00:03,718
+I offer a solution.

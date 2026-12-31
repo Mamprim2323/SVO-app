@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,429
+Welcome, and thanks for joining us today.
+
+2
+00:00:03,289 --> 00:00:04,484
+Can you hear me okay?

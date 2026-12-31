@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,705
+A customer once contacted us angry about a
+
+2
+00:00:02,668 --> 00:00:03,640
+late delivery.

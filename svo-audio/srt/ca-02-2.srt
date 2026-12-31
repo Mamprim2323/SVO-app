@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:02,021
+The role matches my experience,
+
+2
+00:00:02,274 --> 00:00:04,311
+and I like that your team puts customers
+
+3
+00:00:04,274 --> 00:00:04,863
+first.

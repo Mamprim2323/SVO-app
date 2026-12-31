@@ -1,0 +1,19 @@
+1
+00:00:00,103 --> 00:00:01,139
+I listen carefully,
+
+2
+00:00:01,313 --> 00:00:02,416
+write only what I hear,
+
+3
+00:00:02,616 --> 00:00:04,047
+and review before I submit.
+
+4
+00:00:04,934 --> 00:00:07,879
+Accuracy matters because other people rely on those
+
+5
+00:00:07,855 --> 00:00:08,353
+notes.

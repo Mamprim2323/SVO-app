@@ -1,0 +1,11 @@
+1
+00:00:00,103 --> 00:00:01,403
+During a busy season,
+
+2
+00:00:01,603 --> 00:00:03,126
+our team had to move to a new
+
+3
+00:00:03,089 --> 00:00:04,824
+system in just three weeks.

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,863
+Since then, I haven’t had that problem again,
+
+2
+00:00:03,050 --> 00:00:04,824
+and I learned to catch errors early.

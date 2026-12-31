@@ -1,0 +1,23 @@
+1
+00:00:00,103 --> 00:00:01,403
+During a busy season,
+
+2
+00:00:01,603 --> 00:00:03,126
+our team had to move to a new
+
+3
+00:00:03,089 --> 00:00:04,824
+system in just three weeks.
+
+4
+00:00:05,684 --> 00:00:08,682
+I organized short daily check-ins so everyone knew
+
+5
+00:00:08,645 --> 00:00:12,063
+their tasks. We finished two days early,
+
+6
+00:00:12,263 --> 00:00:14,971
+and the new system ran without major problems.

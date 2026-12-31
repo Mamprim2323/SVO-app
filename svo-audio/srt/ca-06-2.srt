@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,100
+I organized short daily check-ins so everyone knew
+
+2
+00:00:03,063 --> 00:00:03,968
+their tasks.

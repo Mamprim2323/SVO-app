@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,403
+Then I added a quick double-check step to
+
+2
+00:00:02,366 --> 00:00:03,350
+my process.

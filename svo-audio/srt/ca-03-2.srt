@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,126
+For example, last quarter I created a shared
+
+2
+00:00:03,089 --> 00:00:05,534
+tracker that cut missed deadlines in half.
