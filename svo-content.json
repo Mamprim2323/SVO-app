@@ -20025,6 +20025,9006 @@
    "pt": "Um espaço arrumado e pausas curtas me ajudam a manter o foco.",
    "native": false,
    "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-act",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "act",
+   "pt": "agir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-adjust",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "adjust",
+   "pt": "ajustar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-admire",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "admire",
+   "pt": "admirar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-advise",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "advise",
+   "pt": "aconselhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-afford",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "afford",
+   "pt": "ter condições de pagar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-announce",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "announce",
+   "pt": "anunciar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-apologize",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "apologize",
+   "pt": "pedir desculpas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-appear",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "appear",
+   "pt": "aparecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-apply",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "apply",
+   "pt": "candidatar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-approve",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "approve",
+   "pt": "aprovar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-argue",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "argue",
+   "pt": "discutir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-arrange",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "arrange",
+   "pt": "organizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-attach",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "attach",
+   "pt": "anexar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-avoid",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "avoid",
+   "pt": "evitar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bend",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bend",
+   "pt": "dobrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bite",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bite",
+   "pt": "morder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-blow",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "blow",
+   "pt": "soprar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bounce",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bounce",
+   "pt": "quicar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bury",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bury",
+   "pt": "enterrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-calculate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "calculate",
+   "pt": "calcular",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chase",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chase",
+   "pt": "perseguir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chew",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chew",
+   "pt": "mastigar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-clap",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "clap",
+   "pt": "aplaudir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-complain",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "complain",
+   "pt": "reclamar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-confirm",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "confirm",
+   "pt": "confirmar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-consider",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "consider",
+   "pt": "considerar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-copy",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "copy",
+   "pt": "copiar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cross",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cross",
+   "pt": "cruzar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-crush",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "crush",
+   "pt": "esmagar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-deliver",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "deliver",
+   "pt": "entregar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-depend",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "depend",
+   "pt": "depender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-deserve",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "deserve",
+   "pt": "merecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-destroy",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "destroy",
+   "pt": "destruir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-develop",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "develop",
+   "pt": "desenvolver",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dig",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dig",
+   "pt": "cavar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disagree",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disagree",
+   "pt": "discordar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-discuss",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "discuss",
+   "pt": "debater",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-divide",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "divide",
+   "pt": "dividir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-download",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "download",
+   "pt": "baixar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-drag",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "drag",
+   "pt": "arrastar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-educate",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "educate",
+   "pt": "educar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-employ",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "employ",
+   "pt": "empregar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-encourage",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "encourage",
+   "pt": "encorajar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-escape",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "escape",
+   "pt": "escapar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-examine",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "examine",
+   "pt": "examinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exist",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exist",
+   "pt": "existir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-expect",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "expect",
+   "pt": "esperar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fasten",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fasten",
+   "pt": "prender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-feed",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "feed",
+   "pt": "alimentar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fetch",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fetch",
+   "pt": "buscar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fill",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fill",
+   "pt": "encher",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-flow",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "flow",
+   "pt": "fluir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-freeze",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "freeze",
+   "pt": "congelar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gain",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gain",
+   "pt": "ganhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-glow",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "glow",
+   "pt": "brilhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-greet",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "greet",
+   "pt": "cumprimentar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-handle",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "handle",
+   "pt": "lidar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hang",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hang",
+   "pt": "pendurar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-happen",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "happen",
+   "pt": "acontecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-heat",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "heat",
+   "pt": "esquentar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hire",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hire",
+   "pt": "contratar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hunt",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hunt",
+   "pt": "caçar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-ignore",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "ignore",
+   "pt": "ignorar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-impress",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "impress",
+   "pt": "impressionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-inform",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "inform",
+   "pt": "informar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-insist",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "insist",
+   "pt": "insistir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-install",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "install",
+   "pt": "instalar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-introduce",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "introduce",
+   "pt": "apresentar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-investigate",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "investigate",
+   "pt": "investigar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-kick",
+   "kind": "wordchain",
+   "group": "k",
+   "text": "kick",
+   "pt": "chutar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lack",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lack",
+   "pt": "faltar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-land",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "land",
+   "pt": "aterrissar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lay",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lay",
+   "pt": "colocar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lean",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lean",
+   "pt": "inclinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-load",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "load",
+   "pt": "carregar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-locate",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "locate",
+   "pt": "localizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-manage",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "manage",
+   "pt": "gerenciar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mark",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mark",
+   "pt": "marcar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-marry",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "marry",
+   "pt": "casar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mention",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mention",
+   "pt": "mencionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mind",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mind",
+   "pt": "importar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-melt",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "melt",
+   "pt": "derreter",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nod",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nod",
+   "pt": "acenar com a cabeça",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-obey",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "obey",
+   "pt": "obedecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-observe",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "observe",
+   "pt": "observar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-obtain",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "obtain",
+   "pt": "obter",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-occur",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "occur",
+   "pt": "ocorrer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-operate",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "operate",
+   "pt": "operar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-own",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "own",
+   "pt": "possuir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pass",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pass",
+   "pt": "passar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-perform",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "perform",
+   "pt": "executar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-permit",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "permit",
+   "pt": "permitir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pour",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pour",
+   "pt": "despejar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-praise",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "praise",
+   "pt": "elogiar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-predict",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "predict",
+   "pt": "prever",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-prepare",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "prepare",
+   "pt": "preparar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-press",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "press",
+   "pt": "pressionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pretend",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pretend",
+   "pt": "fingir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-prevent",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "prevent",
+   "pt": "prevenir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-print",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "print",
+   "pt": "imprimir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-produce",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "produce",
+   "pt": "produzir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-protect",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "protect",
+   "pt": "proteger",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-prove",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "prove",
+   "pt": "provar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-publish",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "publish",
+   "pt": "publicar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-punish",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "punish",
+   "pt": "punir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-qualify",
+   "kind": "wordchain",
+   "group": "q",
+   "text": "qualify",
+   "pt": "qualificar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-react",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "react",
+   "pt": "reagir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recall",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recall",
+   "pt": "recordar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recognize",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recognize",
+   "pt": "reconhecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recommend",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recommend",
+   "pt": "recomendar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-record",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "record",
+   "pt": "gravar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recycle",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recycle",
+   "pt": "reciclar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-refer",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "refer",
+   "pt": "referir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reflect",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reflect",
+   "pt": "refletir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rely",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rely",
+   "pt": "contar com",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-remain",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "remain",
+   "pt": "permanecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-remind",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "remind",
+   "pt": "lembrar alguém",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rent",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rent",
+   "pt": "alugar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-request",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "request",
+   "pt": "solicitar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rescue",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rescue",
+   "pt": "resgatar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reserve",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reserve",
+   "pt": "reservar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-respond",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "respond",
+   "pt": "responder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-retire",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "retire",
+   "pt": "aposentar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reveal",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reveal",
+   "pt": "revelar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-roll",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "roll",
+   "pt": "rolar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rub",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rub",
+   "pt": "esfregar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-satisfy",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "satisfy",
+   "pt": "satisfazer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scare",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scare",
+   "pt": "assustar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scratch",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scratch",
+   "pt": "arranhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-select",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "select",
+   "pt": "selecionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-separate",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "separate",
+   "pt": "separar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-settle",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "settle",
+   "pt": "estabelecer-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shine",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shine",
+   "pt": "brilhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shut",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shut",
+   "pt": "fechar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sign",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sign",
+   "pt": "assinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slide",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slide",
+   "pt": "deslizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-smell",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "smell",
+   "pt": "cheirar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spell",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spell",
+   "pt": "soletrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spill",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spill",
+   "pt": "derramar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-split",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "split",
+   "pt": "dividir ao meio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spread",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spread",
+   "pt": "espalhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-squeeze",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "squeeze",
+   "pt": "apertar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stare",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stare",
+   "pt": "encarar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-steal",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "steal",
+   "pt": "roubar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stick",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stick",
+   "pt": "colar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stretch",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stretch",
+   "pt": "esticar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suffer",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suffer",
+   "pt": "sofrer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suggest",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suggest",
+   "pt": "sugerir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-supply",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "supply",
+   "pt": "fornecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suppose",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suppose",
+   "pt": "supor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surround",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surround",
+   "pt": "cercar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-survive",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "survive",
+   "pt": "sobreviver",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suspect",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suspect",
+   "pt": "suspeitar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-swallow",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "swallow",
+   "pt": "engolir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-swing",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "swing",
+   "pt": "balançar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tap",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tap",
+   "pt": "bater de leve",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tend",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tend",
+   "pt": "tender a",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-thank",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "thank",
+   "pt": "agradecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-touch",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "touch",
+   "pt": "tocar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-translate",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "translate",
+   "pt": "traduzir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trap",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trap",
+   "pt": "prender numa armadilha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-treat",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "treat",
+   "pt": "tratar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trick",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trick",
+   "pt": "enganar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-twist",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "twist",
+   "pt": "torcer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-unite",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "unite",
+   "pt": "unir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-upload",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "upload",
+   "pt": "enviar arquivo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vote",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vote",
+   "pt": "votar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-waste",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "waste",
+   "pt": "desperdiçar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-welcome",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "welcome",
+   "pt": "dar boas-vindas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-accident",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "accident",
+   "pt": "acidente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-account",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "account",
+   "pt": "conta bancária",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-advice",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "advice",
+   "pt": "conselho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-agreement",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "agreement",
+   "pt": "acordo formal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-amount",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "amount",
+   "pt": "quantia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-anger",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "anger",
+   "pt": "raiva",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-apartment",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "apartment",
+   "pt": "apartamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-appointment",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "appointment",
+   "pt": "consulta marcada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-argument",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "argument",
+   "pt": "discussão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-arrival",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "arrival",
+   "pt": "chegada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-article",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "article",
+   "pt": "artigo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-atmosphere",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "atmosphere",
+   "pt": "atmosfera",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-attitude",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "attitude",
+   "pt": "atitude",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-badge",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "badge",
+   "pt": "crachá",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-balance",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "balance",
+   "pt": "equilíbrio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-barrier",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "barrier",
+   "pt": "barreira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bath",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bath",
+   "pt": "banho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-beginner",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "beginner",
+   "pt": "iniciante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-behavior",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "behavior",
+   "pt": "comportamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-biscuit",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "biscuit",
+   "pt": "biscoito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-blanket",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "blanket",
+   "pt": "cobertor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-boundary",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "boundary",
+   "pt": "limite",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bubble",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bubble",
+   "pt": "bolha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bundle",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bundle",
+   "pt": "pacote",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-burden",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "burden",
+   "pt": "fardo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cabin",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cabin",
+   "pt": "cabine",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-calendar",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "calendar",
+   "pt": "calendário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-candle",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "candle",
+   "pt": "vela",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-canvas",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "canvas",
+   "pt": "tela de pintura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cartoon",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cartoon",
+   "pt": "desenho animado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cause",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cause",
+   "pt": "causa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-celebration",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "celebration",
+   "pt": "celebração",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cement",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cement",
+   "pt": "cimento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-certificate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "certificate",
+   "pt": "certificado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chain",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chain",
+   "pt": "corrente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-channel",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "channel",
+   "pt": "canal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-charity",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "charity",
+   "pt": "caridade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cheese",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cheese",
+   "pt": "queijo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chimney",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chimney",
+   "pt": "chaminé",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cigarette",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cigarette",
+   "pt": "cigarro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-circle",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "circle",
+   "pt": "círculo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-climate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "climate",
+   "pt": "clima",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cloth",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cloth",
+   "pt": "tecido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-clue",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "clue",
+   "pt": "pista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-collar",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "collar",
+   "pt": "colarinho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-comment",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "comment",
+   "pt": "comentário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-compass",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "compass",
+   "pt": "bússola",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-competition",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "competition",
+   "pt": "competição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-condition",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "condition",
+   "pt": "condição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-conference",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "conference",
+   "pt": "conferência",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-connection",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "connection",
+   "pt": "conexão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-contract",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "contract",
+   "pt": "contrato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-conversation",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "conversation",
+   "pt": "conversa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-corner",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "corner",
+   "pt": "esquina",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-costume",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "costume",
+   "pt": "fantasia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-courage",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "courage",
+   "pt": "coragem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-crown",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "crown",
+   "pt": "coroa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cushion",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cushion",
+   "pt": "almofada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-damage",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "damage",
+   "pt": "dano",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-debate",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "debate",
+   "pt": "debate",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-decision",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "decision",
+   "pt": "decisão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-delivery",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "delivery",
+   "pt": "entrega",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-department",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "department",
+   "pt": "departamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-design",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "design",
+   "pt": "projeto de design",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-detail",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "detail",
+   "pt": "detalhe",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-diary",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "diary",
+   "pt": "diário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-diet",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "diet",
+   "pt": "dieta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disaster",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disaster",
+   "pt": "desastre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-discount",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "discount",
+   "pt": "desconto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dish",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dish",
+   "pt": "prato de comida",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-division",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "division",
+   "pt": "divisão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-document",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "document",
+   "pt": "documento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-duty",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "duty",
+   "pt": "dever",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-echo",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "echo",
+   "pt": "eco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-edge",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "edge",
+   "pt": "beirada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-effort",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "effort",
+   "pt": "esforço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-election",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "election",
+   "pt": "eleição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-entrance",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "entrance",
+   "pt": "entrada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-envelope",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "envelope",
+   "pt": "envelope",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-equipment",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "equipment",
+   "pt": "equipamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-error",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "error",
+   "pt": "erro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-event",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "event",
+   "pt": "evento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exam",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exam",
+   "pt": "prova escolar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-example",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "example",
+   "pt": "exemplo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-expert",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "expert",
+   "pt": "especialista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-explanation",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "explanation",
+   "pt": "explicação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fabric",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fabric",
+   "pt": "tecido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-failure",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "failure",
+   "pt": "fracasso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-farm",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "farm",
+   "pt": "fazenda",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-feature",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "feature",
+   "pt": "característica",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fee",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fee",
+   "pt": "taxa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fiction",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fiction",
+   "pt": "ficção",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-figure",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "figure",
+   "pt": "figura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fortune",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fortune",
+   "pt": "fortuna",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frame",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frame",
+   "pt": "moldura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-freedom",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "freedom",
+   "pt": "liberdade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gallery",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gallery",
+   "pt": "galeria",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-garbage",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "garbage",
+   "pt": "lixo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gesture",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gesture",
+   "pt": "gesto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-giant",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "giant",
+   "pt": "gigante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gossip",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gossip",
+   "pt": "fofoca",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-grain",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "grain",
+   "pt": "grão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-guide",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "guide",
+   "pt": "guia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-habit",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "habit",
+   "pt": "hábito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-headline",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "headline",
+   "pt": "manchete",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-height",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "height",
+   "pt": "altura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-helmet",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "helmet",
+   "pt": "capacete",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hero",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hero",
+   "pt": "herói",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hook",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hook",
+   "pt": "gancho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-horizon",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "horizon",
+   "pt": "horizonte",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-humor",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "humor",
+   "pt": "humor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-illness",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "illness",
+   "pt": "doença",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-insurance",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "insurance",
+   "pt": "seguro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-interview",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "interview",
+   "pt": "entrevista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-invitation",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "invitation",
+   "pt": "convite",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-landscape",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "landscape",
+   "pt": "paisagem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-leader",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "leader",
+   "pt": "líder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-leaf",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "leaf",
+   "pt": "folha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lecture",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lecture",
+   "pt": "palestra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-liberty",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "liberty",
+   "pt": "liberdade política",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-license",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "license",
+   "pt": "licença",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-limit",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "limit",
+   "pt": "limite",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-link",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "link",
+   "pt": "vínculo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-liquid",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "liquid",
+   "pt": "líquido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lobby",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lobby",
+   "pt": "saguão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-luck",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "luck",
+   "pt": "sorte",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-magazine",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "magazine",
+   "pt": "revista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-magic",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "magic",
+   "pt": "magia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mail",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mail",
+   "pt": "correspondência",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-manner",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "manner",
+   "pt": "maneira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-master",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "master",
+   "pt": "mestre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-material",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "material",
+   "pt": "material",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-memory",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "memory",
+   "pt": "memória",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-method",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "method",
+   "pt": "método",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-model",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "model",
+   "pt": "modelo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-monster",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "monster",
+   "pt": "monstro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-motor",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "motor",
+   "pt": "motor elétrico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-movement",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "movement",
+   "pt": "movimento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mystery",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mystery",
+   "pt": "mistério",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nation",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nation",
+   "pt": "nação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-newspaper",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "newspaper",
+   "pt": "jornal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-notice",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "notice",
+   "pt": "aviso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-object",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "object",
+   "pt": "objeto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-occasion",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "occasion",
+   "pt": "ocasião",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-offer",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "offer",
+   "pt": "oferta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-officer",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "officer",
+   "pt": "oficial",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-opinion",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "opinion",
+   "pt": "opinião",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-order",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "order",
+   "pt": "pedido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pace",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pace",
+   "pt": "ritmo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-package",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "package",
+   "pt": "pacote postal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pair",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pair",
+   "pt": "par",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-parade",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "parade",
+   "pt": "desfile",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-parcel",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "parcel",
+   "pt": "encomenda",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-partner",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "partner",
+   "pt": "parceiro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-path",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "path",
+   "pt": "trilha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pattern",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pattern",
+   "pt": "padrão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-peace",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "peace",
+   "pt": "paz",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-penalty",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "penalty",
+   "pt": "pênalti",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-percent",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "percent",
+   "pt": "por cento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-period",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "period",
+   "pt": "período",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-permission",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "permission",
+   "pt": "permissão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-personality",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "personality",
+   "pt": "personalidade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pipe",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pipe",
+   "pt": "cano",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pleasure",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pleasure",
+   "pt": "prazer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plenty",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plenty",
+   "pt": "abundância",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plot",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plot",
+   "pt": "enredo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-poem",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "poem",
+   "pt": "poema",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-poison",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "poison",
+   "pt": "veneno",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-policy",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "policy",
+   "pt": "política",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pollution",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pollution",
+   "pt": "poluição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-population",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "population",
+   "pt": "população",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-position",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "position",
+   "pt": "posição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-poster",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "poster",
+   "pt": "cartaz",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-powder",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "powder",
+   "pt": "pó",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-power",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "power",
+   "pt": "poder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-practice",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "practice",
+   "pt": "prática",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-prayer",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "prayer",
+   "pt": "oração",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pressure",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pressure",
+   "pt": "pressão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pride",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pride",
+   "pt": "orgulho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-process",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "process",
+   "pt": "processo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-progress",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "progress",
+   "pt": "progresso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-project",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "project",
+   "pt": "projeto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-promise",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "promise",
+   "pt": "promessa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-property",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "property",
+   "pt": "propriedade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-protest",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "protest",
+   "pt": "protesto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-publisher",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "publisher",
+   "pt": "editora",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-purpose",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "purpose",
+   "pt": "propósito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-quarter",
+   "kind": "wordchain",
+   "group": "q",
+   "text": "quarter",
+   "pt": "trimestre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-radio",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "radio",
+   "pt": "rádio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rail",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rail",
+   "pt": "trilho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-range",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "range",
+   "pt": "alcance",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rate",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rate",
+   "pt": "taxa de juros",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reaction",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reaction",
+   "pt": "reação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reason",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reason",
+   "pt": "motivo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-region",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "region",
+   "pt": "região",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-relationship",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "relationship",
+   "pt": "relacionamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-religion",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "religion",
+   "pt": "religião",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-repair",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "repair",
+   "pt": "conserto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-report",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "report",
+   "pt": "relatório",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-research",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "research",
+   "pt": "pesquisa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-resource",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "resource",
+   "pt": "recurso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-respect",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "respect",
+   "pt": "respeito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-result",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "result",
+   "pt": "resultado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reward",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reward",
+   "pt": "recompensa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rhythm",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rhythm",
+   "pt": "ritmo musical",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-risk",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "risk",
+   "pt": "risco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-robot",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "robot",
+   "pt": "robô",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rocket",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rocket",
+   "pt": "foguete",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-romance",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "romance",
+   "pt": "romance amoroso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rule",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rule",
+   "pt": "regra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rumor",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rumor",
+   "pt": "boato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-safety",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "safety",
+   "pt": "segurança",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sample",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sample",
+   "pt": "amostra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-satellite",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "satellite",
+   "pt": "satélite",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scale",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scale",
+   "pt": "escala",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scene",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scene",
+   "pt": "cena",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-science",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "science",
+   "pt": "ciência",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-script",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "script",
+   "pt": "roteiro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-secret",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "secret",
+   "pt": "segredo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-section",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "section",
+   "pt": "seção",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sense",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sense",
+   "pt": "sentido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-series",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "series",
+   "pt": "série",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-service",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "service",
+   "pt": "serviço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shadow",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shadow",
+   "pt": "sombra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shape",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shape",
+   "pt": "forma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shelter",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shelter",
+   "pt": "abrigo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-silence",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "silence",
+   "pt": "silêncio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-skill",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "skill",
+   "pt": "habilidade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slogan",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slogan",
+   "pt": "slogan",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-solution",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "solution",
+   "pt": "solução",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sort",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sort",
+   "pt": "tipo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-source",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "source",
+   "pt": "fonte",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-space",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "space",
+   "pt": "espaço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spirit",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spirit",
+   "pt": "espírito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sport",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sport",
+   "pt": "esporte",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-staff",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "staff",
+   "pt": "funcionários",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stage",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stage",
+   "pt": "palco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-standard",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "standard",
+   "pt": "padrão de qualidade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-statue",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "statue",
+   "pt": "estátua",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-steam",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "steam",
+   "pt": "vapor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-steel",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "steel",
+   "pt": "aço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-step",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "step",
+   "pt": "passo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-storm",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "storm",
+   "pt": "tempestade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-strategy",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "strategy",
+   "pt": "estratégia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-strength",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "strength",
+   "pt": "força",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stress",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stress",
+   "pt": "estresse",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-structure",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "structure",
+   "pt": "estrutura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-studio",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "studio",
+   "pt": "estúdio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-style",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "style",
+   "pt": "estilo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-success",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "success",
+   "pt": "sucesso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suggestion",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suggestion",
+   "pt": "sugestão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surface",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surface",
+   "pt": "superfície",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surprise",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surprise",
+   "pt": "surpresa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-survey",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "survey",
+   "pt": "pesquisa de opinião",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-symbol",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "symbol",
+   "pt": "símbolo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-system",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "system",
+   "pt": "sistema",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-target",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "target",
+   "pt": "alvo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-task",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "task",
+   "pt": "tarefa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-technology",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "technology",
+   "pt": "tecnologia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tent",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tent",
+   "pt": "barraca",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-term",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "term",
+   "pt": "termo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-theory",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "theory",
+   "pt": "teoria",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-thread",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "thread",
+   "pt": "linha de costura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tool",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tool",
+   "pt": "ferramenta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-topic",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "topic",
+   "pt": "tópico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tourist",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tourist",
+   "pt": "turista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tradition",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tradition",
+   "pt": "tradição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trouble",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trouble",
+   "pt": "problema",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trust",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trust",
+   "pt": "confiança",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-union",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "union",
+   "pt": "união",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-unit",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "unit",
+   "pt": "unidade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-universe",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "universe",
+   "pt": "universo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vacation",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vacation",
+   "pt": "férias",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-variety",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "variety",
+   "pt": "variedade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vehicle",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vehicle",
+   "pt": "veículo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-version",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "version",
+   "pt": "versão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-victory",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "victory",
+   "pt": "vitória",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-view",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "view",
+   "pt": "vista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-virus",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "virus",
+   "pt": "vírus",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vision",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vision",
+   "pt": "visão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-volume",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "volume",
+   "pt": "volume",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wage",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wage",
+   "pt": "salário por hora",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-warning",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "warning",
+   "pt": "aviso de perigo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wealth",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wealth",
+   "pt": "riqueza",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-weapon",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "weapon",
+   "pt": "arma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-weight",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "weight",
+   "pt": "peso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wheel",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wheel",
+   "pt": "roda",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-whistle",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "whistle",
+   "pt": "apito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wisdom",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wisdom",
+   "pt": "sabedoria",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-witness",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "witness",
+   "pt": "testemunha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-worker",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "worker",
+   "pt": "trabalhador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-world",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "world",
+   "pt": "mundo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-accurate",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "accurate",
+   "pt": "preciso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-actual",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "actual",
+   "pt": "real",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-alike",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "alike",
+   "pt": "parecido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-alive",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "alive",
+   "pt": "vivo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-annoyed",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "annoyed",
+   "pt": "irritado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-awful",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "awful",
+   "pt": "terrível",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-basic",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "basic",
+   "pt": "básico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-blind",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "blind",
+   "pt": "cego",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bold",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bold",
+   "pt": "ousado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-boring",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "boring",
+   "pt": "chato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-brave",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "brave",
+   "pt": "corajoso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-broad",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "broad",
+   "pt": "amplo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chilly",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chilly",
+   "pt": "frio leve",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-common",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "common",
+   "pt": "comum",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cruel",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cruel",
+   "pt": "cruel",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-decent",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "decent",
+   "pt": "decente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-delicious",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "delicious",
+   "pt": "delicioso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dense",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dense",
+   "pt": "denso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-different",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "different",
+   "pt": "diferente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-digital",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "digital",
+   "pt": "digital",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-eager",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "eager",
+   "pt": "ansioso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-enormous",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "enormous",
+   "pt": "enorme",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-essential",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "essential",
+   "pt": "essencial",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exact",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exact",
+   "pt": "exato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-excellent",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "excellent",
+   "pt": "excelente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exciting",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exciting",
+   "pt": "empolgante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-familiar",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "familiar",
+   "pt": "familiar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-famous",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "famous",
+   "pt": "famoso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fancy",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fancy",
+   "pt": "sofisticado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fat",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fat",
+   "pt": "gordo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-final",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "final",
+   "pt": "final",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fit",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fit",
+   "pt": "em forma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-formal",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "formal",
+   "pt": "formal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fragile",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fragile",
+   "pt": "frágil",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frequent",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frequent",
+   "pt": "frequente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-friendly",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "friendly",
+   "pt": "amigável",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frozen",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frozen",
+   "pt": "congelado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-glad",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "glad",
+   "pt": "contente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-golden",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "golden",
+   "pt": "dourado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-graceful",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "graceful",
+   "pt": "elegante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-guilty",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "guilty",
+   "pt": "culpado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-humble",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "humble",
+   "pt": "humilde",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-identical",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "identical",
+   "pt": "idêntico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-joyful",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "joyful",
+   "pt": "alegre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-junior",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "junior",
+   "pt": "júnior",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-keen",
+   "kind": "wordchain",
+   "group": "k",
+   "text": "keen",
+   "pt": "entusiasmado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-loose",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "loose",
+   "pt": "solto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lovely",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lovely",
+   "pt": "adorável",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-loyal",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "loyal",
+   "pt": "leal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mild",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mild",
+   "pt": "suave",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-naked",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "naked",
+   "pt": "nu",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nasty",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nasty",
+   "pt": "desagradável",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-necessary",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "necessary",
+   "pt": "necessário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-neutral",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "neutral",
+   "pt": "neutro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-noisy",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "noisy",
+   "pt": "barulhento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-odd",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "odd",
+   "pt": "estranho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-official",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "official",
+   "pt": "oficial",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-ordinary",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "ordinary",
+   "pt": "comum",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pale",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pale",
+   "pt": "pálido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plain",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plain",
+   "pt": "simples",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-poor",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "poor",
+   "pt": "pobre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-positive",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "positive",
+   "pt": "positivo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-private",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "private",
+   "pt": "privado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pure",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pure",
+   "pt": "puro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rare",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rare",
+   "pt": "raro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reliable",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reliable",
+   "pt": "confiável",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-selfish",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "selfish",
+   "pt": "egoísta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-senior",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "senior",
+   "pt": "sênior",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-severe",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "severe",
+   "pt": "severo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shiny",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shiny",
+   "pt": "brilhante de luz",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-silent",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "silent",
+   "pt": "silencioso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-silly",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "silly",
+   "pt": "bobo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-similar",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "similar",
+   "pt": "semelhante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sincere",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sincere",
+   "pt": "sincero",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slim",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slim",
+   "pt": "magro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slow",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slow",
+   "pt": "lento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-soft",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "soft",
+   "pt": "macio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-solid",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "solid",
+   "pt": "sólido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-special",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "special",
+   "pt": "especial",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-steady",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "steady",
+   "pt": "estável",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-steep",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "steep",
+   "pt": "íngreme",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stiff",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stiff",
+   "pt": "rígido",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stubborn",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stubborn",
+   "pt": "teimoso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stupid",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stupid",
+   "pt": "burro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suitable",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suitable",
+   "pt": "apropriado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sunny",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sunny",
+   "pt": "ensolarado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sure",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sure",
+   "pt": "certo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tidy",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tidy",
+   "pt": "arrumado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-unusual",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "unusual",
+   "pt": "incomum",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-upset",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "upset",
+   "pt": "chateado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-urgent",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "urgent",
+   "pt": "urgente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vast",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vast",
+   "pt": "vasto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-visible",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "visible",
+   "pt": "visível",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-weird",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "weird",
+   "pt": "esquisito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-whole",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "whole",
+   "pt": "todo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wicked",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wicked",
+   "pt": "malvado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wise",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wise",
+   "pt": "sábio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-abroad",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "abroad",
+   "pt": "no exterior",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-actually",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "actually",
+   "pt": "na verdade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-anyway",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "anyway",
+   "pt": "de qualquer forma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-apart",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "apart",
+   "pt": "separado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-badly",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "badly",
+   "pt": "mal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-barely",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "barely",
+   "pt": "mal e mal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-besides",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "besides",
+   "pt": "além disso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-carefully",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "carefully",
+   "pt": "com cuidado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-certainly",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "certainly",
+   "pt": "certamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-clearly",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "clearly",
+   "pt": "claramente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-closely",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "closely",
+   "pt": "de perto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-completely",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "completely",
+   "pt": "completamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-constantly",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "constantly",
+   "pt": "constantemente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-definitely",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "definitely",
+   "pt": "com certeza",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-directly",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "directly",
+   "pt": "diretamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-downstairs",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "downstairs",
+   "pt": "no andar de baixo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-eventually",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "eventually",
+   "pt": "eventualmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exactly",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exactly",
+   "pt": "exatamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-extremely",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "extremely",
+   "pt": "extremamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fairly",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fairly",
+   "pt": "razoavelmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-finally",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "finally",
+   "pt": "finalmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frankly",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frankly",
+   "pt": "francamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gently",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gently",
+   "pt": "suavemente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gradually",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gradually",
+   "pt": "gradualmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hardly",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hardly",
+   "pt": "dificilmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-highly",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "highly",
+   "pt": "altamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-immediately",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "immediately",
+   "pt": "imediatamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-indeed",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "indeed",
+   "pt": "de fato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lately",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lately",
+   "pt": "ultimamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mainly",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mainly",
+   "pt": "principalmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-meanwhile",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "meanwhile",
+   "pt": "enquanto isso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-merely",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "merely",
+   "pt": "meramente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mostly",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mostly",
+   "pt": "na maior parte",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nearly",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nearly",
+   "pt": "quase isso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nevertheless",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nevertheless",
+   "pt": "ainda assim",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-normally",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "normally",
+   "pt": "normalmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-obviously",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "obviously",
+   "pt": "obviamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-otherwise",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "otherwise",
+   "pt": "caso contrário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-perhaps",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "perhaps",
+   "pt": "talvez",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-possibly",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "possibly",
+   "pt": "possivelmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-probably",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "probably",
+   "pt": "provavelmente sim",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-properly",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "properly",
+   "pt": "adequadamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-quickly",
+   "kind": "wordchain",
+   "group": "q",
+   "text": "quickly",
+   "pt": "rapidamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rarely",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rarely",
+   "pt": "raramente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rather",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rather",
+   "pt": "bastante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recently",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recently",
+   "pt": "recentemente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-seriously",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "seriously",
+   "pt": "seriamente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shortly",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shortly",
+   "pt": "em breve",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-simply",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "simply",
+   "pt": "simplesmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slowly",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slowly",
+   "pt": "devagar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-suddenly",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "suddenly",
+   "pt": "de repente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surely",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surely",
+   "pt": "certamente sim",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-therefore",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "therefore",
+   "pt": "portanto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-thoroughly",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "thoroughly",
+   "pt": "completamente bem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-throughout",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "throughout",
+   "pt": "durante todo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tightly",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tightly",
+   "pt": "firmemente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-totally",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "totally",
+   "pt": "totalmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-truly",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "truly",
+   "pt": "verdadeiramente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-upstairs",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "upstairs",
+   "pt": "no andar de cima",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-alcohol",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "alcohol",
+   "pt": "álcool",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-anxiety",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "anxiety",
+   "pt": "ansiedade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-asthma",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "asthma",
+   "pt": "asma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-backache",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "backache",
+   "pt": "dor nas costas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bleeding",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bleeding",
+   "pt": "sangramento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bruise",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bruise",
+   "pt": "hematoma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cancer",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cancer",
+   "pt": "câncer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cardiac",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cardiac",
+   "pt": "cardíaco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cavity",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cavity",
+   "pt": "cárie",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chronic",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chronic",
+   "pt": "crônico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-crutch",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "crutch",
+   "pt": "muleta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-diabetes",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "diabetes",
+   "pt": "diabetes",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-diarrhea",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "diarrhea",
+   "pt": "diarreia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-discharge",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "discharge",
+   "pt": "alta hospitalar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-donor",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "donor",
+   "pt": "doador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-drip",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "drip",
+   "pt": "soro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-eyesight",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "eyesight",
+   "pt": "visão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fainting",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fainting",
+   "pt": "desmaio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fracture",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fracture",
+   "pt": "fratura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-gauze",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "gauze",
+   "pt": "gaze",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hearing",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hearing",
+   "pt": "audição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-heartbeat",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "heartbeat",
+   "pt": "batimento cardíaco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hygiene",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hygiene",
+   "pt": "higiene",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-immune",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "immune",
+   "pt": "imune",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-infant",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "infant",
+   "pt": "bebê pequeno",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-inject",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "inject",
+   "pt": "injetar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-insulin",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "insulin",
+   "pt": "insulina",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-joint",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "joint",
+   "pt": "articulação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lab",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lab",
+   "pt": "laboratório",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nausea",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nausea",
+   "pt": "náusea",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-nutrition",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "nutrition",
+   "pt": "nutrição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-operation",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "operation",
+   "pt": "operação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-oxygen",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "oxygen",
+   "pt": "oxigênio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pharmacy",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pharmacy",
+   "pt": "farmácia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-physician",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "physician",
+   "pt": "médico clínico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plaster",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plaster",
+   "pt": "gesso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pregnancy",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pregnancy",
+   "pt": "gravidez",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-prescription",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "prescription",
+   "pt": "receita médica",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rash",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rash",
+   "pt": "erupção",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rehab",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rehab",
+   "pt": "reabilitação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-relief",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "relief",
+   "pt": "alívio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scar",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scar",
+   "pt": "cicatriz",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-screening",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "screening",
+   "pt": "triagem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shot",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shot",
+   "pt": "injeção",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spine",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spine",
+   "pt": "coluna",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stitch",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stitch",
+   "pt": "ponto cirúrgico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stroke",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stroke",
+   "pt": "derrame",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-swelling",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "swelling",
+   "pt": "inchaço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-therapist",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "therapist",
+   "pt": "terapeuta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tissue",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tissue",
+   "pt": "tecido biológico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trauma",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trauma",
+   "pt": "trauma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-ulcer",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "ulcer",
+   "pt": "úlcera",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vitamin",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vitamin",
+   "pt": "vitamina",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vomit",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vomit",
+   "pt": "vômito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wheelchair",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wheelchair",
+   "pt": "cadeira de rodas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-airline",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "airline",
+   "pt": "companhia aérea",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-aisle",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "aisle",
+   "pt": "corredor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-baggage",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "baggage",
+   "pt": "bagagem de viagem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-boarding",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "boarding",
+   "pt": "embarque",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-booking",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "booking",
+   "pt": "reserva",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-brochure",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "brochure",
+   "pt": "folheto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-checkout",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "checkout",
+   "pt": "saída do hotel",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-customs",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "customs",
+   "pt": "alfândega",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-departure",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "departure",
+   "pt": "partida",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-destination",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "destination",
+   "pt": "destino",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-diving",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "diving",
+   "pt": "mergulho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exchange",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exchange",
+   "pt": "câmbio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fare",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fare",
+   "pt": "tarifa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-guidebook",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "guidebook",
+   "pt": "guia de viagem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-itinerary",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "itinerary",
+   "pt": "roteiro de viagem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-landmark",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "landmark",
+   "pt": "ponto turístico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-layover",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "layover",
+   "pt": "escala",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lodge",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lodge",
+   "pt": "pousada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-monument",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "monument",
+   "pt": "monumento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-navigation",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "navigation",
+   "pt": "navegação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-resort",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "resort",
+   "pt": "resort",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sightseeing",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sightseeing",
+   "pt": "passeio turístico",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-souvenir",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "souvenir",
+   "pt": "lembrança",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sunscreen",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sunscreen",
+   "pt": "protetor solar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-timetable",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "timetable",
+   "pt": "horário de transportes",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tourism",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tourism",
+   "pt": "turismo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trail",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trail",
+   "pt": "trilha de caminhada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-transfer",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "transfer",
+   "pt": "translado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-visa",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "visa",
+   "pt": "visto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-voyage",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "voyage",
+   "pt": "viagem de navio",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-agenda",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "agenda",
+   "pt": "pauta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-analysis",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "analysis",
+   "pt": "análise",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-assignment",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "assignment",
+   "pt": "tarefa de trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bonus",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bonus",
+   "pt": "bônus",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-briefing",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "briefing",
+   "pt": "reunião rápida",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-budget",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "budget",
+   "pt": "orçamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-campaign",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "campaign",
+   "pt": "campanha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-candidate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "candidate",
+   "pt": "candidato",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-colleague",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "colleague",
+   "pt": "colega",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-commission",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "commission",
+   "pt": "comissão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-committee",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "committee",
+   "pt": "comitê",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-competitor",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "competitor",
+   "pt": "concorrente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-consultant",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "consultant",
+   "pt": "consultor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-demand",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "demand",
+   "pt": "demanda",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-director",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "director",
+   "pt": "diretor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-employer",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "employer",
+   "pt": "empregador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-employee",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "employee",
+   "pt": "empregado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-expense",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "expense",
+   "pt": "despesa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-feedback",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "feedback",
+   "pt": "retorno",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-finance",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "finance",
+   "pt": "finanças",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-freelance",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "freelance",
+   "pt": "trabalho autônomo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-headquarters",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "headquarters",
+   "pt": "sede",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-intern",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "intern",
+   "pt": "estagiário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-invoice",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "invoice",
+   "pt": "fatura",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-leadership",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "leadership",
+   "pt": "liderança",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-marketing",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "marketing",
+   "pt": "marketing",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-negotiation",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "negotiation",
+   "pt": "negociação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-overtime",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "overtime",
+   "pt": "hora extra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-payroll",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "payroll",
+   "pt": "folha de pagamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-presentation",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "presentation",
+   "pt": "apresentação",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-promotion",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "promotion",
+   "pt": "promoção de cargo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-proposal",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "proposal",
+   "pt": "proposta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-recruiter",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "recruiter",
+   "pt": "recrutador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-remote",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "remote",
+   "pt": "remoto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reply",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reply",
+   "pt": "resposta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-retail",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "retail",
+   "pt": "varejo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sales",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sales",
+   "pt": "vendas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-salesman",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "salesman",
+   "pt": "vendedor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shareholder",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shareholder",
+   "pt": "acionista",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spreadsheet",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spreadsheet",
+   "pt": "planilha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-startup",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "startup",
+   "pt": "empresa nova",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-supplier",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "supplier",
+   "pt": "fornecedor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-supervisor",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "supervisor",
+   "pt": "supervisor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-teamwork",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "teamwork",
+   "pt": "trabalho em equipe",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trainee",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trainee",
+   "pt": "trainee",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-turnover",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "turnover",
+   "pt": "rotatividade",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-warehouse",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "warehouse",
+   "pt": "armazém",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-workload",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "workload",
+   "pt": "carga de trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-workplace",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "workplace",
+   "pt": "local de trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-workshop",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "workshop",
+   "pt": "oficina de trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-abandon",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "abandon",
+   "pt": "abandonar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-absorb",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "absorb",
+   "pt": "absorver",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-accompany",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "accompany",
+   "pt": "acompanhar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-accuse",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "accuse",
+   "pt": "acusar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-acquire",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "acquire",
+   "pt": "adquirir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-adapt",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "adapt",
+   "pt": "adaptar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-addict",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "addict",
+   "pt": "viciado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-adopt",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "adopt",
+   "pt": "adotar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-advance",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "advance",
+   "pt": "avançar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-alert",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "alert",
+   "pt": "alerta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-alter",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "alter",
+   "pt": "alterar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-amaze",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "amaze",
+   "pt": "surpreender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-amuse",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "amuse",
+   "pt": "divertir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-analyze",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "analyze",
+   "pt": "analisar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-anticipate",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "anticipate",
+   "pt": "antecipar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-appeal",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "appeal",
+   "pt": "apelar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-appreciate",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "appreciate",
+   "pt": "apreciar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-approach",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "approach",
+   "pt": "aproximar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-assemble",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "assemble",
+   "pt": "montar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-assist",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "assist",
+   "pt": "ajudar profissionalmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-assume",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "assume",
+   "pt": "presumir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-attempt",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "attempt",
+   "pt": "tentativa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-attract",
+   "kind": "wordchain",
+   "group": "a",
+   "text": "attract",
+   "pt": "atrair",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-behave",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "behave",
+   "pt": "comportar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bless",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bless",
+   "pt": "abençoar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-blink",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "blink",
+   "pt": "piscar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bother",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bother",
+   "pt": "incomodar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bump",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bump",
+   "pt": "bater em",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-burn",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "burn",
+   "pt": "queimar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-capture",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "capture",
+   "pt": "capturar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cheat",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cheat",
+   "pt": "trapacear",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-clarify",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "clarify",
+   "pt": "esclarecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-collapse",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "collapse",
+   "pt": "desabar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-combine",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "combine",
+   "pt": "combinar elementos",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-communicate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "communicate",
+   "pt": "comunicar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-compete",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "compete",
+   "pt": "competir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-concentrate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "concentrate",
+   "pt": "concentrar-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-conclude",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "conclude",
+   "pt": "concluir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-conduct",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "conduct",
+   "pt": "conduzir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-confuse",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "confuse",
+   "pt": "confundir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-consist",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "consist",
+   "pt": "consistir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-construct",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "construct",
+   "pt": "construir obra",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-consume",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "consume",
+   "pt": "consumir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-contact",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "contact",
+   "pt": "contatar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-contribute",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "contribute",
+   "pt": "contribuir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-convince",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "convince",
+   "pt": "convencer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cooperate",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cooperate",
+   "pt": "cooperar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-crash",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "crash",
+   "pt": "bater o carro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-create",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "create",
+   "pt": "criar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-criticize",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "criticize",
+   "pt": "criticar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cure",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cure",
+   "pt": "curar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dare",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dare",
+   "pt": "ousar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-deal",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "deal",
+   "pt": "lidar com",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-declare",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "declare",
+   "pt": "declarar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-decorate",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "decorate",
+   "pt": "decorar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-decrease",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "decrease",
+   "pt": "diminuir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-defeat",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "defeat",
+   "pt": "derrotar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-defend",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "defend",
+   "pt": "defender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-define",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "define",
+   "pt": "definir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-demonstrate",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "demonstrate",
+   "pt": "demonstrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-deny",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "deny",
+   "pt": "negar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-describe",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "describe",
+   "pt": "descrever em detalhe",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-desire",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "desire",
+   "pt": "desejar muito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-determine",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "determine",
+   "pt": "determinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-devote",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "devote",
+   "pt": "dedicar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dictate",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dictate",
+   "pt": "ditar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disappear",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disappear",
+   "pt": "desaparecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disappoint",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disappoint",
+   "pt": "decepcionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-discover",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "discover",
+   "pt": "descobrir algo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disgust",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disgust",
+   "pt": "enojar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dislike",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dislike",
+   "pt": "desgostar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-display",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "display",
+   "pt": "exibir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-distribute",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "distribute",
+   "pt": "distribuir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-disturb",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "disturb",
+   "pt": "perturbar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-donate",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "donate",
+   "pt": "doar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-edit",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "edit",
+   "pt": "editar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-eliminate",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "eliminate",
+   "pt": "eliminar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-embrace",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "embrace",
+   "pt": "abraçar com força",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-emerge",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "emerge",
+   "pt": "emergir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-emphasize",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "emphasize",
+   "pt": "enfatizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-enable",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "enable",
+   "pt": "permitir fazer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-engage",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "engage",
+   "pt": "envolver",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-enhance",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "enhance",
+   "pt": "melhorar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-ensure",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "ensure",
+   "pt": "garantir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-establish",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "establish",
+   "pt": "estabelecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-estimate",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "estimate",
+   "pt": "estimar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-evaluate",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "evaluate",
+   "pt": "avaliar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exceed",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exceed",
+   "pt": "exceder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exclaim",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exclaim",
+   "pt": "exclamar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-exhibit",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "exhibit",
+   "pt": "expor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-expand",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "expand",
+   "pt": "expandir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-explore",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "explore",
+   "pt": "explorar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-express",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "express",
+   "pt": "expressar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-extend",
+   "kind": "wordchain",
+   "group": "e",
+   "text": "extend",
+   "pt": "estender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fade",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fade",
+   "pt": "desbotar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-flash",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "flash",
+   "pt": "piscar luz",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-float",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "float",
+   "pt": "flutuar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-focus",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "focus",
+   "pt": "focar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-force",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "force",
+   "pt": "forçar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-form",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "form",
+   "pt": "formar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-found",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "found",
+   "pt": "fundar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frighten",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frighten",
+   "pt": "assustar muito",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fulfill",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fulfill",
+   "pt": "cumprir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-generate",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "generate",
+   "pt": "gerar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-govern",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "govern",
+   "pt": "governar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-grab",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "grab",
+   "pt": "agarrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-grant",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "grant",
+   "pt": "conceder",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hesitate",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hesitate",
+   "pt": "hesitar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-highlight",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "highlight",
+   "pt": "destacar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-identify",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "identify",
+   "pt": "identificar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-indicate",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "indicate",
+   "pt": "indicar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-influence",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "influence",
+   "pt": "influenciar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-inspire",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "inspire",
+   "pt": "inspirar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-intend",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "intend",
+   "pt": "pretender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-interrupt",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "interrupt",
+   "pt": "interromper",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-invest",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "invest",
+   "pt": "investir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-involve",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "involve",
+   "pt": "envolver pessoas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-issue",
+   "kind": "wordchain",
+   "group": "i",
+   "text": "issue",
+   "pt": "emitir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-justify",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "justify",
+   "pt": "justificar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-kill",
+   "kind": "wordchain",
+   "group": "k",
+   "text": "kill",
+   "pt": "matar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-launch",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "launch",
+   "pt": "lançar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lower",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lower",
+   "pt": "abaixar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-maintain",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "maintain",
+   "pt": "manter em bom estado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-massage",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "massage",
+   "pt": "massagear",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-memorize",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "memorize",
+   "pt": "memorizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-motivate",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "motivate",
+   "pt": "motivar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-navigate",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "navigate",
+   "pt": "navegar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-neglect",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "neglect",
+   "pt": "negligenciar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-notify",
+   "kind": "wordchain",
+   "group": "n",
+   "text": "notify",
+   "pt": "notificar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-offend",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "offend",
+   "pt": "ofender",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-organize",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "organize",
+   "pt": "organizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-overcome",
+   "kind": "wordchain",
+   "group": "o",
+   "text": "overcome",
+   "pt": "superar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-participate",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "participate",
+   "pt": "participar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-persuade",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "persuade",
+   "pt": "persuadir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plant",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plant",
+   "pt": "plantar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pray",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pray",
+   "pt": "rezar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-preserve",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "preserve",
+   "pt": "preservar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-promote",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "promote",
+   "pt": "promover",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-propose",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "propose",
+   "pt": "propor",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-provide",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "provide",
+   "pt": "fornecer serviço",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pursue",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pursue",
+   "pt": "perseguir objetivo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-quit",
+   "kind": "wordchain",
+   "group": "q",
+   "text": "quit",
+   "pt": "desistir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-raise",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "raise",
+   "pt": "levantar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reach",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reach",
+   "pt": "alcançar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-register",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "register",
+   "pt": "registrar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-regret",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "regret",
+   "pt": "arrepender-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reject",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reject",
+   "pt": "rejeitar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-release",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "release",
+   "pt": "liberar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-represent",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "represent",
+   "pt": "representar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-require",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "require",
+   "pt": "exigir condição",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-resist",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "resist",
+   "pt": "resistir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-restore",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "restore",
+   "pt": "restaurar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-restrict",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "restrict",
+   "pt": "restringir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-retrieve",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "retrieve",
+   "pt": "recuperar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-reverse",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "reverse",
+   "pt": "inverter",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rotate",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rotate",
+   "pt": "girar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-ruin",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "ruin",
+   "pt": "arruinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sail",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sail",
+   "pt": "navegar de barco",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-scan",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "scan",
+   "pt": "escanear",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-secure",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "secure",
+   "pt": "proteger acesso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-seize",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "seize",
+   "pt": "agarrar de repente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shock",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shock",
+   "pt": "chocar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sound",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sound",
+   "pt": "soar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-sponsor",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "sponsor",
+   "pt": "patrocinar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-state",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "state",
+   "pt": "declarar oficialmente",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-strengthen",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "strengthen",
+   "pt": "fortalecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-struggle",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "struggle",
+   "pt": "lutar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-submit",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "submit",
+   "pt": "enviar trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-substitute",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "substitute",
+   "pt": "substituir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-summarize",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "summarize",
+   "pt": "resumir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-supervise",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "supervise",
+   "pt": "supervisionar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surf",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surf",
+   "pt": "surfar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-surrender",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "surrender",
+   "pt": "render-se",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-switch",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "switch",
+   "pt": "trocar de lado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tackle",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tackle",
+   "pt": "enfrentar problema",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tolerate",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tolerate",
+   "pt": "tolerar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trace",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trace",
+   "pt": "rastrear",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-transform",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "transform",
+   "pt": "transformar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-tremble",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "tremble",
+   "pt": "tremer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-undergo",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "undergo",
+   "pt": "passar por",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-undo",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "undo",
+   "pt": "desfazer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-update",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "update",
+   "pt": "atualizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-upgrade",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "upgrade",
+   "pt": "melhorar versão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-urge",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "urge",
+   "pt": "instar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-utilize",
+   "kind": "wordchain",
+   "group": "u",
+   "text": "utilize",
+   "pt": "utilizar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vary",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vary",
+   "pt": "variar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-verify",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "verify",
+   "pt": "verificar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-violate",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "violate",
+   "pt": "violar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-volunteer",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "volunteer",
+   "pt": "ser voluntário",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-basket",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "basket",
+   "pt": "cesta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-blender",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "blender",
+   "pt": "liquidificador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-bleach",
+   "kind": "wordchain",
+   "group": "b",
+   "text": "bleach",
+   "pt": "água sanitária",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cabbage",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cabbage",
+   "pt": "couve",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-calculator",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "calculator",
+   "pt": "calculadora",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-canal",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "canal",
+   "pt": "canal de água",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-carton",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "carton",
+   "pt": "caixa de papelão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-chopstick",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "chopstick",
+   "pt": "palito oriental",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-clip",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "clip",
+   "pt": "clipe",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cocoa",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cocoa",
+   "pt": "cacau",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cottage",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cottage",
+   "pt": "chalé",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-crayon",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "crayon",
+   "pt": "giz de cera",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-cupboard",
+   "kind": "wordchain",
+   "group": "c",
+   "text": "cupboard",
+   "pt": "armário de cozinha",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dawn",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dawn",
+   "pt": "amanhecer",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-drain",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "drain",
+   "pt": "ralo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dryer",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dryer",
+   "pt": "secador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-duster",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "duster",
+   "pt": "espanador",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-dustbin",
+   "kind": "wordchain",
+   "group": "d",
+   "text": "dustbin",
+   "pt": "lata de lixo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-faucet",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "faucet",
+   "pt": "torneira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-fireplace",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "fireplace",
+   "pt": "lareira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-flashlight",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "flashlight",
+   "pt": "lanterna",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-foam",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "foam",
+   "pt": "espuma",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-frost",
+   "kind": "wordchain",
+   "group": "f",
+   "text": "frost",
+   "pt": "geada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-grill",
+   "kind": "wordchain",
+   "group": "g",
+   "text": "grill",
+   "pt": "churrasqueira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hammock",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hammock",
+   "pt": "rede de dormir",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-hose",
+   "kind": "wordchain",
+   "group": "h",
+   "text": "hose",
+   "pt": "mangueira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-jar",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "jar",
+   "pt": "pote de vidro",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-jewel",
+   "kind": "wordchain",
+   "group": "j",
+   "text": "jewel",
+   "pt": "joia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lawn",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lawn",
+   "pt": "gramado",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-lighthouse",
+   "kind": "wordchain",
+   "group": "l",
+   "text": "lighthouse",
+   "pt": "farol",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-marble",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "marble",
+   "pt": "mármore",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mattress",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mattress",
+   "pt": "colchão de cama",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-microwave",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "microwave",
+   "pt": "micro-ondas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-mop",
+   "kind": "wordchain",
+   "group": "m",
+   "text": "mop",
+   "pt": "esfregão",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-paddle",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "paddle",
+   "pt": "remo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-palm",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "palm",
+   "pt": "palmeira",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pasture",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pasture",
+   "pt": "pasto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-peel",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "peel",
+   "pt": "casca",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pebble",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pebble",
+   "pt": "seixo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-plug",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "plug",
+   "pt": "plugue",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-porch",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "porch",
+   "pt": "alpendre",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-pudding",
+   "kind": "wordchain",
+   "group": "p",
+   "text": "pudding",
+   "pt": "pudim",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-rug",
+   "kind": "wordchain",
+   "group": "r",
+   "text": "rug",
+   "pt": "tapete pequeno",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-saucer",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "saucer",
+   "pt": "pires",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-shovel",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "shovel",
+   "pt": "pá",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-skyscraper",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "skyscraper",
+   "pt": "arranha-céu",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-slipper",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "slipper",
+   "pt": "chinelo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-snowman",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "snowman",
+   "pt": "boneco de neve",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spade",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spade",
+   "pt": "pá de jardim",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-spice",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "spice",
+   "pt": "tempero",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stair",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stair",
+   "pt": "degrau",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-stool",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "stool",
+   "pt": "banquinho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-straw",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "straw",
+   "pt": "canudo",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-string",
+   "kind": "wordchain",
+   "group": "s",
+   "text": "string",
+   "pt": "barbante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-teapot",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "teapot",
+   "pt": "bule",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-thermos",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "thermos",
+   "pt": "garrafa térmica",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-trunk",
+   "kind": "wordchain",
+   "group": "t",
+   "text": "trunk",
+   "pt": "porta-malas",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-vase",
+   "kind": "wordchain",
+   "group": "v",
+   "text": "vase",
+   "pt": "vaso",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "wc-wire",
+   "kind": "wordchain",
+   "group": "w",
+   "text": "wire",
+   "pt": "fio de metal",
+   "native": false,
+   "voice": "en-US-AriaNeural"
   }
  ]
 }

@@ -572,16 +572,31 @@ function speakTTS(onend){
 }
 var actx=null,gainN=null;
 function effVol(){return parseFloat($("vol").value)*appVol()}   // player slider x general volume (settings)
+/* phones play quieter: boost the output, with a limiter after the gain so loud peaks do not clip */
+var IS_MOBILE=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||"")||((navigator.maxTouchPoints||0)>1&&!!(window.matchMedia&&matchMedia("(pointer:coarse)").matches));
+var MOBILE_BOOST=IS_MOBILE?1.8:1;
+function outGain(){return effVol()*MOBILE_BOOST}
+function ensureAudio(){
+  if(!actx){
+    var C=window.AudioContext||window.webkitAudioContext,c=new C(),g=c.createGain(),lim=c.createDynamicsCompressor();
+    try{lim.threshold.value=-3;lim.knee.value=0;lim.ratio.value=20;lim.attack.value=0.002;lim.release.value=0.12}catch(e){}
+    g.connect(lim);lim.connect(c.destination);actx=c;gainN=g;
+  }
+  if(actx.state==="suspended"&&actx.resume)actx.resume();
+  return actx;
+}
+function syncGain(){try{if(gainN)gainN.gain.value=outGain()}catch(e){}}
 function hook(a){
   var v=effVol();
   /* files opened straight from disk (file://) are cross-origin for Web Audio: skip the gain node and use plain volume */
   if(a.src&&a.src.indexOf("data:")!==0&&a.src.indexOf("blob:")!==0&&location.protocol==="file:"){a.volume=Math.min(1,v);return}
   try{
-    if(!actx){actx=new (window.AudioContext||window.webkitAudioContext)();gainN=actx.createGain();gainN.connect(actx.destination)}
-    if(actx.state==="suspended")actx.resume();
-    gainN.gain.value=v;
+    ensureAudio();
+    a.volume=1;
+    gainN.gain.value=outGain();
     actx.createMediaElementSource(a).connect(gainN);
-  }catch(e){gainN=null;a.volume=Math.min(1,v)}
+    a._viaGain=true;
+  }catch(e){a.volume=Math.min(1,v)}
 }
 
 /* mobile: sound is only allowed after a touch, so it is unlocked once on the first gesture */
@@ -590,16 +605,16 @@ function hook(a){
   function unlock(){
     if(done)return;done=true;
     try{
-      var C=window.AudioContext||window.webkitAudioContext;
-      if(C){
-        if(!actx){var c=new C(),g=c.createGain();g.connect(c.destination);actx=c;gainN=g}
-        if(actx.state==="suspended")actx.resume();
-        var b=actx.createBuffer(1,1,22050),s=actx.createBufferSource();s.buffer=b;s.connect(actx.destination);s.start(0);
-      }
+      ensureAudio();syncGain();
+      var b=actx.createBuffer(1,1,22050),s=actx.createBufferSource();s.buffer=b;s.connect(actx.destination);s.start(0);
     }catch(e){}
     evs.forEach(function(n){document.removeEventListener(n,unlock,true)});
   }
   evs.forEach(function(n){document.addEventListener(n,unlock,true)});
+  /* coming back to the app (other tab, locked screen) resumes the audio and keeps the gain */
+  function wake(){try{if(actx&&actx.state==="suspended")actx.resume()}catch(e){}syncGain()}
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)wake()});
+  window.addEventListener("pageshow",wake);
 })();
 /* mobile: keep the focused field visible when the on-screen keyboard opens */
 function keepFieldVisible(){
@@ -711,12 +726,9 @@ function stopAll(){SAYTOK++;
   if(window.speechSynthesis)speechSynthesis.cancel();
   if(cur)cur.pause();if(mine)mine.pause();
   if(mineSrc){try{mineSrc.stop()}catch(e){}mineSrc=null}
+  syncGain();   /* switching tabs never leaves the gain at zero: it is set again from the volume controls */
 }
-function getCtx(){
-  if(!actx){actx=new (window.AudioContext||window.webkitAudioContext)();gainN=actx.createGain();gainN.connect(actx.destination)}
-  if(actx.state==="suspended")actx.resume();
-  return actx;
-}
+function getCtx(){return ensureAudio()}
 function beep(){
   try{var c=getCtx(),o=c.createOscillator(),g=c.createGain();o.frequency.value=660;g.gain.value=0.08*appVol();o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+0.12)}catch(e){}
 }
@@ -814,7 +826,7 @@ function mineAudio(i){
   var v=effVol();
   try{
     var c=getCtx(),g=c.createGain(),comp=c.createDynamicsCompressor();
-    g.gain.value=v*(st.boost[i]||1);
+    g.gain.value=v*MOBILE_BOOST*(st.boost[i]||1);
     c.createMediaElementSource(m).connect(g);g.connect(comp);comp.connect(c.destination);
   }catch(e){m.volume=Math.min(1,v)}
   return m;
@@ -822,7 +834,7 @@ function mineAudio(i){
 
 function getMic(cb){
   if(curStream&&curStream.getTracks().some(function(t){return t.readyState==="live"})){cb(true);return}
-  if(!navigator.mediaDevices||!window.MediaRecorder){setMsg("Gravação não disponível neste navegador.");cb(false);return}
+  if(!navigator.mediaDevices||!window.MediaRecorder){setMsg(window.isSecureContext===false?"O microfone só funciona em https ou em localhost. Abra http://localhost:8000/svo.html ou use um endereço https.":"Gravação não disponível neste navegador.");cb(false);return}
   navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){curStream=s;cb(true)}).catch(function(err){setMsg("Sem acesso ao microfone ("+((err&&err.name)||"erro")+"). Use o teste de voz nos Ajustes.");cb(false)});
 }
 /* Real shadowing: the microphone is already recording while the original plays, so the learner speaks along with it. */
@@ -1666,7 +1678,7 @@ function listenOnce(onPartial,onDone,onInfo){
     }catch(e){fin("error")}
     return {stop:function(){try{EV.d.stop().catch(function(){})}catch(e){}}};
   }
-  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var SRc=noNativeSR()?null:(window.SpeechRecognition||window.webkitSpeechRecognition);
   if(SRc){
     var r=new SRc(),err="";r.lang="en-US";r.interimResults=true;r.continuous=false;
     r.onstart=function(){info("Navegador: ouvindo")};
@@ -1684,9 +1696,9 @@ function diagPanel(box){
   var list=el("div","sub");box.appendChild(list);
   function line(t){var d=el("div",null,t);d.style.margin="5px 0";list.appendChild(d);return d}
   var frame=false;try{frame=window.top!==window.self}catch(e){frame=true}
-  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition,vv=enVoice();
+  var SRc=noNativeSR()?null:(window.SpeechRecognition||window.webkitSpeechRecognition),vv=enVoice();
   line((EV.d?"✓":"✗")+" Ditado do Claude: "+(EV.d?"disponível":"indisponível (só funciona ao abrir o link do app em um navegador Chromium, como Chrome ou Edge)"));
-  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?"disponível (precisa de internet)":"indisponível neste navegador"));
+  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?"disponível (precisa de internet)":(noNativeSR()?"indisponível no Safari/iPhone (use o Chrome)":"indisponível neste navegador")));
   line((vv?"✓":"✗")+" Voz de leitura em inglês: "+(vv?vv.name:"nenhuma encontrada"));
   line("ℹ️ Onde está rodando: "+(frame?"dentro de uma moldura (Claude)":"página própria")+" · "+location.protocol);
   var mic=line("… Testando a permissão do microfone");
@@ -1773,7 +1785,25 @@ function retryHint(){
 /* ---- speech check: error messages, recording and optional local transcription ---- */
 var ASR_LOCAL_DEFAULT="http://127.0.0.1:8765/transcribe";
 function asrUrl(){try{return localStorage.getItem("svo.asrurl")||ASR_LOCAL_DEFAULT}catch(e){return ASR_LOCAL_DEFAULT}}
+var UA_=navigator.userAgent||"";
+var IS_IOS=/iP(hone|ad|od)/.test(UA_)||(navigator.platform==="MacIntel"&&(navigator.maxTouchPoints||0)>1);
+var IS_SAFARI=/safari/i.test(UA_)&&!/chrome|chromium|crios|fxios|edgios|edg\/|opr\/|opera|android/i.test(UA_);
+function noNativeSR(){return IS_IOS||IS_SAFARI}
+function hasSR(){return !!EV.d||(!noNativeSR()&&!!(window.SpeechRecognition||window.webkitSpeechRecognition))}
+function copyLink(btn){
+  var url=location.href;
+  function ok(){btn.textContent="Link copiado!"}
+  function fallback(){try{var ta=document.createElement("textarea");ta.value=url;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta);ok()}catch(e){btn.textContent="Copie o endereço da barra"}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(ok,fallback);else fallback();
+}
+function safariNotice(){
+  var d=el("div","rule");
+  d.appendChild(el("div",null,"O Safari não suporta reconhecimento de voz neste app (no iPhone, vale para todos os navegadores). Abra o link no Chrome para ser avaliado pela voz. Aqui você ainda pode gravar e ouvir a sua voz."+(window.isSecureContext===false?" Atenção: o microfone só funciona em https ou em localhost.":"")));
+  var b=el("button","sec","Copiar link");b.style.marginTop="10px";b.onclick=function(){copyLink(b)};d.appendChild(b);
+  return d;
+}
 function speechErrMsg(why){
+  if(noNativeSR()&&["not-allowed","service-not-allowed","not_granted","no-engine"].indexOf(why)>=0)return "O Safari não suporta reconhecimento de voz neste app. Abra o link no Chrome para ser avaliado pela voz.";
   var tail=location.protocol==="file:"?" Você abriu o app direto do arquivo (file://): abra http://localhost:8000/svo.html (no PowerShell, na pasta C:\\svo, rode py -m http.server 8000).":"";
   switch(why){
     case "not-allowed":case "service-not-allowed":case "not_granted":
@@ -1822,10 +1852,27 @@ function transcribeLocal(blob,cb){
     .then(function(j){clearTimeout(to);cb(((j&&j.text)||"").trim(),"local")})
     .catch(function(){clearTimeout(to);cb(null,"local-unavailable")});
 }
+/* no recognizer here (Safari/iPhone): the person can still hear their own recording and compare with the original */
+function evalRecorded(p,blob){
+  var box=$("evalbox");box.innerHTML="";
+  if(noNativeSR())box.appendChild(safariNotice());
+  box.appendChild(el("div","kick","Sua gravação"));
+  box.appendChild(el("div","sub","Sem avaliação automática: ouça a sua voz e compare com o original."));
+  var row=el("div","actions");
+  if(blob){
+    var url=URL.createObjectURL(blob),pb=el("button","main","▶ Ouvir minha gravação");
+    pb.onclick=function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})};row.appendChild(pb);
+  }
+  var ob=el("button","sec","▶ Ouvir original");ob.onclick=function(){speak()};
+  var rb=el("button","sec","🎙 Gravar de novo");rb.onclick=evalStart;
+  row.appendChild(ob);row.appendChild(rb);box.appendChild(row);
+}
 function evalStart(){
   var box=$("evalbox"),p=PHRASES[st.i];stopAll();box.innerHTML="";
   if(!p||!p.en){box.textContent="Esta fala ainda não tem texto para comparar.";return}
   if(location.protocol==="file:")box.appendChild(el("div","sub","⚠ Você abriu o app direto do arquivo (file://). Para o microfone e o reconhecimento de voz funcionarem, rode py -m http.server 8000 na pasta C:\\svo e abra http://localhost:8000/svo.html."));
+  var safari=noNativeSR()&&!EV.d;
+  if(safari)box.appendChild(safariNotice());
   var hidden=!STEPS[st.step].text,live=el("div","qt","…"),info=el("div","sub",""),got=false,finished=false,ctl=null,rec=null;
   function finishWith(t,why){
     if(finished)return;finished=true;
@@ -1836,6 +1883,7 @@ function evalStart(){
       transcribeLocal(blob,function(txt,w2){
         if(txt)evalDone(p,txt,"local");
         else if(w2==="local")evalDone(p,"","no-speech");
+        else if(safari||why==="no-engine")evalRecorded(p,blob);
         else{
           var hard=!why||["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","error","aborted"].indexOf(why)>=0;
           evalDone(p,"",why||"no-engine",(w2==="local-unavailable"&&hard)?"(A transcrição local opcional em 127.0.0.1:8765 não respondeu.)":"");
@@ -1849,22 +1897,25 @@ function evalStart(){
   var tip=el("div","sub","");box.appendChild(tip);
   var done=el("button","main","✓ Terminei");done.onclick=function(){if(ctl)ctl.stop();else finishWith("","stopped")};
   var row=el("div","actions");row.appendChild(done);box.appendChild(row);
-  getMic(function(ok){
+  function boot(ok){
     if(finished)return;
     if(ok)rec=evRecStart();
-    ctl=listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
+    ctl=safari?null:listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
     if(finished)return;
     if(!ctl){
       if(!rec){
         finished=true;box.innerHTML="";
-        box.appendChild(el("div","sub","Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
+        box.appendChild(safari?safariNotice():el("div","sub","Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
         var dg=el("button","main","🛠 Diagnosticar");dg.onclick=function(){diagPanel(box)};
         var r0=el("div","actions");r0.appendChild(dg);box.appendChild(r0);return;
       }
-      info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar.";
+      info.textContent=safari?"Gravando a sua voz. Toque em “Terminei” quando acabar para ouvir a gravação.":"Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar.";
       ctl={stop:function(){finishWith("","no-engine")}};
     }
-  });
+  }
+  /* the permission prompt happens right here, inside the tap. Phones with a recognizer let it ask for the microphone itself
+     (recording at the same time can clash on Android); everything else asks for the microphone first and records */
+  if(IS_MOBILE&&hasSR())boot(false);else getMic(boot);
   setTimeout(function(){
     if(!got&&!finished&&box.contains(live)){
       tip.textContent="Ainda sem texto reconhecido. Confira a permissão do microfone, fale mais perto e use Chrome ou Edge.";
@@ -1878,7 +1929,7 @@ function evalDone(p,said,why,extra){
   var box=$("evalbox");box.innerHTML="";
   if(!said){
     var m=speechErrMsg(why)+(extra?" "+extra:"");
-    box.appendChild(el("div","sub",m));
+    if(noNativeSR()&&["not-allowed","service-not-allowed","not_granted","no-engine"].indexOf(why)>=0)box.appendChild(safariNotice());else box.appendChild(el("div","sub",m));
     var rb=el("button","main","Tentar de novo");rb.onclick=evalStart;var dgb=el("button","sec","🛠 Diagnosticar");dgb.onclick=function(){diagPanel(box)};var r0=el("div","actions");r0.appendChild(rb);r0.appendChild(dgb);box.appendChild(r0);return;
   }
   var d=diffWords(p.en,said),ok=d.res.filter(function(r){return r.st==="ok"}).length,pct=d.n?Math.round(ok/d.n*100):0;
@@ -2157,7 +2208,7 @@ $("dailyback").onclick=showLevels;
     ".sd-hud{display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:700}" +
     ".sd-ic{background:var(--card,#1b1f22);border:1px solid var(--line,#2a2f33);color:inherit;border-radius:10px;padding:6px 10px;min-width:44px;min-height:44px}" +
     ".sd-hint{font-family:var(--font-display,Georgia,serif);font-size:19px;text-align:center;margin:8px 0;min-height:26px}" +
-    ".sd canvas{width:100%;display:block;border-radius:16px;border:1px solid var(--line,#2a2f33);touch-action:none;background:#101315}" +
+    ".sd canvas{display:block;width:auto;height:auto;max-width:100%;max-height:max(240px,calc(100dvh - 340px));margin:0 auto;border-radius:16px;border:1px solid var(--line,#2a2f33);touch-action:none;background:#101315}" +
     ".sd-next{text-align:center;font-size:12px;color:var(--muted,#9c978c);margin-top:6px;min-height:16px}" +
     ".sd-msg{min-height:22px;text-align:center;font-size:14px;margin:4px 0;color:" + GOLD + "}" +
     ".sd-msg.bad{color:" + BAD + "}" +
@@ -2165,7 +2216,12 @@ $("dailyback").onclick=showLevels;
     ".sd-touch button{padding:16px 0;font-size:22px;border-radius:14px;border:1px solid var(--line,#2a2f33);background:var(--card,#1b1f22);color:inherit;user-select:none;-webkit-user-select:none;touch-action:manipulation}" +
     ".sd-card{background:var(--card,#1b1f22);border:1px solid var(--line,#2a2f33);border-radius:14px;padding:12px 14px;margin:8px 0;font-size:14px;line-height:1.5}" +
     ".sd-card b{font-size:16px}" +
-    ".sd-row{display:flex;gap:8px;margin-top:10px}.sd-row button{flex:1}";
+    ".sd-row{display:flex;gap:8px;margin-top:10px}.sd-row button{flex:1}" +
+    ".sd-chips{display:flex;gap:8px;margin:8px 0 0}" +
+    ".sd-chip{flex:1;min-height:48px;padding:8px 10px;border-radius:12px;border:1px solid var(--line,#2a2f33);background:var(--card,#1b1f22);color:inherit;font-weight:700;font-size:15px;touch-action:manipulation}" +
+    ".sd-chip.on{background:var(--accent,#D99A52);color:var(--accent-t,#141719);border-color:var(--accent,#D99A52)}" +
+    ".sd-tip{text-align:center;font-size:12px;color:var(--muted,#9c978c);margin:6px 0 0}" +
+    "@media (max-width:768px),(pointer:coarse){.sd-touch{display:none}}";
 
   function injectCss() {
     if (document.getElementById("svodrop-css")) return;
@@ -2173,6 +2229,7 @@ $("dailyback").onclick=showLevels;
   }
   function h(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function touchMode() { try { return !!(global.matchMedia && (global.matchMedia("(max-width:768px)").matches || global.matchMedia("(pointer:coarse)").matches)); } catch (e) { return false; } }
   function isValid(q) {
     return q && q.id && q.level && q.ptHint && Array.isArray(q.enTokens) && q.enTokens.length >= 2 && q.enTokens.length <= 5 &&
       Array.isArray(q.distractors) && q.grammarTag;
@@ -2216,7 +2273,7 @@ $("dailyback").onclick=showLevels;
     var duration = opts.durationSec || 75;
     var level = opts.level || "A1", hint = !!opts.audioHint;
     var alive = true, raf = 0, last = 0, st = null;
-    var cv, ctx, elS, elC, elT, elHint, elMsg, elNext, btnPause;
+    var cv, ctx, elS, elC, elT, elHint, elMsg, elNext, btnPause, elChips = null, chipKey = "";
 
     root.innerHTML = "";
     var wrap = h("div", "sd"), start = h("div", "sd-start"), play = h("div", "sd-play"), endEl = h("div", "sd-end");
@@ -2229,7 +2286,7 @@ $("dailyback").onclick=showLevels;
       start.innerHTML = ""; start.hidden = false; play.hidden = true; endEl.hidden = true;
       if (opts.onExit) { var bk = h("button", "sd-back", "\u2190 Jogos"); bk.onclick = opts.onExit; start.appendChild(bk); }
       start.appendChild(h("h2", null, "SVO Drop"));
-      start.appendChild(h("p", "sd-sub", "Encaixe cada palavra na coluna certa (S, V, O\u2026) antes que o tempo acabe. \u2190 \u2192 movem, \u2191 troca a peça, \u2193 acelera, espaço solta, P pausa."));
+      start.appendChild(h("p", "sd-sub", touchMode() ? "Encaixe cada palavra na coluna certa (S \u2192 V \u2192 O\u2026) antes que o tempo acabe. Toque na peça abaixo para escolhê-la e toque na coluna para encaixar." : "Encaixe cada palavra na coluna certa (S, V, O\u2026) antes que o tempo acabe. \u2190 \u2192 movem, \u2191 troca a peça, \u2193 acelera, espaço solta, P pausa."));
       var lv = h("div", "sd-lv");
       ["A1", "A2", "B1", "B2"].forEach(function (L) {
         var b = h("button", "sd-b" + (L === level ? " on" : ""), L);
@@ -2261,18 +2318,57 @@ $("dailyback").onclick=showLevels;
       ctx = cv.getContext ? cv.getContext("2d") : null;
       elNext = h("div", "sd-next", ""); elMsg = h("div", "sd-msg", "");
       play.appendChild(elNext); play.appendChild(elMsg);
-      var tb = h("div", "sd-touch");
-      [["\u25c0", "left"], ["\u25b6", "right"], ["\u21c4", "swap"], ["\u25bc", "soft"], ["\u23ec", "drop"]].forEach(function (d) {
-        var b = h("button", null, d[0]); b.setAttribute("aria-label", d[1]);
-        if (d[1] === "soft") {
-          b.addEventListener("pointerdown", function (e) { e.preventDefault(); control("softOn"); });
-          ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { control("softOff"); }); });
-        } else b.addEventListener("pointerdown", function (e) { e.preventDefault(); control(d[1]); });
-        tb.appendChild(b);
-      });
-      play.appendChild(tb);
+      if (touchMode()) {
+        /* phones: no arrows. Tap a column to drop the piece there; tap a piece below to choose it (S -> V -> O...) */
+        elNext.style.display = "none"; elChips = h("div", "sd-chips"); chipKey = "";
+        play.insertBefore(elChips, elNext);
+        play.insertBefore(h("div", "sd-tip", "Toque na peça para escolhê-la e na coluna para encaixar."), elNext);
+        cv.addEventListener("pointerdown", onCanvasTap);
+      } else {
+        elChips = null;
+        var tb = h("div", "sd-touch");
+        [["\u25c0", "left"], ["\u25b6", "right"], ["\u21c4", "swap"], ["\u25bc", "soft"], ["\u23ec", "drop"]].forEach(function (d) {
+          var b = h("button", null, d[0]); b.setAttribute("aria-label", d[1]);
+          if (d[1] === "soft") {
+            b.addEventListener("pointerdown", function (e) { e.preventDefault(); control("softOn"); });
+            ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { control("softOff"); }); });
+          } else b.addEventListener("pointerdown", function (e) { e.preventDefault(); control(d[1]); });
+          tb.appendChild(b);
+        });
+        play.appendChild(tb);
+      }
     }
 
+    /** Phones: tapping a column drops the current piece into that slot right away (the flash and the message show the result). */
+    function onCanvasTap(e) {
+      if (!st || st.phase !== "play" || !st.piece || st.anim > 0) return;
+      e.preventDefault();
+      var r = cv.getBoundingClientRect(), col = Math.floor((e.clientX - r.left) / Math.max(1, r.width) * st.cols);
+      col = Math.max(0, Math.min(st.cols - 1, col));
+      var p = st.piece; p.col = col; p.x = col * (W / st.cols) + 5; p.y = bottomY(); land();
+    }
+    /** Phones: choose which piece is the current one (the others stay in the queue). */
+    function pick(i, tok) {
+      var p = st && st.piece, nx = p && st.queue[i]; if (!p || !nx || st.anim > 0 || st.phase !== "play") return;
+      if (tok != null && nx.t !== tok) { /* the queue moved since the chip was drawn: find the same word again */
+        i = -1; for (var k = 0; k < st.queue.length; k++) if (st.queue[k].t === tok) { i = k; break; }
+        if (i < 0) return; nx = st.queue[i];
+      }
+      st.queue.splice(i, 1); st.queue.unshift({ t: p.t, home: p.home, d: p.d });
+      p.t = nx.t; p.home = nx.home; p.d = nx.d; chipKey = "";
+    }
+    function renderChips() {
+      if (!elChips) return;
+      var p = st && st.piece, key = p ? p.t + "|" + st.queue.slice(0, 2).map(function (o) { return o.t; }).join("|") : "";
+      if (key === chipKey) return; chipKey = key; elChips.innerHTML = "";
+      if (!p) return;
+      var list = [{ t: p.t, cur: true }].concat(st.queue.slice(0, 2).map(function (o, i) { return { t: o.t, i: i }; }));
+      list.forEach(function (o) {
+        var b = h("button", "sd-chip" + (o.cur ? " on" : ""), o.t);
+        if (!o.cur) b.addEventListener("pointerdown", function (ev) { ev.preventDefault(); pick(o.i, o.t); });
+        elChips.appendChild(b);
+      });
+    }
     function showEnd(res) {
       play.hidden = true; endEl.hidden = false; endEl.innerHTML = "";
       endEl.appendChild(h("h2", null, "Fim de jogo"));
@@ -2347,6 +2443,7 @@ $("dailyback").onclick=showLevels;
         var cl = classify(q, p);
         st.mistakes.push({ id: q.id, grammarTag: q.grammarTag, wrongToken: p.t });
         st.combo = 0; st.time = Math.max(0, st.time - 3); flash(c, BAD); toast(cl.msg, true);
+        try { if (global.navigator && navigator.vibrate) navigator.vibrate(60); } catch (e) { /* optional */ }
         if (!p.d) st.queue.push({ t: p.t, home: p.home, d: false });
       }
       st.piece = null; spawn();
@@ -2413,6 +2510,7 @@ $("dailyback").onclick=showLevels;
       if (!st) return;
       elS.textContent = "\u2b50 " + st.score; elC.textContent = "\ud83d\udd25 " + st.combo; elT.textContent = "\u23f1 " + Math.ceil(st.time);
       elMsg.textContent = st.msgT > 0 ? st.msg : ""; elMsg.className = "sd-msg" + (st.bad ? " bad" : "");
+      renderChips();
     }
     function draw() {
       if (!ctx || !st || !st.q) return;
@@ -2462,7 +2560,7 @@ $("dailyback").onclick=showLevels;
     showStart();
     return {
       start: function (lv, audioHint) { if (lv) level = lv; if (audioHint != null) hint = !!audioHint; begin(); },
-      control: control, pause: pause,
+      control: control, pause: pause, _tap: function (e) { onCanvasTap(e); }, _pick: pick,
       setQuestions: function (arr) { questions = (arr || []).filter(isValid); },
       destroy: function () { alive = false; stopLoop(); document.removeEventListener("keydown", onKey); document.removeEventListener("keyup", onKeyUp); root.innerHTML = ""; },
       _state: function () { return st; }
@@ -3055,7 +3153,7 @@ function applyAppVol(){
   $("cfgbtn").textContent=APPMUTE?"🔇":"⚙";
   try{localStorage.setItem("svo.appvol",String(APPVOL));localStorage.setItem("svo.appmute",APPMUTE?"1":"0")}catch(e){}
   var ev=effVol();
-  try{if(gainN)gainN.gain.value=ev;else if(cur)cur.volume=Math.min(1,ev)}catch(e){}
+  syncGain();try{if(cur&&!cur._viaGain)cur.volume=Math.min(1,ev)}catch(e){}
   try{if(LOFI.master&&actx)LOFI.master.gain.setTargetAtTime(lofiGain(),actx.currentTime,0.08)}catch(e){}
   if(APPMUTE){try{SAYTOK++;speechSynthesis.cancel()}catch(e){}}
 }
@@ -3240,7 +3338,16 @@ $("hubback").onclick=showMenu;
 
 /* ============ Word Chain ============ */
 var WC_RAW="apple|maçã,animal|animal,answer|resposta,airport|aeroporto,afternoon|tarde,arm|braço,always|sempre,again|de novo,ask|perguntar,add|somar,above|acima,angry|bravo,aunt|tia,book|livro,bread|pão,brother|irmão,black|preto,bag|bolsa,bus|ônibus,beach|praia,bed|cama,blue|azul,bird|pássaro,boy|menino,busy|ocupado,break|pausa,bottle|garrafa,car|carro,cat|gato,cake|bolo,city|cidade,cold|frio,chair|cadeira,coffee|café,come|vir,clean|limpo,cook|cozinhar,child|criança,class|aula,clock|relógio,country|país,dog|cachorro,door|porta,dinner|jantar,day|dia,dance|dançar,desk|escrivaninha,drink|beber,doctor|médico,dream|sonho,dark|escuro,daughter|filha,dress|vestido,dirty|sujo,egg|ovo,eat|comer,early|cedo,easy|fácil,evening|fim de tarde,end|fim,English|inglês,empty|vazio,enough|suficiente,ear|orelha,eye|olho,energy|energia,every|todo,friend|amigo,family|família,food|comida,fish|peixe,flower|flor,father|pai,fast|rápido,floor|chão,fire|fogo,find|encontrar,finish|terminar,face|rosto,funny|engraçado,girl|menina,green|verde,good|bom,game|jogo,garden|jardim,glass|copo,gift|presente,go|ir,great|ótimo,ground|terra,guitar|violão,grandfather|avô,get|conseguir,house|casa,hand|mão,happy|feliz,hot|quente,hour|hora,help|ajudar,hospital|hospital,hungry|com fome,hair|cabelo,head|cabeça,heart|coração,high|alto,holiday|feriado,ice|gelo,island|ilha,idea|ideia,important|importante,inside|dentro,internet|internet,iron|ferro,interesting|interessante,insect|inseto,invite|convidar,ill|doente,job|emprego,juice|suco,jacket|jaqueta,jump|pular,key|chave,kitchen|cozinha,king|rei,kind|gentil,know|saber,kid|criança,keep|manter,lunch|almoço,letter|carta,light|luz,listen|ouvir,love|amor,late|atrasado,learn|aprender,lamp|abajur,left|esquerda,long|longo,leg|perna,lake|lago,lesson|lição,mother|mãe,milk|leite,money|dinheiro,morning|manhã,music|música,moon|lua,mouse|rato,market|mercado,move|mover,make|fazer,many|muitos,meat|carne,mountain|montanha,meeting|reunião,night|noite,name|nome,new|novo,nose|nariz,number|número,near|perto,nurse|enfermeiro,neighbor|vizinho,noise|barulho,never|nunca,nice|legal,north|norte,next|próximo,orange|laranja,office|escritório,open|abrir,old|velho,often|frequentemente,oil|óleo,ocean|oceano,only|somente,onion|cebola,other|outro,owner|dono,pen|caneta,paper|papel,park|parque,phone|telefone,pencil|lápis,play|brincar,plate|prato,pocket|bolso,popular|popular,pretty|bonito,pizza|pizza,problem|problema,people|pessoas,picture|foto,question|pergunta,quiet|quieto,quick|rápido,queen|rainha,rain|chuva,river|rio,road|estrada,room|quarto,read|ler,red|vermelho,rice|arroz,ring|anel,run|correr,remember|lembrar,restaurant|restaurante,rich|rico,ready|pronto,sun|sol,school|escola,sister|irmã,sleep|dormir,small|pequeno,snow|neve,song|canção,street|rua,summer|verão,study|estudar,sugar|açúcar,shoe|sapato,shop|loja,simple|simples,table|mesa,train|trem,tree|árvore,teacher|professor,time|tempo,tea|chá,travel|viajar,tired|cansado,toy|brinquedo,today|hoje,town|cidade pequena,think|pensar,twenty|vinte,tall|alto,umbrella|guarda-chuva,uncle|tio,under|embaixo,use|usar,understand|entender,usually|geralmente,up|para cima,very|muito,village|vilarejo,visit|visitar,voice|voz,vegetable|vegetal,water|água,window|janela,work|trabalho,week|semana,wife|esposa,walk|andar,warm|morno,watch|assistir,white|branco,winter|inverno,wall|parede,wind|vento,write|escrever,wait|esperar,yes|sim,year|ano,yellow|amarelo,young|jovem,yesterday|ontem,yard|quintal,zero|zero,zoo|zoológico"+",lion|leão,tiger|tigre,bear|urso,wolf|lobo,rabbit|coelho,horse|cavalo,cow|vaca,pig|porco,sheep|ovelha,goat|cabra,goose|ganso,owl|coruja,parrot|papagaio,monkey|macaco,elephant|elefante,zebra|zebra,camel|camelo,snake|cobra,frog|sapo,whale|baleia,dolphin|golfinho,shark|tubarão,octopus|polvo,butterfly|borboleta,ant|formiga,spider|aranha,fly|mosca,mosquito|mosquito,worm|minhoca,squirrel|esquilo,kangaroo|canguru,penguin|pinguim,crocodile|crocodilo,lizard|lagarto,seal|foca,donkey|burro,pigeon|pombo,bat|morcego,hamster|hamster,puppy|filhote de cachorro,kitten|gatinho,lamb|cordeiro,cattle|gado,rooster|galo,tail|rabo,wing|asa,feather|pena,paw|pata,fur|pelo,nest|ninho,cage|gaiola,pet|animal de estimação,butter|manteiga,yogurt|iogurte,cream|creme,salt|sal,pepper|pimenta,honey|mel,jam|geleia,soup|sopa,sandwich|sanduíche,burger|hambúrguer,pasta|massa,potato|batata,carrot|cenoura,lettuce|alface,cucumber|pepino,pumpkin|abóbora,pea|ervilha,mushroom|cogumelo,spinach|espinafre,broccoli|brócolis,grape|uva,lemon|limão,peach|pêssego,pear|pera,cherry|cereja,strawberry|morango,watermelon|melancia,pineapple|abacaxi,mango|manga,coconut|coco,melon|melão,fruit|fruta,nut|noz,almond|amêndoa,peanut|amendoim,cookie|biscoito,candy|bala,chocolate|chocolate,pancake|panqueca,toast|torrada,cereal|cereal,sauce|molho,vinegar|vinagre,pork|carne de porco,sausage|salsicha,bacon|bacon,ham|presunto,turkey|peru,shrimp|camarão,salmon|salmão,tuna|atum,wine|vinho,beer|cerveja,soda|refrigerante,lemonade|limonada,breakfast|café da manhã,snack|lanche,dessert|sobremesa,menu|cardápio,meal|refeição,spoon|colher,knife|faca,cup|xícara,mug|caneca,napkin|guardanapo,tray|bandeja,oven|forno,stove|fogão,pan|frigideira,pot|panela,lid|tampa,recipe|receita,flavor|sabor,taste|gosto,sweet|doce,sour|azedo,bitter|amargo,spicy|picante,fresh|fresco,raw|cru,boil|ferver,fry|fritar,bake|assar,slice|fatia,piece|pedaço,crumb|migalha,body|corpo,neck|pescoço,shoulder|ombro,elbow|cotovelo,wrist|pulso,finger|dedo,thumb|polegar,chest|peito,back|costas,stomach|estômago,belly|barriga,knee|joelho,ankle|tornozelo,foot|pé,toe|dedo do pé,skin|pele,bone|osso,muscle|músculo,blood|sangue,brain|cérebro,lung|pulmão,liver|fígado,kidney|rim,throat|garganta,mouth|boca,lip|lábio,tooth|dente,tongue|língua,chin|queixo,cheek|bochecha,forehead|testa,eyebrow|sobrancelha,beard|barba,nail|unha,breath|respiração,pulse|pulso cardíaco,fever|febre,cough|tosse,pain|dor,headache|dor de cabeça,injury|lesão,wound|ferida,bandage|curativo,medicine|remédio,pill|comprimido,tablet|comprimido,syringe|seringa,needle|agulha,vaccine|vacina,patient|paciente,ward|enfermaria,shift|plantão,clinic|clínica,surgery|cirurgia,surgeon|cirurgião,therapy|terapia,diagnosis|diagnóstico,symptom|sintoma,allergy|alergia,dose|dose,treatment|tratamento,recovery|recuperação,health|saúde,disease|doença,infection|infecção,emergency|emergência,ambulance|ambulância,stretcher|maca,mask|máscara,glove|luva,thermometer|termômetro,stethoscope|estetoscópio,chart|prontuário,nursing|enfermagem,sick|doente,healthy|saudável,weak|fraco,strong|forte,dizzy|tonto,sore|dolorido,swollen|inchado,pregnant|grávida,baby|bebê,shirt|camisa,pants|calça,jeans|jeans,skirt|saia,coat|casaco,sweater|suéter,hat|chapéu,scarf|cachecol,sock|meia,boot|bota,sandal|sandália,belt|cinto,tie|gravata,suit|terno,uniform|uniforme,pajamas|pijama,underwear|roupa íntima,glasses|óculos,necklace|colar,bracelet|pulseira,earring|brinco,wallet|carteira,purse|bolsa de mão,backpack|mochila,suitcase|mala,button|botão,zipper|zíper,sleeve|manga,fashion|moda,size|tamanho,cotton|algodão,leather|couro,silk|seda,wool|lã,sofa|sofá,pillow|travesseiro,sheet|lençol,carpet|tapete,curtain|cortina,mirror|espelho,shelf|prateleira,drawer|gaveta,closet|armário,bookcase|estante,bedroom|quarto de dormir,bathroom|banheiro,toilet|vaso sanitário,bathtub|banheira,sink|pia,towel|toalha,soap|sabonete,toothbrush|escova de dentes,toothpaste|pasta de dente,comb|pente,brush|escova,razor|lâmina de barbear,roof|telhado,ceiling|teto,stairs|escadas,elevator|elevador,balcony|sacada,basement|porão,attic|sótão,fence|cerca,gate|portão,lock|fechadura,doorbell|campainha,address|endereço,furniture|móveis,heater|aquecedor,fan|ventilador,bulb|lâmpada,socket|tomada,cable|cabo,battery|bateria,broom|vassoura,bucket|balde,trash|lixo,laundry|roupa suja,sponge|esponja,bank|banco,library|biblioteca,museum|museu,cinema|cinema,church|igreja,temple|templo,palace|palácio,castle|castelo,tower|torre,bridge|ponte,tunnel|túnel,square|praça,avenue|avenida,highway|rodovia,sidewalk|calçada,traffic|trânsito,crosswalk|faixa de pedestres,station|estação,harbor|porto,factory|fábrica,bakery|padaria,mall|shopping,store|loja grande,hostel|albergue,embassy|embaixada,prison|prisão,police|polícia,firefighter|bombeiro,courthouse|tribunal,university|universidade,college|faculdade,campus|campus,classroom|sala de aula,playground|parquinho,gym|academia,pool|piscina,beachfront|orla,downtown|centro da cidade,suburb|subúrbio,neighborhood|bairro,capital|capital,border|fronteira,continent|continente,pilot|piloto,waiter|garçom,waitress|garçonete,cashier|caixa,clerk|atendente,manager|gerente,boss|chefe,client|cliente,customer|cliente de loja,salary|salário,career|carreira,resume|currículo,experience|experiência,degree|diploma,engineer|engenheiro,judge|juiz,dentist|dentista,pharmacist|farmacêutico,scientist|cientista,artist|artista,singer|cantor,dancer|dançarino,actor|ator,author|autor,journalist|jornalista,reporter|repórter,photographer|fotógrafo,farmer|fazendeiro,fisherman|pescador,baker|padeiro,butcher|açougueiro,chef|cozinheiro chefe,carpenter|carpinteiro,plumber|encanteiro,mechanic|mecânico,soldier|soldado,sailor|marinheiro,guard|segurança,secretary|secretária,assistant|assistente,architect|arquiteto,designer|designer,cloud|nuvem,thunder|trovão,lightning|relâmpago,fog|neblina,breeze|brisa,sunshine|luz do sol,rainbow|arco-íris,weather|clima,season|estação do ano,spring|primavera,autumn|outono,temperature|temperatura,forest|floresta,jungle|selva,valley|vale,hill|colina,cliff|penhasco,cave|caverna,volcano|vulcão,earth|Terra,planet|planeta,star|estrela,sunrise|nascer do sol,sunset|pôr do sol,sand|areia,rock|rocha,dust|poeira,grass|grama,root|raiz,branch|galho,seed|semente,field|campo,meadow|prado,pond|lagoa,stream|riacho,waterfall|cachoeira,wave|onda,coast|costa,shore|margem,flood|enchente,drought|seca,earthquake|terremoto,smoke|fumaça,ash|cinza,flame|chama,environment|meio ambiente,nature|natureza,helicopter|helicóptero,ship|navio,boat|barco,ferry|balsa,truck|caminhão,taxi|táxi,subway|metrô,tram|bonde,motorcycle|motocicleta,scooter|patinete,engine|motor,brake|freio,fuel|combustível,gasoline|gasolina,ticket|bilhete,passport|passaporte,luggage|bagagem,platform|plataforma,flight|voo,journey|viagem longa,trip|viagem,tour|passeio turístico,map|mapa,route|rota,direction|direção,distance|distância,speed|velocidade,parking|estacionamento,seat|assento,passenger|passageiro,captain|capitão,crew|tripulação,son|filho,grandmother|avó,grandson|neto,granddaughter|neta,niece|sobrinha,cousin|primo,twin|gêmeo,stepmother|madrasta,couple|casal,boyfriend|namorado,girlfriend|namorada,bride|noiva,groom|noivo no casamento,wedding|casamento,marriage|matrimônio,adult|adulto,teenager|adolescente,toddler|criança pequena,stranger|desconhecido,guest|convidado,host|anfitrião,crowd|multidão,team|equipe,member|membro,society|sociedade,sad|triste,afraid|com medo,scared|assustado,nervous|nervoso,worried|preocupado,excited|animado,lonely|solitário,proud|orgulhoso,jealous|com ciúmes,shy|tímido,calm|calmo,polite|educado,rude|grosseiro,honest|honesto,lazy|preguiçoso,clever|esperto,smart|inteligente,crazy|louco,careful|cuidadoso,gloomy|sombrio,grateful|grato,hopeful|esperançoso,curious|curioso,confident|confiante,anxious|ansioso,relaxed|relaxado,stressed|estressado,thirsty|com sede,sleepy|com sono,hurt|machucado,lucky|sortudo,unlucky|azarado,fair|justo,foolish|tolo,gentle|delicado,harsh|duro,rough|áspero,smooth|liso,sharp|afiado,heavy|pesado,thick|grosso,thin|fino,wide|largo,narrow|estreito,deep|profundo,shallow|raso,flat|plano,round|redondo,straight|reto,curved|curvo,wet|molhado,dry|seco,damp|úmido,sticky|grudento,borrow|pedir emprestado,lend|emprestar,buy|comprar,pay|pagar,spend|gastar,save|economizar,earn|ganhar dinheiro,cost|custar,owe|dever,bring|trazer,carry|carregar,send|enviar,receive|receber,give|dar,take|pegar,hold|segurar,drop|derrubar,throw|jogar,catch|apanhar,pull|puxar,push|empurrar,lift|levantar,pick|escolher,choose|escolher entre opções,change|mudar,tear|rasgar,fold|dobrar,wrap|embrulhar,pack|empacotar,build|construir,paint|pintar,wash|lavar,wipe|enxugar,sweep|varrer,polish|polir,knock|bater à porta,call|ligar,text|mandar mensagem,explain|explicar,say|dizer,speak|falar,shout|gritar,whisper|sussurrar,sing|cantar,laugh|rir,smile|sorrir,cry|chorar,hug|abraçar,kiss|beijar,shake|sacudir,point|apontar,show|mostrar,hide|esconder,seek|procurar,search|pesquisar,follow|seguir,join|juntar-se,leave|sair,arrive|chegar,return|voltar,enter|entrar,exit|sair por uma saída,slip|escorregar,swim|nadar,ride|andar de,stop|parar,begin|iniciar,continue|continuar,pause|pausar,hurry|apressar,rush|correr com pressa,delay|atrasar,cancel|cancelar,plan|planejar,decide|decidir,teach|ensinar,review|revisar,check|conferir,measure|medir,weigh|pesar,compare|comparar,realize|perceber,imagine|imaginar,guess|adivinhar,wonder|imaginar-se,believe|acreditar,forgive|perdoar,forget|esquecer,enjoy|aproveitar,hate|odiar,like|gostar,prefer|preferir,want|querer,hope|esperar com esperança,wish|desejar,miss|sentir falta,worry|preocupar-se,fear|temer,refuse|recusar,accept|aceitar,agree|concordar,allow|permitir,forbid|proibir,warn|avisar,invent|inventar,solve|resolver,win|ganhar jogo,fail|fracassar,succeed|ter sucesso,achieve|alcançar,improve|melhorar,grow|crescer,shrink|encolher,reduce|reduzir,connect|conectar,share|compartilhar,gather|reunir,collect|colecionar,serve|servir,cheer|torcer,celebrate|comemorar,attend|comparecer,belong|pertencer,contain|conter,remove|remover,replace|substituir,repeat|repetir,pupil|aluno,student|estudante,professor|professor universitário,principal|diretor,homework|dever de casa,grade|nota,diploma|certificado,subject|matéria,history|história,math|matemática,physics|física,chemistry|química,biology|biologia,geography|geografia,language|idioma,grammar|gramática,vocabulary|vocabulário,pronunciation|pronúncia,paragraph|parágrafo,page|página,notebook|caderno,textbook|livro didático,dictionary|dicionário,eraser|borracha,scissors|tesoura,glue|cola,marker|marcador,chalk|giz,blackboard|quadro negro,scholarship|bolsa de estudos,knowledge|conhecimento,education|educação,mistake|erro,correct|correto,wrong|errado,laptop|notebook portátil,keyboard|teclado,screen|tela,printer|impressora,website|site,email|e-mail,file|arquivo,folder|pasta,software|software,program|programa,application|aplicativo,message|mensagem,video|vídeo,camera|câmera,speaker|alto-falante,headphones|fones de ouvido,microphone|microfone,charger|carregador,network|rede,signal|sinal,data|dados,device|aparelho,machine|máquina,hammer|martelo,screw|parafuso,rope|corda,ladder|escada de mão,minute|minuto,second|segundo,month|mês,decade|década,century|século,weekend|fim de semana,monday|segunda-feira,tuesday|terça-feira,wednesday|quarta-feira,thursday|quinta-feira,saturday|sábado,sunday|domingo,january|janeiro,february|fevereiro,march|março,april|abril,may|maio,june|junho,july|julho,october|outubro,november|novembro,december|dezembro,midnight|meia-noite,noon|meio-dia,tonight|esta noite,tomorrow|amanhã,soon|em breve,already|já,still|ainda,twice|duas vezes,sometimes|às vezes,seldom|raramente,forever|para sempre,moment|momento,past|passado,future|futuro,present|presente,birthday|aniversário,anniversary|aniversário de casamento,football|futebol,basketball|basquete,tennis|tênis,volleyball|vôlei,swimming|natação,running|corrida,cycling|ciclismo,boxing|boxe,hiking|trilha,camping|acampamento,fishing|pesca,skiing|esqui,surfing|surfe,yoga|yoga,exercise|exercício,training|treinamento,coach|treinador,player|jogador,match|partida,score|placar,goal|gol,prize|prêmio,medal|medalha,champion|campeão,race|corrida de competição,ball|bola,court|quadra,track|pista,hobby|passatempo,puzzle|quebra-cabeça,cards|cartas,chess|xadrez,balloon|balão,party|festa,picnic|piquenique,concert|show,festival|festival,movie|filme,drama|drama,comedy|comédia,novel|romance,story|história contada,tale|conto,painting|pintura,sculpture|escultura,drum|bateria,violin|violino,flute|flauta,band|banda,price|preço,cash|dinheiro vivo,coin|moeda,bill|nota ou conta,receipt|recibo,sale|promoção,bargain|pechincha,cheap|barato,expensive|caro,debt|dívida,loan|empréstimo,income|renda,profit|lucro,business|negócio,industry|indústria,trade|comércio,product|produto,quality|qualidade,quantity|quantidade,total|total,half|metade,double|dobro,dozen|dúzia,hundred|cem,thousand|mil,million|milhão,first|primeiro,third|terceiro,last|último,across|através,against|contra,along|ao longo de,among|entre vários,around|ao redor,behind|atrás de,below|abaixo,between|entre dois,beyond|além,during|durante,except|exceto,instead|em vez disso,into|dentro de,outside|fora,through|por meio de,toward|em direção a,until|até,within|dentro de um prazo,almost|quase,also|também,although|embora,because|porque,before|antes,after|depois,however|no entanto,maybe|talvez,quite|bastante,really|realmente,together|juntos,alone|sozinho,nowhere|em lugar nenhum,somewhere|algum lugar,anyone|qualquer pessoa,nobody|ninguém,someone|alguém,nothing|nada,something|alguma coisa,everything|tudo,anything|qualquer coisa,bomb|bomba,citizen|cidadão,color|cor,comfort|conforto,control|controle,death|morte,drawing|desenho,excuse|desculpa,fact|fato,feeling|sentimento,flag|bandeira,hunger|fome,journal|diário,joy|alegria,knot|nó,label|etiqueta,level|nível,life|vida,mission|missão,mood|humor,proof|prova de fato,schedule|agenda,talent|talento,thing|coisa,thought|pensamento,threat|ameaça,truth|verdade,value|valor,worth|valor merecido,youth|juventude,absent|ausente,active|ativo,ancient|antigo,aware|ciente,beautiful|bonito de ver,brief|breve,bright|brilhante,broken|quebrado,civil|civil,close|próximo,complete|completo,crowded|lotado,dangerous|perigoso,dead|morto,dear|querido,dull|monótono,electric|elétrico,entire|inteiro,equal|igual,extra|extra,firm|firme,foreign|estrangeiro,free|livre,full|cheio,general|geral,global|global,handsome|bonito de homem,helpful|prestativo,huge|imenso,immediate|imediato,innocent|inocente,international|internacional,legal|legal de lei,likely|provável,little|pequeno de tamanho,local|local,main|principal de lista,major|importante de peso,minor|menor,modern|moderno,natural|natural,negative|negativo,normal|normal,obvious|óbvio,original|original,perfect|perfeito,pleasant|agradável,possible|possível,powerful|poderoso,precious|precioso,probable|provável de fato,proper|apropriado,real|real,regular|regular,religious|religioso,responsible|responsável,rural|rural,safe|seguro,serious|sério,social|social,strange|estranho,sudden|repentino,super|super,surprised|surpreso,tiny|minúsculo,tough|resistente,typical|típico,ugly|feio,useful|útil,usual|habitual,valuable|valioso,various|diversos,vital|vital,willing|disposto,wonderful|maravilhoso,worse|pior,yearly|anual de ano,chicken|galinha,duck|pato,eagle|águia,giraffe|girafa";
-var WCW=WC_RAW.split(",").map(function(s){var p=s.split("|");return {w:p[0].toLowerCase(),pt:p[1]}});
+/* +1000 common words (A1-B2/C1, everyday English). Words are normalized (lowercase letters only) and every entry must be unique. */
+var WC_NEW_RAW="act|agir,adjust|ajustar,admire|admirar,advise|aconselhar,afford|ter condições de pagar,announce|anunciar,apologize|pedir desculpas,appear|aparecer,apply|candidatar-se,approve|aprovar,argue|discutir,arrange|organizar,attach|anexar,avoid|evitar,bend|dobrar,bite|morder,blow|soprar,bounce|quicar,bury|enterrar,calculate|calcular,chase|perseguir,chew|mastigar,clap|aplaudir,complain|reclamar,confirm|confirmar,consider|considerar,copy|copiar,cross|cruzar,crush|esmagar,deliver|entregar,depend|depender,deserve|merecer,destroy|destruir,develop|desenvolver,dig|cavar,disagree|discordar,discuss|debater,divide|dividir,download|baixar,drag|arrastar,educate|educar,employ|empregar,encourage|encorajar,escape|escapar,examine|examinar,exist|existir,expect|esperar,fasten|prender,feed|alimentar,fetch|buscar,fill|encher,flow|fluir,freeze|congelar,gain|ganhar,glow|brilhar,greet|cumprimentar,handle|lidar,hang|pendurar,happen|acontecer,heat|esquentar,hire|contratar,hunt|caçar,ignore|ignorar,impress|impressionar,inform|informar,insist|insistir,install|instalar,introduce|apresentar,investigate|investigar,kick|chutar,lack|faltar,land|aterrissar,lay|colocar,lean|inclinar,load|carregar,locate|localizar,manage|gerenciar,mark|marcar,marry|casar,mention|mencionar,mind|importar-se,melt|derreter,nod|acenar com a cabeça,obey|obedecer,observe|observar,obtain|obter,occur|ocorrer,operate|operar,own|possuir,pass|passar,perform|executar,permit|permitir,pour|despejar,praise|elogiar,predict|prever,prepare|preparar,press|pressionar,pretend|fingir,prevent|prevenir,print|imprimir,produce|produzir,protect|proteger,prove|provar,publish|publicar,punish|punir,qualify|qualificar,react|reagir,recall|recordar,recognize|reconhecer,recommend|recomendar,record|gravar,recycle|reciclar,refer|referir,reflect|refletir,rely|contar com,remain|permanecer,remind|lembrar alguém,rent|alugar,request|solicitar,rescue|resgatar,reserve|reservar,respond|responder,retire|aposentar-se,reveal|revelar,roll|rolar,rub|esfregar,satisfy|satisfazer,scare|assustar,scratch|arranhar,select|selecionar,separate|separar,settle|estabelecer-se,shine|brilhar,shut|fechar,sign|assinar,slide|deslizar,smell|cheirar,spell|soletrar,spill|derramar,split|dividir ao meio,spread|espalhar,squeeze|apertar,stare|encarar,steal|roubar,stick|colar,stretch|esticar,suffer|sofrer,suggest|sugerir,supply|fornecer,suppose|supor,surround|cercar,survive|sobreviver,suspect|suspeitar,swallow|engolir,swing|balançar,tap|bater de leve,tend|tender a,thank|agradecer,touch|tocar,translate|traduzir,trap|prender numa armadilha,treat|tratar,trick|enganar,twist|torcer,unite|unir,upload|enviar arquivo,vote|votar,waste|desperdiçar,welcome|dar boas-vindas,accident|acidente,account|conta bancária,advice|conselho,agreement|acordo formal,amount|quantia,anger|raiva,apartment|apartamento,appointment|consulta marcada,argument|discussão,arrival|chegada,article|artigo,atmosphere|atmosfera,attitude|atitude,badge|crachá,balance|equilíbrio,barrier|barreira,bath|banho,beginner|iniciante,behavior|comportamento,biscuit|biscoito,blanket|cobertor,boundary|limite,bubble|bolha,bundle|pacote,burden|fardo,cabin|cabine,calendar|calendário,candle|vela,canvas|tela de pintura,cartoon|desenho animado,cause|causa,celebration|celebração,cement|cimento,certificate|certificado,chain|corrente,channel|canal,charity|caridade,cheese|queijo,chimney|chaminé,cigarette|cigarro,circle|círculo,climate|clima,cloth|tecido,clue|pista,collar|colarinho,comment|comentário,compass|bússola,competition|competição,condition|condição,conference|conferência,connection|conexão,contract|contrato,conversation|conversa,corner|esquina,costume|fantasia,courage|coragem,crown|coroa,cushion|almofada,damage|dano,debate|debate,decision|decisão,delivery|entrega,department|departamento,design|projeto de design,detail|detalhe,diary|diário,diet|dieta,disaster|desastre,discount|desconto,dish|prato de comida,division|divisão,document|documento,duty|dever,echo|eco,edge|beirada,effort|esforço,election|eleição,entrance|entrada,envelope|envelope,equipment|equipamento,error|erro,event|evento,exam|prova escolar,example|exemplo,expert|especialista,explanation|explicação,fabric|tecido,failure|fracasso,farm|fazenda,feature|característica,fee|taxa,fiction|ficção,figure|figura,fortune|fortuna,frame|moldura,freedom|liberdade,gallery|galeria,garbage|lixo,gesture|gesto,giant|gigante,gossip|fofoca,grain|grão,guide|guia,habit|hábito,headline|manchete,height|altura,helmet|capacete,hero|herói,hook|gancho,horizon|horizonte,humor|humor,illness|doença,insurance|seguro,interview|entrevista,invitation|convite,landscape|paisagem,leader|líder,leaf|folha,lecture|palestra,liberty|liberdade política,license|licença,limit|limite,link|vínculo,liquid|líquido,lobby|saguão,luck|sorte,magazine|revista,magic|magia,mail|correspondência,manner|maneira,master|mestre,material|material,memory|memória,method|método,model|modelo,monster|monstro,motor|motor elétrico,movement|movimento,mystery|mistério,nation|nação,newspaper|jornal,notice|aviso,object|objeto,occasion|ocasião,offer|oferta,officer|oficial,opinion|opinião,order|pedido,pace|ritmo,package|pacote postal,pair|par,parade|desfile,parcel|encomenda,partner|parceiro,path|trilha,pattern|padrão,peace|paz,penalty|pênalti,percent|por cento,period|período,permission|permissão,personality|personalidade,pipe|cano,pleasure|prazer,plenty|abundância,plot|enredo,poem|poema,poison|veneno,policy|política,pollution|poluição,population|população,position|posição,poster|cartaz,powder|pó,power|poder,practice|prática,prayer|oração,pressure|pressão,pride|orgulho,process|processo,progress|progresso,project|projeto,promise|promessa,property|propriedade,protest|protesto,publisher|editora,purpose|propósito,quarter|trimestre,radio|rádio,rail|trilho,range|alcance,rate|taxa de juros,reaction|reação,reason|motivo,region|região,relationship|relacionamento,religion|religião,repair|conserto,report|relatório,research|pesquisa,resource|recurso,respect|respeito,result|resultado,reward|recompensa,rhythm|ritmo musical,risk|risco,robot|robô,rocket|foguete,romance|romance amoroso,rule|regra,rumor|boato,safety|segurança,sample|amostra,satellite|satélite,scale|escala,scene|cena,science|ciência,script|roteiro,secret|segredo,section|seção,sense|sentido,series|série,service|serviço,shadow|sombra,shape|forma,shelter|abrigo,silence|silêncio,skill|habilidade,slogan|slogan,solution|solução,sort|tipo,source|fonte,space|espaço,spirit|espírito,sport|esporte,staff|funcionários,stage|palco,standard|padrão de qualidade,statue|estátua,steam|vapor,steel|aço,step|passo,storm|tempestade,strategy|estratégia,strength|força,stress|estresse,structure|estrutura,studio|estúdio,style|estilo,success|sucesso,suggestion|sugestão,surface|superfície,surprise|surpresa,survey|pesquisa de opinião,symbol|símbolo,system|sistema,target|alvo,task|tarefa,technology|tecnologia,tent|barraca,term|termo,theory|teoria,thread|linha de costura,tool|ferramenta,topic|tópico,tourist|turista,tradition|tradição,trouble|problema,trust|confiança,union|união,unit|unidade,universe|universo,vacation|férias,variety|variedade,vehicle|veículo,version|versão,victory|vitória,view|vista,virus|vírus,vision|visão,volume|volume,wage|salário por hora,warning|aviso de perigo,wealth|riqueza,weapon|arma,weight|peso,wheel|roda,whistle|apito,wisdom|sabedoria,witness|testemunha,worker|trabalhador,world|mundo,accurate|preciso,actual|real,alike|parecido,alive|vivo,annoyed|irritado,awful|terrível,basic|básico,blind|cego,bold|ousado,boring|chato,brave|corajoso,broad|amplo,chilly|frio leve,common|comum,cruel|cruel,decent|decente,delicious|delicioso,dense|denso,different|diferente,digital|digital,eager|ansioso,enormous|enorme,essential|essencial,exact|exato,excellent|excelente,exciting|empolgante,familiar|familiar,famous|famoso,fancy|sofisticado,fat|gordo,final|final,fit|em forma,formal|formal,fragile|frágil,frequent|frequente,friendly|amigável,frozen|congelado,glad|contente,golden|dourado,graceful|elegante,guilty|culpado,humble|humilde,identical|idêntico,joyful|alegre,junior|júnior,keen|entusiasmado,loose|solto,lovely|adorável,loyal|leal,mild|suave,naked|nu,nasty|desagradável,necessary|necessário,neutral|neutro,noisy|barulhento,odd|estranho,official|oficial,ordinary|comum,pale|pálido,plain|simples,poor|pobre,positive|positivo,private|privado,pure|puro,rare|raro,reliable|confiável,selfish|egoísta,senior|sênior,severe|severo,shiny|brilhante de luz,silent|silencioso,silly|bobo,similar|semelhante,sincere|sincero,slim|magro,slow|lento,soft|macio,solid|sólido,special|especial,steady|estável,steep|íngreme,stiff|rígido,stubborn|teimoso,stupid|burro,suitable|apropriado,sunny|ensolarado,sure|certo,tidy|arrumado,unusual|incomum,upset|chateado,urgent|urgente,vast|vasto,visible|visível,weird|esquisito,whole|todo,wicked|malvado,wise|sábio,abroad|no exterior,actually|na verdade,anyway|de qualquer forma,apart|separado,badly|mal,barely|mal e mal,besides|além disso,carefully|com cuidado,certainly|certamente,clearly|claramente,closely|de perto,completely|completamente,constantly|constantemente,definitely|com certeza,directly|diretamente,downstairs|no andar de baixo,eventually|eventualmente,exactly|exatamente,extremely|extremamente,fairly|razoavelmente,finally|finalmente,frankly|francamente,gently|suavemente,gradually|gradualmente,hardly|dificilmente,highly|altamente,immediately|imediatamente,indeed|de fato,lately|ultimamente,mainly|principalmente,meanwhile|enquanto isso,merely|meramente,mostly|na maior parte,nearly|quase isso,nevertheless|ainda assim,normally|normalmente,obviously|obviamente,otherwise|caso contrário,perhaps|talvez,possibly|possivelmente,probably|provavelmente sim,properly|adequadamente,quickly|rapidamente,rarely|raramente,rather|bastante,recently|recentemente,seriously|seriamente,shortly|em breve,simply|simplesmente,slowly|devagar,suddenly|de repente,surely|certamente sim,therefore|portanto,thoroughly|completamente bem,throughout|durante todo,tightly|firmemente,totally|totalmente,truly|verdadeiramente,upstairs|no andar de cima,alcohol|álcool,anxiety|ansiedade,asthma|asma,backache|dor nas costas,bleeding|sangramento,bruise|hematoma,cancer|câncer,cardiac|cardíaco,cavity|cárie,chronic|crônico,crutch|muleta,diabetes|diabetes,diarrhea|diarreia,discharge|alta hospitalar,donor|doador,drip|soro,eyesight|visão,fainting|desmaio,fracture|fratura,gauze|gaze,hearing|audição,heartbeat|batimento cardíaco,hygiene|higiene,immune|imune,infant|bebê pequeno,inject|injetar,insulin|insulina,joint|articulação,lab|laboratório,nausea|náusea,nutrition|nutrição,operation|operação,oxygen|oxigênio,pharmacy|farmácia,physician|médico clínico,plaster|gesso,pregnancy|gravidez,prescription|receita médica,rash|erupção,rehab|reabilitação,relief|alívio,scar|cicatriz,screening|triagem,shot|injeção,spine|coluna,stitch|ponto cirúrgico,stroke|derrame,swelling|inchaço,therapist|terapeuta,tissue|tecido biológico,trauma|trauma,ulcer|úlcera,vitamin|vitamina,vomit|vômito,wheelchair|cadeira de rodas,airline|companhia aérea,aisle|corredor,baggage|bagagem de viagem,boarding|embarque,booking|reserva,brochure|folheto,checkout|saída do hotel,customs|alfândega,departure|partida,destination|destino,diving|mergulho,exchange|câmbio,fare|tarifa,guidebook|guia de viagem,itinerary|roteiro de viagem,landmark|ponto turístico,layover|escala,lodge|pousada,monument|monumento,navigation|navegação,resort|resort,sightseeing|passeio turístico,souvenir|lembrança,sunscreen|protetor solar,timetable|horário de transportes,tourism|turismo,trail|trilha de caminhada,transfer|translado,visa|visto,voyage|viagem de navio,agenda|pauta,analysis|análise,assignment|tarefa de trabalho,bonus|bônus,briefing|reunião rápida,budget|orçamento,campaign|campanha,candidate|candidato,colleague|colega,commission|comissão,committee|comitê,competitor|concorrente,consultant|consultor,demand|demanda,director|diretor,employer|empregador,employee|empregado,expense|despesa,feedback|retorno,finance|finanças,freelance|trabalho autônomo,headquarters|sede,intern|estagiário,invoice|fatura,leadership|liderança,marketing|marketing,negotiation|negociação,overtime|hora extra,payroll|folha de pagamento,presentation|apresentação,promotion|promoção de cargo,proposal|proposta,recruiter|recrutador,remote|remoto,reply|resposta,retail|varejo,sales|vendas,salesman|vendedor,shareholder|acionista,spreadsheet|planilha,startup|empresa nova,supplier|fornecedor,supervisor|supervisor,teamwork|trabalho em equipe,trainee|trainee,turnover|rotatividade,warehouse|armazém,workload|carga de trabalho,workplace|local de trabalho,workshop|oficina de trabalho,abandon|abandonar,absorb|absorver,accompany|acompanhar,accuse|acusar,acquire|adquirir,adapt|adaptar,addict|viciado,adopt|adotar,advance|avançar,alert|alerta,alter|alterar,amaze|surpreender,amuse|divertir,analyze|analisar,anticipate|antecipar,appeal|apelar,appreciate|apreciar,approach|aproximar-se,assemble|montar,assist|ajudar profissionalmente,assume|presumir,attempt|tentativa,attract|atrair,behave|comportar-se,bless|abençoar,blink|piscar,bother|incomodar,bump|bater em,burn|queimar,capture|capturar,cheat|trapacear,clarify|esclarecer,collapse|desabar,combine|combinar elementos,communicate|comunicar,compete|competir,concentrate|concentrar-se,conclude|concluir,conduct|conduzir,confuse|confundir,consist|consistir,construct|construir obra,consume|consumir,contact|contatar,contribute|contribuir,convince|convencer,cooperate|cooperar,crash|bater o carro,create|criar,criticize|criticar,cure|curar,dare|ousar,deal|lidar com,declare|declarar,decorate|decorar,decrease|diminuir,defeat|derrotar,defend|defender,define|definir,demonstrate|demonstrar,deny|negar,describe|descrever em detalhe,desire|desejar muito,determine|determinar,devote|dedicar,dictate|ditar,disappear|desaparecer,disappoint|decepcionar,discover|descobrir algo,disgust|enojar,dislike|desgostar,display|exibir,distribute|distribuir,disturb|perturbar,donate|doar,edit|editar,eliminate|eliminar,embrace|abraçar com força,emerge|emergir,emphasize|enfatizar,enable|permitir fazer,engage|envolver,enhance|melhorar,ensure|garantir,establish|estabelecer,estimate|estimar,evaluate|avaliar,exceed|exceder,exclaim|exclamar,exhibit|expor,expand|expandir,explore|explorar,express|expressar,extend|estender,fade|desbotar,flash|piscar luz,float|flutuar,focus|focar,force|forçar,form|formar,found|fundar,frighten|assustar muito,fulfill|cumprir,generate|gerar,govern|governar,grab|agarrar,grant|conceder,hesitate|hesitar,highlight|destacar,identify|identificar,indicate|indicar,influence|influenciar,inspire|inspirar,intend|pretender,interrupt|interromper,invest|investir,involve|envolver pessoas,issue|emitir,justify|justificar,kill|matar,launch|lançar,lower|abaixar,maintain|manter em bom estado,massage|massagear,memorize|memorizar,motivate|motivar,navigate|navegar,neglect|negligenciar,notify|notificar,offend|ofender,organize|organizar,overcome|superar,participate|participar,persuade|persuadir,plant|plantar,pray|rezar,preserve|preservar,promote|promover,propose|propor,provide|fornecer serviço,pursue|perseguir objetivo,quit|desistir,raise|levantar,reach|alcançar,register|registrar,regret|arrepender-se,reject|rejeitar,release|liberar,represent|representar,require|exigir condição,resist|resistir,restore|restaurar,restrict|restringir,retrieve|recuperar,reverse|inverter,rotate|girar,ruin|arruinar,sail|navegar de barco,scan|escanear,secure|proteger acesso,seize|agarrar de repente,shock|chocar,sound|soar,sponsor|patrocinar,state|declarar oficialmente,strengthen|fortalecer,struggle|lutar,submit|enviar trabalho,substitute|substituir,summarize|resumir,supervise|supervisionar,surf|surfar,surrender|render-se,switch|trocar de lado,tackle|enfrentar problema,tolerate|tolerar,trace|rastrear,transform|transformar,tremble|tremer,undergo|passar por,undo|desfazer,update|atualizar,upgrade|melhorar versão,urge|instar,utilize|utilizar,vary|variar,verify|verificar,violate|violar,volunteer|ser voluntário,basket|cesta,blender|liquidificador,bleach|água sanitária,cabbage|couve,calculator|calculadora,canal|canal de água,carton|caixa de papelão,chopstick|palito oriental,clip|clipe,cocoa|cacau,cottage|chalé,crayon|giz de cera,cupboard|armário de cozinha,dawn|amanhecer,drain|ralo,dryer|secador,duster|espanador,dustbin|lata de lixo,faucet|torneira,fireplace|lareira,flashlight|lanterna,foam|espuma,frost|geada,grill|churrasqueira,hammock|rede de dormir,hose|mangueira,jar|pote de vidro,jewel|joia,lawn|gramado,lighthouse|farol,marble|mármore,mattress|colchão de cama,microwave|micro-ondas,mop|esfregão,paddle|remo,palm|palmeira,pasture|pasto,peel|casca,pebble|seixo,plug|plugue,porch|alpendre,pudding|pudim,rug|tapete pequeno,saucer|pires,shovel|pá,skyscraper|arranha-céu,slipper|chinelo,snowman|boneco de neve,spade|pá de jardim,spice|tempero,stair|degrau,stool|banquinho,straw|canudo,string|barbante,teapot|bule,thermos|garrafa térmica,trunk|porta-malas,vase|vaso,wire|fio de metal";
+function wcParse(raw){var out=[],seen={};raw.split(",").forEach(function(s){var p=s.split("|"),w=(p[0]||"").toLowerCase().replace(/[^a-z]/g,"");if(!w||seen[w])return;seen[w]=1;out.push({w:w,pt:(p[1]||"").trim()})});return out}
+var WC_BASE=wcParse(WC_RAW),WC_ADD=wcParse(WC_NEW_RAW),WCW=[],WC_SET0={};
+WC_BASE.forEach(function(x){WC_SET0[x.w]=1;WCW.push(x)});
+WC_ADD.forEach(function(x){if(!WC_SET0[x.w]){WC_SET0[x.w]=1;WCW.push(x)}});
+/* validation: the dictionary must have grown by exactly 1000 unique entries */
+var WC_CHECK={before:WC_BASE.length,added:WCW.length-WC_BASE.length,after:WCW.length};
+WC_CHECK.ok=WC_CHECK.added===1000&&WC_CHECK.after===WC_CHECK.before+1000;
+if(!WC_CHECK.ok&&window.console)console.warn("Word Chain: esperado +1000 palavras únicas, veio +"+WC_CHECK.added);
 var WC_SET={};WCW.forEach(function(x){WC_SET[x.w]=x});
 var wc=null;
 function wcStop(){if(wc&&wc.timer){clearInterval(wc.timer);wc.timer=null}}
@@ -3550,21 +3657,23 @@ function careerShadow(){
 /* ---- answering by voice ---- */
 function cRecord(area,limit,cb){
   area.innerHTML="";
+  var safari=noNativeSR()&&!EV.d;
   var live=el("div","qt","…"),info=el("div","sub",""),clock=el("div","sub","0 s"),acc="",finished=false,stopping=false,ctl=null,rec=null,t0=Date.now(),empties=0,tick=null;
+  if(safari)area.appendChild(safariNotice());
   area.appendChild(el("div","kick","🎙 Fale a sua resposta"));area.appendChild(live);area.appendChild(clock);area.appendChild(info);
   var done=cBtn("✓ Terminei","main",function(){stopping=true;if(ctl)ctl.stop();else fin("stopped")});area.appendChild(cRow(done));
   function kill(){finished=true;if(tick)clearInterval(tick);tick=null;if(ctl&&ctl.stop){try{ctl.stop()}catch(e){}}}
   function fin(why){
     if(finished)return;kill();CR.stop=null;
     var secs=(Date.now()-t0)/1000;
-    if(acc||!rec){if(rec)rec.stop();cb(acc,secs,why);return}
+    if(acc||!rec){if(rec)rec.stop();cb(acc,secs,why,null);return}
     info.textContent="Transcrevendo no seu computador…";
-    rec.stop().then(function(blob){transcribeLocal(blob,function(txt){cb(txt||"",secs,why)})});
+    rec.stop().then(function(blob){transcribeLocal(blob,function(txt){cb(txt||"",secs,why,blob)})});
   }
   CR.stop=function(){kill();if(rec)rec.stop()};
   function loop(){
     if(finished)return;
-    ctl=listenOnce(function(t){live.textContent=((acc+" "+t).trim())||"…"},function(t,why){
+    ctl=safari?null:listenOnce(function(t){live.textContent=((acc+" "+t).trim())||"…"},function(t,why){
       if(finished)return;
       if(t){acc=(acc+" "+t).trim();empties=0;live.textContent=acc}else empties++;
       var hard=["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","aborted"].indexOf(why)>=0;
@@ -3573,11 +3682,13 @@ function cRecord(area,limit,cb){
     },function(m){info.textContent=m});
     if(!ctl&&!finished){
       if(!rec)fin("no-engine");
-      else{info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local; toque em Terminei.";ctl={stop:function(){fin("no-engine")}}}
+      else{info.textContent=safari?"Gravando a sua voz. Toque em Terminei para ouvir a gravação.":"Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local; toque em Terminei.";ctl={stop:function(){fin("no-engine")}}}
     }
   }
   tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl)ctl.stop()}},500);
-  getMic(function(ok){if(finished)return;if(ok)rec=evRecStart();loop()});
+  function boot(ok){if(finished)return;if(ok)rec=evRecStart();loop()}
+  /* permission requested directly inside the tap (see evalStart) */
+  if(IS_MOBILE&&hasSR())boot(false);else getMic(boot);
 }
 function cMetrics(text,secs){
   var words=text.split(/\s+/).filter(Boolean).length,wpm=secs>3?Math.round(words/(secs/60)):0;
@@ -3603,10 +3714,13 @@ function cQuestion(q,ctx){
     area.innerHTML="";area.appendChild(cRow.apply(null,btns));
   }
   function answer(){
-    cRecord(area,ctx.sim?90:120,function(text,secs,why){
+    cRecord(area,ctx.sim?90:120,function(text,secs,why,blob){
       area.innerHTML="";
       if(!text){
-        area.appendChild(el("div","sub",speechErrMsg(why)));
+        if(noNativeSR()&&!EV.d){
+          area.appendChild(safariNotice());
+          if(blob){var url=URL.createObjectURL(blob);area.appendChild(cRow(cBtn("▶ Ouvir minha gravação","main",function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})})))}
+        }else area.appendChild(el("div","sub",speechErrMsg(why)));
         var tb=[cBtn("🎙 Tentar de novo","main",answer)];if(!ctx.sim)tb.push(cBtn("👀 Ver resposta-modelo","sec",function(){model()}));
         if(ctx.sim)tb.push(cBtn("Pular esta pergunta","sec",function(){ctx.sim.res[ctx.sim.i]=null;simNext(ctx.sim)}));
         area.appendChild(cRow.apply(null,tb));return;
