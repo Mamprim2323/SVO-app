@@ -1678,7 +1678,7 @@ function listenOnce(onPartial,onDone,onInfo){
     }catch(e){fin("error")}
     return {stop:function(){try{EV.d.stop().catch(function(){})}catch(e){}}};
   }
-  var SRc=noNativeSR()?null:(window.SpeechRecognition||window.webkitSpeechRecognition);
+  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(SRc){
     var r=new SRc(),err="";r.lang="en-US";r.interimResults=true;r.continuous=false;
     r.onstart=function(){info("Navegador: ouvindo")};
@@ -1696,9 +1696,9 @@ function diagPanel(box){
   var list=el("div","sub");box.appendChild(list);
   function line(t){var d=el("div",null,t);d.style.margin="5px 0";list.appendChild(d);return d}
   var frame=false;try{frame=window.top!==window.self}catch(e){frame=true}
-  var SRc=noNativeSR()?null:(window.SpeechRecognition||window.webkitSpeechRecognition),vv=enVoice();
+  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition,vv=enVoice();
   line((EV.d?"✓":"✗")+" Ditado do Claude: "+(EV.d?"disponível":"indisponível (só funciona ao abrir o link do app em um navegador Chromium, como Chrome ou Edge)"));
-  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?"disponível (precisa de internet)":(noNativeSR()?"indisponível no Safari/iPhone (use o Chrome)":"indisponível neste navegador")));
+  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?"disponível (precisa de internet)":"indisponível neste navegador"));
   line((vv?"✓":"✗")+" Voz de leitura em inglês: "+(vv?vv.name:"nenhuma encontrada"));
   line("ℹ️ Onde está rodando: "+(frame?"dentro de uma moldura (Claude)":"página própria")+" · "+location.protocol);
   var mic=line("… Testando a permissão do microfone");
@@ -1785,25 +1785,8 @@ function retryHint(){
 /* ---- speech check: error messages, recording and optional local transcription ---- */
 var ASR_LOCAL_DEFAULT="http://127.0.0.1:8765/transcribe";
 function asrUrl(){try{return localStorage.getItem("svo.asrurl")||ASR_LOCAL_DEFAULT}catch(e){return ASR_LOCAL_DEFAULT}}
-var UA_=navigator.userAgent||"";
-var IS_IOS=/iP(hone|ad|od)/.test(UA_)||(navigator.platform==="MacIntel"&&(navigator.maxTouchPoints||0)>1);
-var IS_SAFARI=/safari/i.test(UA_)&&!/chrome|chromium|crios|fxios|edgios|edg\/|opr\/|opera|android/i.test(UA_);
-function noNativeSR(){return IS_IOS||IS_SAFARI}
-function hasSR(){return !!EV.d||(!noNativeSR()&&!!(window.SpeechRecognition||window.webkitSpeechRecognition))}
-function copyLink(btn){
-  var url=location.href;
-  function ok(){btn.textContent="Link copiado!"}
-  function fallback(){try{var ta=document.createElement("textarea");ta.value=url;ta.style.cssText="position:fixed;opacity:0";document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta);ok()}catch(e){btn.textContent="Copie o endereço da barra"}}
-  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(ok,fallback);else fallback();
-}
-function safariNotice(){
-  var d=el("div","rule");
-  d.appendChild(el("div",null,"O Safari não suporta reconhecimento de voz neste app (no iPhone, vale para todos os navegadores). Abra o link no Chrome para ser avaliado pela voz. Aqui você ainda pode gravar e ouvir a sua voz."+(window.isSecureContext===false?" Atenção: o microfone só funciona em https ou em localhost.":"")));
-  var b=el("button","sec","Copiar link");b.style.marginTop="10px";b.onclick=function(){copyLink(b)};d.appendChild(b);
-  return d;
-}
+function hasSR(){return !!EV.d||!!(window.SpeechRecognition||window.webkitSpeechRecognition)}
 function speechErrMsg(why){
-  if(noNativeSR()&&["not-allowed","service-not-allowed","not_granted","no-engine"].indexOf(why)>=0)return "O Safari não suporta reconhecimento de voz neste app. Abra o link no Chrome para ser avaliado pela voz.";
   var tail=location.protocol==="file:"?" Você abriu o app direto do arquivo (file://): abra http://localhost:8000/svo.html (no PowerShell, na pasta C:\\svo, rode py -m http.server 8000).":"";
   switch(why){
     case "not-allowed":case "service-not-allowed":case "not_granted":
@@ -1855,7 +1838,6 @@ function transcribeLocal(blob,cb){
 /* no recognizer here (Safari/iPhone): the person can still hear their own recording and compare with the original */
 function evalRecorded(p,blob){
   var box=$("evalbox");box.innerHTML="";
-  if(noNativeSR())box.appendChild(safariNotice());
   box.appendChild(el("div","kick","Sua gravação"));
   box.appendChild(el("div","sub","Sem avaliação automática: ouça a sua voz e compare com o original."));
   var row=el("div","actions");
@@ -1871,8 +1853,6 @@ function evalStart(){
   var box=$("evalbox"),p=PHRASES[st.i];stopAll();box.innerHTML="";
   if(!p||!p.en){box.textContent="Esta fala ainda não tem texto para comparar.";return}
   if(location.protocol==="file:")box.appendChild(el("div","sub","⚠ Você abriu o app direto do arquivo (file://). Para o microfone e o reconhecimento de voz funcionarem, rode py -m http.server 8000 na pasta C:\\svo e abra http://localhost:8000/svo.html."));
-  var safari=noNativeSR()&&!EV.d;
-  if(safari)box.appendChild(safariNotice());
   var hidden=!STEPS[st.step].text,live=el("div","qt","…"),info=el("div","sub",""),got=false,finished=false,ctl=null,rec=null;
   function finishWith(t,why){
     if(finished)return;finished=true;
@@ -1883,7 +1863,7 @@ function evalStart(){
       transcribeLocal(blob,function(txt,w2){
         if(txt)evalDone(p,txt,"local");
         else if(w2==="local")evalDone(p,"","no-speech");
-        else if(safari||why==="no-engine")evalRecorded(p,blob);
+        else if(why==="no-engine")evalRecorded(p,blob);
         else{
           var hard=!why||["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","error","aborted"].indexOf(why)>=0;
           evalDone(p,"",why||"no-engine",(w2==="local-unavailable"&&hard)?"(A transcrição local opcional em 127.0.0.1:8765 não respondeu.)":"");
@@ -1900,16 +1880,16 @@ function evalStart(){
   function boot(ok){
     if(finished)return;
     if(ok)rec=evRecStart();
-    ctl=safari?null:listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
+    ctl=listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
     if(finished)return;
     if(!ctl){
       if(!rec){
         finished=true;box.innerHTML="";
-        box.appendChild(safari?safariNotice():el("div","sub","Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
+        box.appendChild(el("div","sub","Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
         var dg=el("button","main","🛠 Diagnosticar");dg.onclick=function(){diagPanel(box)};
         var r0=el("div","actions");r0.appendChild(dg);box.appendChild(r0);return;
       }
-      info.textContent=safari?"Gravando a sua voz. Toque em “Terminei” quando acabar para ouvir a gravação.":"Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar.";
+      info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar.";
       ctl={stop:function(){finishWith("","no-engine")}};
     }
   }
@@ -1929,7 +1909,7 @@ function evalDone(p,said,why,extra){
   var box=$("evalbox");box.innerHTML="";
   if(!said){
     var m=speechErrMsg(why)+(extra?" "+extra:"");
-    if(noNativeSR()&&["not-allowed","service-not-allowed","not_granted","no-engine"].indexOf(why)>=0)box.appendChild(safariNotice());else box.appendChild(el("div","sub",m));
+    box.appendChild(el("div","sub",m));
     var rb=el("button","main","Tentar de novo");rb.onclick=evalStart;var dgb=el("button","sec","🛠 Diagnosticar");dgb.onclick=function(){diagPanel(box)};var r0=el("div","actions");r0.appendChild(rb);r0.appendChild(dgb);box.appendChild(r0);return;
   }
   var d=diffWords(p.en,said),ok=d.res.filter(function(r){return r.st==="ok"}).length,pct=d.n?Math.round(ok/d.n*100):0;
@@ -3657,9 +3637,7 @@ function careerShadow(){
 /* ---- answering by voice ---- */
 function cRecord(area,limit,cb){
   area.innerHTML="";
-  var safari=noNativeSR()&&!EV.d;
   var live=el("div","qt","…"),info=el("div","sub",""),clock=el("div","sub","0 s"),acc="",finished=false,stopping=false,ctl=null,rec=null,t0=Date.now(),empties=0,tick=null;
-  if(safari)area.appendChild(safariNotice());
   area.appendChild(el("div","kick","🎙 Fale a sua resposta"));area.appendChild(live);area.appendChild(clock);area.appendChild(info);
   var done=cBtn("✓ Terminei","main",function(){stopping=true;if(ctl)ctl.stop();else fin("stopped")});area.appendChild(cRow(done));
   function kill(){finished=true;if(tick)clearInterval(tick);tick=null;if(ctl&&ctl.stop){try{ctl.stop()}catch(e){}}}
@@ -3673,7 +3651,7 @@ function cRecord(area,limit,cb){
   CR.stop=function(){kill();if(rec)rec.stop()};
   function loop(){
     if(finished)return;
-    ctl=safari?null:listenOnce(function(t){live.textContent=((acc+" "+t).trim())||"…"},function(t,why){
+    ctl=listenOnce(function(t){live.textContent=((acc+" "+t).trim())||"…"},function(t,why){
       if(finished)return;
       if(t){acc=(acc+" "+t).trim();empties=0;live.textContent=acc}else empties++;
       var hard=["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","aborted"].indexOf(why)>=0;
@@ -3682,7 +3660,7 @@ function cRecord(area,limit,cb){
     },function(m){info.textContent=m});
     if(!ctl&&!finished){
       if(!rec)fin("no-engine");
-      else{info.textContent=safari?"Gravando a sua voz. Toque em Terminei para ouvir a gravação.":"Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local; toque em Terminei.";ctl={stop:function(){fin("no-engine")}}}
+      else{info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local; toque em Terminei.";ctl={stop:function(){fin("no-engine")}}}
     }
   }
   tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl)ctl.stop()}},500);
@@ -3717,10 +3695,8 @@ function cQuestion(q,ctx){
     cRecord(area,ctx.sim?90:120,function(text,secs,why,blob){
       area.innerHTML="";
       if(!text){
-        if(noNativeSR()&&!EV.d){
-          area.appendChild(safariNotice());
-          if(blob){var url=URL.createObjectURL(blob);area.appendChild(cRow(cBtn("▶ Ouvir minha gravação","main",function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})})))}
-        }else area.appendChild(el("div","sub",speechErrMsg(why)));
+        area.appendChild(el("div","sub",speechErrMsg(why)));
+        if(blob){var url=URL.createObjectURL(blob);area.appendChild(cRow(cBtn("▶ Ouvir minha gravação","main",function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})})))}
         var tb=[cBtn("🎙 Tentar de novo","main",answer)];if(!ctx.sim)tb.push(cBtn("👀 Ver resposta-modelo","sec",function(){model()}));
         if(ctx.sim)tb.push(cBtn("Pular esta pergunta","sec",function(){ctx.sim.res[ctx.sim.i]=null;simNext(ctx.sim)}));
         area.appendChild(cRow.apply(null,tb));return;
