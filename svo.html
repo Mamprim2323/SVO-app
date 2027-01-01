@@ -302,11 +302,15 @@ input[type=range]{min-height:var(--tap)}
   .actions button{flex:1 1 auto}
 }
 
+/* "Minha trilha" button: same row and height as the settings gear, on the opposite side (only on the home screen) */
+.trailbtn{position:absolute;left:0;top:0;height:var(--tap);padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:var(--fs-sm);font-weight:600;line-height:1;cursor:pointer;display:flex;align-items:center;gap:6px;touch-action:manipulation}
+.trailbtn[hidden]{display:none}
 </style>
 </head>
 <body>
 <main>
   <div class="cfg-anchor">
+    <button id="trailbtn" class="trailbtn" type="button" aria-label="Minha trilha">🧭 Minha trilha</button>
     <button id="cfgbtn" class="cfgbtn" type="button" aria-label="Configurações" aria-haspopup="dialog" aria-expanded="false">⚙</button>
     <div id="cfg" class="cfgpanel" role="dialog" aria-label="Configurações" hidden>
       <div class="cfghead"><b>Configurações</b><button id="cfgclose" type="button" aria-label="Fechar">✕</button></div>
@@ -703,7 +707,7 @@ var PROG_KEY="svo_progress_v1";
 function progLoad(){
   var o=null;try{o=JSON.parse(localStorage.getItem(PROG_KEY)||"null")}catch(e){}
   if(!o||o.v!==1)o={v:1};
-  o.phrases=o.phrases||{};o.grammar=o.grammar||{};o.convs=o.convs||{};o.cdays=o.cdays||{};o.ctips=o.ctips||{};o.cq=o.cq||{};o.beg=o.beg||{};return o;
+  o.phrases=o.phrases||{};o.grammar=o.grammar||{};o.convs=o.convs||{};o.cdays=o.cdays||{};o.ctips=o.ctips||{};o.cq=o.cq||{};o.beg=o.beg||{};o.art=o.art||{};o.games=o.games||{};return o;
 }
 var PROG=progLoad();
 function progSave(){try{localStorage.setItem(PROG_KEY,JSON.stringify(PROG))}catch(e){}}
@@ -1317,7 +1321,7 @@ function artList(){
   });
 }
 function openArt(i){
-  var a=ARTS[i],box=$("artbox");box.innerHTML="";
+  var a=ARTS[i],box=$("artbox");box.innerHTML="";progMark("art",a.t);
   try{window.scrollTo(0,0)}catch(e){}
   var back=el("button","sec","← Artigos");back.style.cssText="padding:6px 12px;font-size:12px";back.onclick=artList;box.appendChild(back);
   var hero=el("div","hero-art");hero.style.marginTop="14px";hero.innerHTML=artIll(i);box.appendChild(hero);
@@ -3065,7 +3069,7 @@ function dueList(){var now=Date.now();return Object.keys(STORE.review).filter(fu
 function dropEnd(res){
   var now=Date.now();
   res.mistakes.forEach(function(m){STORE.review[m.id]={tag:m.grammarTag,wrong:m.wrongToken,box:0,due:now}});
-  GAME.xp+=Math.round(res.score/5);saveStore();
+  GAME.xp+=Math.round(res.score/5);saveStore();progGame("drop",res.score);
 }
 function startDrop(){
   dropStop();var box=$("gamebox");box.innerHTML="";var root=el("div");box.appendChild(root);
@@ -3318,7 +3322,7 @@ function wsWin(){
   var s=(Date.now()-ws.t0)/1000,key=ws.mode+"-"+ws.lv;
   GAME.ws=GAME.ws||{};var best=GAME.ws[key];
   if(best==null||s<best){GAME.ws[key]=Math.round(s)}
-  GAME.xp+=[0,20,40,60][ws.lv];saveStore();
+  GAME.xp+=[0,20,40,60][ws.lv];saveStore();progGame("ws",Math.round(s),true);
   $("wsmsg").textContent="Parabéns! Você encontrou todas as palavras em "+wsFmt(s)+(best!=null&&s>=best?" (seu recorde: "+wsFmt(best)+")":" — novo recorde!");
 }
 
@@ -3463,7 +3467,7 @@ function wcSubmit(raw){
 function wcEnd(why,won){
   wc.done=true;wcStop();
   var n=wc.mine,best=GAME.wc||0;if(n>best){GAME.wc=n}
-  GAME.xp+=n*3;saveStore();
+  GAME.xp+=n*3;saveStore();progGame("wc",n);
   var box=$("gamebox");box.innerHTML="";
   box.appendChild(el("h2","h2",won?"Você venceu!":"Fim de jogo"));
   box.appendChild(el("div","qt","Você encadeou "+n+" palavra"+(n===1?"":"s")+"."));
@@ -3585,7 +3589,7 @@ function srCheck(){
 function srEnd(){
   if(sr.over)return;sr.over=true;srStop();
   GAME.sr=GAME.sr||{};var best=GAME.sr[sr.lv]||0;if(sr.score>best)GAME.sr[sr.lv]=sr.score;
-  GAME.xp+=Math.round(sr.score/5);saveStore();
+  GAME.xp+=Math.round(sr.score/5);saveStore();progGame("sr",sr.score);
   var box=$("gamebox");box.innerHTML="";
   box.appendChild(el("h2","h2",sr.done>=sr.list.length?"Todas as frases montadas!":"Tempo esgotado"));
   box.appendChild(el("div","qt","⭐ "+sr.score+" pontos · "+sr.done+" de "+sr.list.length+" frases"));
@@ -3943,35 +3947,87 @@ function beginAsk(m,qs){
   nx2.onclick=function(){beginAsk(m,qs)};
   box.appendChild(cRow(nx2));
 }
-/* ---- learning path: finished, in progress and next steps ---- */
-function beginSteps(){
-  var steps=BEGIN.mods.map(function(m){
+HUBS.begin={t:"Iniciantes",items:BEGIN.mods.map(function(m){return [m.ic,m.t,function(){return beginDesc(m)},function(){beginModule(m.id)}]})};
+
+/* ============ Minha trilha: follows the whole app through localStorage (svo_progress_v1 + svo.v1) ============ */
+function progGame(k,score,low){
+  var g=PROG.games[k]||(PROG.games[k]={plays:0});g.plays++;g.ts=Date.now();
+  if(score!=null&&(g.best==null||(low?score<g.best:score>g.best)))g.best=score;
+  progSave();
+}
+var GAME_PLAYS=3;   /* a game counts as completed after 3 matches */
+function trailState(n,total){return total>0&&n>=total?"done":(n>0?"doing":"todo")}
+function tStep(ic,t,n,total,unit,open){
+  var s=trailState(n,total);
+  return {ic:ic,t:t,s:s,d:s==="done"?"Concluído · "+n+"/"+total+" "+unit:(s==="doing"?"Em andamento · "+n+"/"+total+" "+unit:total+" "+unit),open:open};
+}
+function tConv(ic,t,list,open){
+  var n=list.filter(function(c){return PROG.convs[c.items[0].id]}).length,lines=0;
+  list.forEach(function(c){c.items.forEach(function(p){if(PROG.phrases[p.id])lines++})});
+  var s=n>=list.length?"done":(n>0||lines>0?"doing":"todo");
+  return {ic:ic,t:t,s:s,d:s==="todo"?list.length+" conversas":(s==="done"?"Concluído · ":"Em andamento · ")+n+"/"+list.length+" conversas · "+lines+" falas",open:open};
+}
+function tPh(ic,t,list,open){var n=list.filter(function(p){return PROG.phrases[p.id]}).length;return tStep(ic,t,n,list.length,"frases",open)}
+function tGame(k,ic,t,open){
+  var g=PROG.games[k]||{plays:0},legacy=k==="wc"?(GAME.wc>0?1:0):(k==="sr"?Object.keys(GAME.sr||{}).length:(k==="ws"?Object.keys(GAME.ws||{}).length:0));
+  var plays=Math.max(g.plays||0,legacy),s=plays>=GAME_PLAYS?"done":(plays>0?"doing":"todo"),best=g.best;
+  if(best==null){if(k==="wc"&&GAME.wc)best=GAME.wc;if(k==="sr"){var v=Object.keys(GAME.sr||{}).map(function(x){return GAME.sr[x]});if(v.length)best=Math.max.apply(null,v)}if(k==="ws"){var w=Object.keys(GAME.ws||{}).map(function(x){return GAME.ws[x]});if(w.length)best=Math.min.apply(null,w)}}
+  var bt=best==null?"":" · melhor "+best+(k==="wc"?" palavras":(k==="ws"?" s":" pontos"));
+  return {ic:ic,t:t,s:s,d:s==="done"?"Concluído · "+plays+" partidas"+bt:(s==="doing"?"Em andamento · "+plays+"/"+GAME_PLAYS+" partidas"+bt:GAME_PLAYS+" partidas para concluir"),open:open};
+}
+function trailSections(){
+  var S=[];
+  S.push({t:"Iniciantes",steps:BEGIN.mods.map(function(m){
     var P=PROG.beg[m.id],s=beginState(m);
-    return {ic:m.ic,t:m.t,s:s,prog:s==="doing"?Math.max(P.n,P.cur?P.cur.i:0)+"/"+BEG_N:"",open:function(){beginModule(m.id)}};
-  });
-  var a2=AIPH.A2,na=a2.filter(function(p){return PROG.phrases[p.id]}).length;
-  steps.push({ic:"🗣️",t:"Shadowing: frases do dia a dia",s:na>=a2.length?"done":(na>0?"doing":"todo"),prog:na>0&&na<a2.length?na+"/"+a2.length:"",open:function(){cPlay(a2,beginTrail)}});
-  var g=[GRAM[0],GRAM[1]].filter(function(t){return t}),ng=g.filter(function(t){return PROG.grammar[t.title]}).length;
-  steps.push({ic:"✏️",t:"Gramática A1: to be e presente simples",s:ng>=g.length?"done":(ng>0?"doing":"todo"),prog:ng>0&&ng<g.length?ng+"/"+g.length:"",open:showGram});
-  var nextSet=false;
-  steps.forEach(function(x){x.next=false;if(x.s==="todo"&&!nextSet){x.next=true;nextSet=true}});
-  return steps;
+    return {ic:m.ic,t:m.t,s:s,d:s==="done"?"Concluído · melhor "+P.best+"/"+BEG_N:(s==="doing"?"Em andamento · "+Math.max(P.n,P.cur?P.cur.i:0)+"/"+BEG_N:BEG_N+" exercícios"),open:function(){beginModule(m.id)}};
+  })});
+  var sh=[];
+  ["A2","B1","B2","C1"].forEach(function(l){if(AIPH[l])sh.push(tPh("🗣️","Frases de IA · "+l,AIPH[l],function(){cPlay(AIPH[l],globalTrail)}))});
+  ["travel","work"].forEach(function(k){if(ESS[k])sh.push(tPh(ESS[k].icon,"Frases essenciais · "+ESS[k].title,ESS[k].items,function(){cPlay(ESS[k].items,globalTrail)}))});
+  sh.push(tPh("🎙️","Frases reais (gravações)",LIB.frases,function(){cPlay(LIB.frases,globalTrail)}));
+  sh.push(tConv("💬","Conversas de IA",LIB.conversas.slice(0,5),showList));
+  sh.push(tConv("🎧","Lições em áudio",LIB.conversas.slice(5),showList));
+  S.push({t:"Shadowing",steps:sh});
+  var gr=[];
+  ["A1","A2","B1","B2","C1"].forEach(function(l){var T=GRAM.filter(function(t){return t.lvl===l}),n=T.filter(function(t){return PROG.grammar[t.title]}).length;if(T.length)gr.push(tStep("✏️","Gramática "+l,n,T.length,"tópicos",showGram))});
+  var mn=MIX.filter(function(m){return PROG.grammar["mix-"+m.lvl]}).length;gr.push(tStep("🎧","Ouvir, completar e repetir",mn,MIX.length,"níveis",showGram));
+  S.push({t:"Gramática",steps:gr});
+  var vl=Object.keys(STORE.vocab.learned).length,ar=Object.keys(PROG.art).length;
+  S.push({t:"Vocabulário e leitura",steps:[tStep("🧠","Vocabulário: palavras aprendidas",vl,VOCAB.length,"palavras",showVocab),tStep("📰","Artigos lidos",ar,ARTS.length,"artigos",showArt)]});
+  S.push({t:"Jogos e atividades",steps:[tGame("drop","🧩","SVO Drop",startDrop),tGame("ws","🔎","Caça-palavras",wsSetup),tGame("wc","🔗","Word Chain",wcSetup),tGame("sr","⚡","Sentence Rush",srSetup)]});
+  var td=today(),sec=STORE.days[td]||0,goalSec=STORE.goal*60,sk=streak(),keys=Object.keys(STORE.days).filter(function(k){return STORE.days[k]>=60}),tot=0;
+  Object.keys(STORE.days).forEach(function(k){tot+=STORE.days[k]});
+  S.push({t:"Tempo e meta diária",steps:[
+    {ic:"⏱️",t:"Meta de hoje",s:STORE.hit[td]?"done":(sec>0?"doing":"todo"),d:(STORE.hit[td]?"Concluído · ":(sec>0?"Em andamento · ":""))+Math.floor(sec/60)+" de "+STORE.goal+" min hoje",open:showMenu},
+    {ic:"🔥",t:"Sequência de estudo",s:sk>=7?"done":(sk>0?"doing":"todo"),d:(sk>=7?"Concluído · ":(sk>0?"Em andamento · ":""))+sk+" "+(sk===1?"dia seguido":"dias seguidos")+" (meta: 7) · "+Math.round(tot/60)+" min em "+keys.length+(keys.length===1?" dia":" dias"),open:showMenu}
+  ]});
+  var cd=Object.keys(PROG.cdays).length,cq=Object.keys(PROG.cq).filter(function(k){return k!=="sim"}).length;
+  S.push({t:"Carreira",steps:[tStep("🗺️","Rota de 7 dias",cd,7,"dias",careerRoute),tStep("🎤","Treino de entrevista",cq,CAREER.q.length,"perguntas",careerTrain)]});
+  var next=false;S.forEach(function(sec){sec.steps.forEach(function(x){x.next=false;if(x.s==="todo"&&!next){x.next=true;next=true}})});
+  return S;
 }
-function beginTrail(){
-  var box=cOpen(function(){showHub("begin")},"Iniciantes"),steps=beginSteps();
-  var d=steps.filter(function(x){return x.s==="done"}).length,g=steps.filter(function(x){return x.s==="doing"}).length,n=steps.length-d-g;
+function trailTotals(S){var d=0,g=0,t=0;S.forEach(function(sec){sec.steps.forEach(function(x){if(x.s==="done")d++;else if(x.s==="doing")g++;else t++})});return {d:d,g:g,t:t,all:d+g+t}}
+function globalTrail(){
+  var box=cOpen(showMenu,"Menu"),S=trailSections(),T=trailTotals(S);
   box.appendChild(el("h2","h2","Minha trilha"));
-  box.appendChild(el("p","sub",d+" concluídas · "+g+" em andamento · "+n+" próximas"));
-  var pg=el("div","prog"),bar=document.createElement("i");bar.style.width=Math.round(d/steps.length*100)+"%";pg.appendChild(bar);box.appendChild(pg);
-  box.appendChild(el("div","lvh","Iniciantes"));
-  steps.forEach(function(x,k){
-    if(k===BEGIN.mods.length)box.appendChild(el("div","lvh","Depois"));
-    var b=el("button","cat");b.appendChild(el("span","ic",x.ic));b.appendChild(el("span","ct",(x.s==="done"?"✓ ":"")+x.t));
-    b.appendChild(el("span","cd",x.s==="done"?"Concluído":(x.s==="doing"?"Em andamento"+(x.prog?" · "+x.prog:""):(x.next?"→ Próxima etapa":"○ A seguir"))));
-    b.onclick=x.open;box.appendChild(b);
+  box.appendChild(el("p","sub",T.d+" concluídas · "+T.g+" em andamento · "+T.t+" próximas"));
+  var pg=el("div","prog"),bar=document.createElement("i");bar.style.width=Math.round(T.d/T.all*100)+"%";pg.appendChild(bar);box.appendChild(pg);
+  S.forEach(function(sec){
+    var n=sec.steps.filter(function(x){return x.s==="done"}).length;
+    box.appendChild(el("div","lvh",sec.t+" · "+n+"/"+sec.steps.length));
+    sec.steps.forEach(function(x){
+      var b=el("button","cat");b.appendChild(el("span","ic",x.ic));b.appendChild(el("span","ct",(x.s==="done"?"✓ ":"")+x.t));
+      b.appendChild(el("span","cd",(x.next?"→ Próxima etapa · ":(x.s==="todo"?"○ A seguir · ":""))+x.d));
+      b.onclick=x.open;box.appendChild(b);
+    });
   });
 }
-HUBS.begin={t:"Iniciantes",items:[["🧭","Minha trilha",function(){var s=beginSteps(),d=s.filter(function(x){return x.s==="done"}).length;return d+" de "+s.length+" etapas concluídas. Veja o que vem a seguir."},beginTrail]].concat(BEGIN.mods.map(function(m){return [m.ic,m.t,function(){return beginDesc(m)},function(){beginModule(m.id)}]}))};
+(function(){
+  var b=$("trailbtn"),m=$("menu");
+  function sync(){b.hidden=m.hidden}
+  try{new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:["hidden"]})}catch(e){}
+  sync();b.onclick=globalTrail;
+})();
 $("cat-gram").onclick=showGram;$("cat-lib").onclick=showLib;
 $("gramback").onclick=showMenu;$("libback").onclick=showMenu;
 applyAppVol();showMenu();renderGoal();audioStatus();
