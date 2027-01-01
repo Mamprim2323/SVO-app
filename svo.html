@@ -305,6 +305,25 @@ input[type=range]{min-height:var(--tap)}
 /* "Minha trilha" button: same row and height as the settings gear, on the opposite side (only on the home screen) */
 .trailbtn{position:absolute;left:0;top:0;height:var(--tap);padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:var(--fs-sm);font-weight:600;line-height:1;cursor:pointer;display:flex;align-items:center;gap:6px;touch-action:manipulation}
 .trailbtn[hidden]{display:none}
+
+/* Minha trilha: horizontal tabs + overall percentage (new classes only) */
+.tpct{display:flex;align-items:baseline;gap:10px;margin:14px 0 8px}
+.tpct b{font-size:28px;line-height:1;color:var(--coral);font-variant-numeric:tabular-nums}
+.tpct span{font-size:13px;color:var(--muted);font-weight:600}
+.prog.big{height:12px;position:relative;margin-bottom:6px}
+.prog.big i{position:absolute;left:0;top:0;height:100%}
+.prog.big i.g{background:var(--coral);opacity:.35}
+.ttabs{display:flex;gap:8px;overflow-x:auto;margin:12px 0 10px;padding:2px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.ttabs::-webkit-scrollbar{display:none}
+.ttabs button{flex:0 0 auto;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:92px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:700;cursor:pointer;touch-action:manipulation;text-align:left;white-space:nowrap}
+.ttabs button small{font-size:11px;font-weight:600;opacity:.85;font-variant-numeric:tabular-nums}
+.ttabs button .tb{display:block;height:3px;width:100%;background:var(--line);border-radius:99px;overflow:hidden;margin-top:3px}
+.ttabs button .tb i{display:block;height:100%;background:var(--coral)}
+.ttabs button.on{background:var(--accent);color:var(--accent-t);border-color:var(--accent)}
+.ttabs button.on .tb{background:rgba(20,23,25,.25)}
+.ttabs button.on .tb i{background:var(--accent-t)}
+.ttabs button.fin:not(.on){color:var(--ok)}
+@media(min-width:700px){.ttabs{flex-wrap:wrap;overflow:visible}}
 </style>
 </head>
 <body>
@@ -592,6 +611,7 @@ function ensureAudio(){
 }
 function syncGain(){try{if(gainN)gainN.gain.value=outGain()}catch(e){}}
 function hook(a){
+  if(!ALONG)releaseMic();   /* the microphone is always closed right before any audio (svo-audio or the person's recording) plays */
   var v=effVol();
   /* files opened straight from disk (file://) are cross-origin for Web Audio: skip the gain node and use plain volume */
   if(a.src&&a.src.indexOf("data:")!==0&&a.src.indexOf("blob:")!==0&&location.protocol==="file:"){a.volume=Math.min(1,v);return}
@@ -729,13 +749,24 @@ var curStream=null,mine=null,mineSrc=null;
 function stopStream(){if(curStream){curStream.getTracks().forEach(function(t){try{t.stop()}catch(e){}});curStream=null}}
 /* The microphone is only open while a recording is running. releaseMic() closes everything at once: the stream tracks,
    the MediaRecorders and the speech recognizer. (An open stream keeps iPhones in the quiet "call" volume.) */
-var MICTOK=0,ACTIVE_SR=[],ACTIVE_REC=[];
+var MICTOK=0,ACTIVE_SR=[],ACTIVE_REC=[],MICST={starting:false,recording:false},MICQ=[],ALONG=false,PERM="",LASTERR=null,MICMSG="";
+/* real errors are kept (name + message) and shown on screen and in the diagnostics instead of being swallowed */
+function noteErr(where,e){LASTERR={where:where,name:(e&&(e.name||e.error))||"erro",message:(e&&e.message)||"",at:new Date().toLocaleTimeString()};return LASTERR}
+function errText(e){e=e||LASTERR;return e?e.where+": "+e.name+(e.message?" - "+e.message:""):""}
+function activeTracks(){return curStream?curStream.getTracks().filter(function(t){return t.readyState==="live"}).length:0}
+/* permission state is only read (never requested) so getMic can stop early when the site is blocked */
+try{if(navigator.permissions&&navigator.permissions.query)navigator.permissions.query({name:"microphone"}).then(function(p){PERM=p.state;p.onchange=function(){PERM=p.state}}).catch(function(){})}catch(e){}
 function trackRec(r){ACTIVE_REC=ACTIVE_REC.filter(function(x){return x.state!=="inactive"});ACTIVE_REC.push(r);return r}
 function releaseMic(){
-  MICTOK++;
+  MICTOK++;MICST.starting=false;MICST.recording=false;ALONG=false;MICQ.length=0;   /* every "recording/starting" flag goes back to false */
   ACTIVE_SR.slice().forEach(function(r){try{if(r.abort)r.abort();else if(r.stop)r.stop()}catch(e){}});ACTIVE_SR.length=0;
   ACTIVE_REC.slice().forEach(function(r){try{if(r.state!=="inactive")r.stop()}catch(e){}});ACTIVE_REC.length=0;
   stopStream();
+}
+/* stops a recorder and lets ITS onstop close the microphone (releaseMic) after the last chunk was saved; a timer is only a safety net */
+function stopRec(r){
+  try{if(r&&r.state!=="inactive"){var tk=MICTOK;r.stop();setTimeout(function(){if(tk===MICTOK)releaseMic()},1500);return}}catch(e){noteErr("MediaRecorder.stop",e)}
+  releaseMic();
 }
 document.addEventListener("visibilitychange",function(){if(document.hidden)releaseMic()});
 window.addEventListener("pagehide",releaseMic);
@@ -796,20 +827,19 @@ function rounds(record){
               st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true);
             }
           };
-          rec.onerror=function(){releaseMic()};
+          rec.onerror=function(e){noteErr("MediaRecorder",e&&e.error||e);releaseMic()};
           rec.start();
-        }catch(e){rec=null;releaseMic()}
+        }catch(e){noteErr("MediaRecorder",e);rec=null;releaseMic()}
       }
       if(!rec){
         $("wave").classList.remove("turn");record=false;releaseMic();
-        setMsg("Sem acesso ao microfone. Faremos só o shadowing.");renderActions(true);setTimeout(listenPhase,400);return;
+        setMsg((MICMSG||("Sem acesso ao microfone."+(LASTERR?" ["+errText()+"]":"")))+" Faremos só o shadowing.");renderActions(true);setTimeout(listenPhase,400);return;
       }
       var left=Math.round(ms/1000),done=false,iv=null;
       function end(){
         if(done)return;done=true;clearInterval(iv);
         $("wave").classList.remove("turn");
-        if(rec.state!=="inactive"){try{rec.stop()}catch(e){}}
-        releaseMic();   /* recording stopped (finished, cancelled or failed): microphone closed right away */
+        stopRec(rec);   /* the tracks close in the recorder's onstop (releaseMic), so the last audio is not cut */
         if(my!==st.run)return;
         setTimeout(listenPhase,400);
       }
@@ -852,18 +882,49 @@ function mineAudio(i){
 }
 
 function getMic(cb){
-  if(curStream&&curStream.getTracks().some(function(t){return t.readyState==="live"})){cb(true);return}
-  if(!micEnv().secure){setMsg(speechErrMsg("insecure"));cb(false);return}
-  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){setMsg("Gravação não disponível neste navegador.");cb(false);return}
-  var tok=MICTOK;
-  navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){
-    if(tok!==MICTOK){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});return}   /* the person left while the permission prompt was open */
-    curStream=s;cb(true);
-  }).catch(function(err){
-    stopStream();var n=(err&&err.name)||"erro";
-    setMsg(/NotAllowed|Security|PermissionDenied/.test(n)?"O navegador bloqueou o microfone neste site. "+micSteps():(/NotFound|Overconstrained/.test(n)?"Nenhum microfone encontrado. Conecte um microfone e tente de novo.":(/NotReadable|Abort/.test(n)?"Outro programa está usando o microfone. Feche-o e tente de novo.":"Sem acesso ao microfone ("+n+"). Use o diagnóstico de voz.")));
-    cb(false);
-  });
+  if(curStream&&activeTracks()){cb(true);return}
+  LASTERR=null;MICMSG="";
+  if(!micEnv().secure){noteErr("contexto",{name:"InsecureContext",message:"isSecureContext=false"});MICMSG=speechErrMsg("insecure");setMsg(MICMSG);cb(false);return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){
+    noteErr("suporte",{name:"NotSupported",message:!window.MediaRecorder?"MediaRecorder ausente":"getUserMedia ausente"});
+    MICMSG="Gravação não disponível neste navegador.";setMsg(MICMSG);cb(false);return;
+  }
+  if(MICST.starting){MICQ.push(cb);return}   /* second tap while the permission prompt is open: wait for the same answer */
+  function deny(){
+    noteErr("permissão",{name:"NotAllowedError",message:"permissionState = denied"});
+    MICMSG="O microfone está bloqueado para este site. "+micSteps();setMsg(MICMSG);cb(false);
+  }
+  function open(){
+    var tok=MICTOK;MICST.starting=true;
+    function settle(ok){MICST.starting=false;var q=MICQ.splice(0);cb(ok);q.forEach(function(f){try{f(ok)}catch(e){}})}
+    function fail(err){
+      if(tok!==MICTOK)return;
+      noteErr("getUserMedia",err);stopStream();
+      var n=(err&&err.name)||"erro",det=" ["+n+(err&&err.message?": "+err.message:"")+"]";
+      MICMSG=(/NotAllowed|Security|PermissionDenied/.test(n)?"O navegador bloqueou o microfone neste site. "+micSteps():(/NotFound|Overconstrained/.test(n)?"Nenhum microfone encontrado. Conecte um microfone e tente de novo.":(/NotReadable|Abort/.test(n)?"Outro programa está usando o microfone. Feche-o e tente de novo.":"Sem acesso ao microfone. Use o diagnóstico de voz.")))+det;
+      setMsg(MICMSG);
+      if(/NotReadable|Abort/.test(n)){try{toast("Microfone ocupado. Toque em 🛠 Diagnosticar > Como resolver mic.")}catch(e){}}
+      settle(false);
+    }
+    function attempt(c,retry){
+      try{
+        navigator.mediaDevices.getUserMedia(c).then(function(s){
+          if(tok!==MICTOK){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});return}   /* the person left while the permission prompt was open */
+          if(curStream&&activeTracks()){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}})}else curStream=s;
+          PERM="granted";settle(true);
+        }).catch(function(err){
+          if(retry&&err&&/Overconstrained|TypeError/.test(err.name||"")){attempt({audio:true},false);return}   /* unusual constraints refused: plain audio */
+          fail(err);
+        });
+      }catch(e){if(retry&&e&&e.name==="TypeError")attempt({audio:true},false);else fail(e)}
+    }
+    attempt({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}},true);
+  }
+  if(PERM==="denied"){
+    /* the saved state may be old (the person may have just unblocked it): check again before giving up */
+    try{navigator.permissions.query({name:"microphone"}).then(function(p){PERM=p.state;if(p.state==="denied")deny();else open()}).catch(open);return}catch(e){}
+  }
+  open();
 }
 /* Real shadowing: the microphone is already recording while the original plays, so the learner speaks along with it. */
 function along(){
@@ -874,24 +935,25 @@ function along(){
   setMsg("Use fones de ouvido, para o microfone não captar o áudio original. Fale junto, quase ao mesmo tempo.",true);
   getMic(function(ok){
     if(!ok||my!==st.run){releaseMic();return}
+    ALONG=true;   /* only here the microphone stays open while the original plays */
     setTimeout(round,1200);
     function round(){
       if(my!==st.run){releaseMic();return}
       if(r>=n){releaseMic();renderActions(true);setMsg("Pronto! Toque em “Ambas juntas” para comparar.",true);return}
       r++;var idx=r-1,rec=null,chunks=[];
       try{
-        rec=newRecorder(curStream,128000);
+        rec=newRecorder(curStream,128000,r<n);   /* rounds before the last keep the stream; the last one closes it in its onstop */
         rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
         rec.onstop=function(){
           if(my===st.run&&chunks.length){var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true)}
         };
-        rec.onerror=function(){releaseMic()};
+        rec.onerror=function(e){noteErr("MediaRecorder",e&&e.error||e);releaseMic()};
         rec.start();
-      }catch(e){rec=null}
+      }catch(e){noteErr("MediaRecorder",e);rec=null}
       setMsg("Rodada "+r+" de "+n+": fale junto agora!",true);$("wave").classList.add("turn");
       speak(function(){
         $("wave").classList.remove("turn");
-        setTimeout(function(){if(rec&&rec.state!=="inactive"){try{rec.stop()}catch(e){}}if(r>=n)releaseMic();setTimeout(round,600)},800);
+        setTimeout(function(){if(rec){if(r>=n)stopRec(rec);else if(rec.state!=="inactive"){try{rec.stop()}catch(e){noteErr("MediaRecorder.stop",e)}}}else if(r>=n)releaseMic();setTimeout(round,600)},800);
       });
     }
   });
@@ -1717,7 +1779,9 @@ function listenOnce(onPartial,onDone,onInfo){
   if(SRc){
     /* only one recognizer at a time: an older one is closed quietly before the new one starts */
     ACTIVE_SR.slice().forEach(function(o){try{o.abort()}catch(e){}});ACTIVE_SR.length=0;
-    var r=new SRc(),err="",started=false,wd=null;r.lang="en-US";r.interimResults=true;r.continuous=false;
+    var r=null,err="",started=false,wd=null;
+    /* SpeechRecognition is isolated: if it cannot even be created, the caller keeps the MediaRecorder and records anyway */
+    try{r=new SRc();r.lang="en-US";r.interimResults=true;r.continuous=false}catch(e){noteErr("SpeechRecognition",e);return null}
     /* the speech service never answered (blocked network, Brave, offline): do not leave the screen waiting */
     wd=setTimeout(function(){if(!started&&!done){try{if(r.abort)r.abort()}catch(e){}err=err||"network";fin(err)}},8000);
     un.push(function(){clearTimeout(wd)});
@@ -1725,9 +1789,9 @@ function listenOnce(onPartial,onDone,onInfo){
     r.onaudiostart=function(){started=true;clearTimeout(wd);info("Navegador: microfone ativo")};
     r.onspeechstart=function(){info("Navegador: fala detectada")};
     r.onresult=function(e){var s="";for(var i=0;i<e.results.length;i++)s+=e.results[i][0].transcript+" ";txt=s.trim();onPartial(txt)};
-    r.onerror=function(e){err=e.error||"error";info(speechErrMsg(err))};r.onend=function(){fin(err||"stopped")};
+    r.onerror=function(e){err=e.error||"error";noteErr("SpeechRecognition",{name:err,message:e.message||""});info(speechErrMsg(err))};r.onend=function(){fin(err||"stopped")};
     reg={abort:function(){quiet=true;try{if(r.abort)r.abort();else r.stop()}catch(e){}}};ACTIVE_SR.push(reg);
-    try{r.start()}catch(e){if(!(e&&e.name==="InvalidStateError"))fin("error")}   /* InvalidStateError = already running: ignore the second start */
+    try{r.start()}catch(e){noteErr("SpeechRecognition.start",e);if(!(e&&e.name==="InvalidStateError"))fin("error")}   /* InvalidStateError = already running: ignore the second start */
     return {stop:function(){try{r.stop()}catch(e){}}};
   }
   return null;
@@ -1745,10 +1809,11 @@ function diagPanel(box){
   line((env.secure?"✓":"✗")+" Contexto seguro (https ou localhost): "+(env.secure?"sim":"não. O microfone só funciona em https, como o GitHub Pages, ou em localhost"));
   line((env.mr?"✓":"✗")+" Gravação (MediaRecorder): "+(env.mr?(mt?"formato "+mt:"formato padrão do navegador"):"indisponível neste navegador"));
   line("ℹ️ Navegador: "+(IS_BRAVE?"Brave (a gravação funciona; o reconhecimento de voz do Google costuma ficar bloqueado)":(navigator.userAgent.indexOf("Edg/")>=0?"Edge":"Chrome ou outro Chromium")));
-  var perm=line("… Permissão do microfone neste site");
-  try{navigator.permissions.query({name:"microphone"}).then(function(p){perm.textContent="ℹ️ Permissão do microfone neste site: "+({granted:"permitida",denied:"bloqueada (veja o passo a passo abaixo)",prompt:"será perguntada ao gravar"}[p.state]||p.state)}).catch(function(){perm.textContent="ℹ️ Permissão do microfone: o navegador não informa o estado"})}catch(e){perm.textContent="ℹ️ Permissão do microfone: o navegador não informa o estado"}
-  var mic=line("… Testando a permissão do microfone");
-  try{navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){s.getTracks().forEach(function(t){t.stop()});mic.textContent="✓ Microfone: permitido"}).catch(function(e){mic.textContent="✗ Microfone: bloqueado ("+((e&&e.name)||"erro")+")"})}catch(e){mic.textContent="✗ Microfone: indisponível neste ambiente"}
+  var perm=line("… permissionState do microfone");
+  try{navigator.permissions.query({name:"microphone"}).then(function(p){PERM=p.state;perm.textContent="ℹ️ permissionState: "+p.state+" ("+({granted:"permitida",denied:"bloqueada: veja o passo a passo abaixo",prompt:"será perguntada ao gravar"}[p.state]||p.state)+")"}).catch(function(e){perm.textContent="ℹ️ permissionState: o navegador não informa ("+((e&&e.name)||"erro")+")"})}catch(e){perm.textContent="ℹ️ permissionState: o navegador não informa"}
+  line("ℹ️ Faixas de microfone ativas (activeTracks): "+activeTracks()+" · gravadores abertos: "+ACTIVE_REC.filter(function(x){return x.state!=="inactive"}).length+" · reconhecimentos: "+ACTIVE_SR.length+" · estado: "+(MICST.starting?"iniciando":MICST.recording?"gravando":"parado"));
+  line((LASTERR?"✗":"ℹ️")+" Último erro: "+(LASTERR?errText()+" (às "+LASTERR.at+")":"nenhum até agora"));
+  var ph=el("div"),pr=el("div","actions");pr.appendChild(permBtn(ph,"main"));pr.appendChild(helpBtn(ph,"sec"));list.appendChild(pr);list.appendChild(ph);
   if(location.protocol==="file:")line("⚠ O app está aberto como arquivo (file://). Abra por http://localhost:8000/svo.html (rode py -m http.server 8000 na pasta C:\\svo).");
   var loc=line("… Procurando a transcrição local opcional");
   try{fetch(asrUrl().replace(/\/transcribe$/,"/health")).then(function(r){return r.json()}).then(function(j){loc.textContent="✓ Transcrição local: ativa ("+(j.model||"modelo")+")"}).catch(function(){loc.textContent="ℹ️ Transcrição local (opcional): não encontrada. Para usar, rode transcribe_server.py."})}catch(e){loc.textContent="ℹ️ Transcrição local (opcional): indisponível neste ambiente."}
@@ -1848,10 +1913,78 @@ function recMime(){
   try{if(window.MediaRecorder&&MediaRecorder.isTypeSupported)for(var i=0;i<c.length;i++)if(MediaRecorder.isTypeSupported(c[i]))return c[i]}catch(e){}
   return "";
 }
-function newRecorder(stream,bits){
+function newRecorder(stream,bits,keep){
   var o={},m=recMime(),r;if(bits)o.audioBitsPerSecond=bits;if(m)o.mimeType=m;
-  try{r=new MediaRecorder(stream,o)}catch(e){r=new MediaRecorder(stream)}   /* unsupported option: let the browser choose */
+  try{r=new MediaRecorder(stream,o)}catch(e){noteErr("MediaRecorder(opções)",e);r=new MediaRecorder(stream)}   /* unsupported option: let the browser choose */
+  r.addEventListener("start",function(){MICST.recording=true});
+  r.addEventListener("stop",function(){MICST.recording=false;if(!keep)releaseMic()});   /* the microphone closes in onstop, after the last chunk */
   return trackRec(r);
+}
+/* permission button: asks for the microphone only when tapped; reads the permission state first and explains where to unblock it */
+/* "Testar e liberar mic": releaseMic() first, then a fresh capture attempt (only on tap), with the real error on failure */
+function freeBtn(holder,cls){
+  var b=el("button",cls||"main","🔧 Testar e liberar mic"),out=null;
+  function show(t){if(!out){out=el("div","sub","");holder.appendChild(out)}out.textContent=t}
+  b.onclick=function(){
+    releaseMic();LASTERR=null;MICMSG="";show("Liberando o microfone e testando…");
+    if(!micEnv().secure){show(speechErrMsg("insecure"));return}
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){show("Este navegador não tem acesso ao microfone.");return}
+    setTimeout(function(){   /* short pause so the system really lets go of the device */
+      try{
+        navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+          var n=s.getTracks().length;s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});PERM="granted";
+          show("✓ Microfone livre: captura aberta e fechada ("+n+" faixa). Pode gravar de novo.");
+        }).catch(function(e){noteErr("getUserMedia",e);show("✗ "+errText()+". "+(/NotReadable|Abort/.test((e&&e.name)||"")?"O microfone ainda está ocupado: siga os passos acima.":micSteps()))});
+      }catch(e){noteErr("getUserMedia",e);show("✗ "+errText())}
+    },250);
+  };
+  return b;
+}
+/* short microphone tutorial (PC and phone), shown inside `holder`; tapping the help button again hides it */
+function micHelp(holder){
+  var old=holder.querySelector(".mic-help");if(old){old.remove();return}
+  var h=el("div","rule mic-help"),br=IS_BRAVE?"brave":"chrome",url=br+"://settings/content/microphone";
+  function t(x,b){var d=el("div",null,x);if(b)d.style.fontWeight="700";d.style.margin="4px 0";h.appendChild(d)}
+  t("Como resolver o microfone",true);
+  t("No computador",true);
+  t("1) Feche outras abas, janelas e programas que usam o microfone (Meet, Zoom, Teams, Discord, gravador, outra aba do SVO).");
+  t("2) Veja o dispositivo padrão: Windows > Configurações > Sistema > Som > Entrada. Escolha o microfone certo e fale: a barra de volume deve mexer.");
+  t("3) Copie "+url+", cole na barra de endereço e confira se o microfone padrão é o certo.");
+  t("4) Na mesma página, em “Não permitido”, remova https://mamprim2323.github.io (ou use o cadeado ao lado do endereço > Redefinir permissão). Depois recarregue com Ctrl+F5 e permita o microfone quando o navegador perguntar.");
+  if(IS_BRAVE)t("No Brave, se continuar bloqueado, clique no ícone do leão (Shields) e desative os escudos para este site.");
+  t("No celular",true);
+  t("1) Feche chamadas e apps que usam o microfone (ligação, WhatsApp, gravador) e as outras abas do navegador.");
+  t("2) Android: toque no cadeado ao lado do endereço > Permissões > Microfone > Permitir. iPhone: Ajustes > Safari (ou o seu navegador) > Microfone > Perguntar ou Permitir, e Ajustes > Privacidade > Microfone > ative o navegador.");
+  t("3) Use “Ouvir e repetir (2x)” sem fone de ouvido: fones Bluetooth costumam prender o celular no modo chamada e baixar o volume.");
+  t("4) Se o som ainda ficar baixo, saia da tela de gravação, feche o app de voz e abra o SVO de novo.");
+  t("Depois toque em “Testar e liberar mic”.");
+  var row=el("div","actions"),cp=el("button","sec","📋 Copiar "+url);
+  cp.onclick=function(){try{navigator.clipboard.writeText(url).then(function(){cp.textContent="✓ Copiado"}).catch(function(){cp.textContent="Copie manualmente: "+url})}catch(e){cp.textContent="Copie manualmente: "+url}};
+  row.appendChild(cp);row.appendChild(freeBtn(h,"main"));h.appendChild(row);
+  holder.appendChild(h);
+  try{h.scrollIntoView({block:"nearest"})}catch(e){}
+}
+function helpBtn(holder,cls){var b=el("button",cls||"sec","🆘 Como resolver mic");b.onclick=function(){micHelp(holder)};return b}
+/* discreet notice when the device itself is busy or failed (not a permission problem) */
+function busyMic(){return /NotReadable|AbortError|Outro programa/.test((MICMSG||"")+" "+(LASTERR?LASTERR.name:""))}
+function permBtn(holder,cls){
+  var b=el("button",cls||"sec","🎤 Permitir microfone"),out=null;
+  function show(t){if(!out){out=el("div","sub","");holder.appendChild(out)}out.textContent=t}
+  function go(){
+    releaseMic();LASTERR=null;
+    try{
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});PERM="granted";show("✓ Microfone liberado neste site. Pode gravar.")})
+        .catch(function(e){noteErr("getUserMedia",e);show("✗ "+errText()+". "+micSteps())});
+    }catch(e){noteErr("getUserMedia",e);show("✗ "+errText()+". "+micSteps())}
+  }
+  b.onclick=function(){
+    if(!micEnv().secure){show(speechErrMsg("insecure"));return}
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){show("Este navegador não tem acesso ao microfone.");return}
+    show("Pedindo permissão…");
+    if(PERM==="denied"){try{navigator.permissions.query({name:"microphone"}).then(function(p){PERM=p.state;if(p.state==="denied")show("O microfone está bloqueado para este site. "+micSteps());else go()}).catch(go);return}catch(e){}}
+    go();   /* otherwise straight inside the tap, so iOS and Chrome keep the user gesture */
+  };
+  return b;
 }
 function micSteps(){
   return "Como liberar o microfone neste site: 1) clique no cadeado (ou no ícone de ajustes) ao lado do endereço; 2) em Microfone, escolha Permitir; 3) recarregue a página e toque em gravar de novo."+(IS_BRAVE?" No Brave, se continuar bloqueado, clique no ícone do leão (Shields) e desative os escudos para este site.":"");
@@ -1896,16 +2029,16 @@ function evRecStart(){
   try{
     r=newRecorder(curStream,0);
     r.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
-    r.onerror=function(){releaseMic()};
-    if(r.addEventListener)r.addEventListener("stop",function(){stopStream()});   /* tracks are closed whenever the recorder stops */
+    r.onerror=function(e){noteErr("MediaRecorder",e&&e.error||e);releaseMic()};
     r.start();
-  }catch(e){try{stopStream()}catch(x){}return null}
+  }catch(e){noteErr("MediaRecorder",e);releaseMic();return null}
   return {stop:function(){
     return new Promise(function(res){
-      function mk(){res(chunks.length?new Blob(chunks,{type:r.mimeType||recMime()||"audio/webm"}):null)}
-      if(!r||r.state==="inactive"){mk();stopStream();return}
-      r.onstop=mk;try{r.stop()}catch(e){mk()}
-      stopStream();   /* the microphone closes the moment the recording stops */
+      var once=false;
+      function mk(){if(once)return;once=true;res(chunks.length?new Blob(chunks,{type:(r&&r.mimeType)||recMime()||"audio/webm"}):null)}
+      if(!r||r.state==="inactive"){mk();releaseMic();return}
+      r.onstop=mk;setTimeout(mk,2500);   /* safety net: never leave the screen waiting for an event that did not come */
+      stopRec(r);   /* the microphone closes in the recorder's own onstop */
     });
   }};
 }
@@ -1931,7 +2064,7 @@ function evalRecorded(p,blob){
   row.appendChild(ob);row.appendChild(rb);box.appendChild(row);
 }
 function evalStart(){
-  var box=$("evalbox"),p=PHRASES[st.i];stopAll();box.innerHTML="";
+  var box=$("evalbox"),p=PHRASES[st.i];stopAll();box.innerHTML="";MICMSG="";LASTERR=null;
   if(!p||!p.en){box.textContent="Esta fala ainda não tem texto para comparar.";return}
   if(location.protocol==="file:")box.appendChild(el("div","sub","⚠ Você abriu o app direto do arquivo (file://). Para o microfone e o reconhecimento de voz funcionarem, rode py -m http.server 8000 na pasta C:\\svo e abra http://localhost:8000/svo.html."));
   if(!micEnv().secure){
@@ -1961,19 +2094,30 @@ function evalStart(){
   box.appendChild(el("div","sub",hidden?"(sem texto: diga o que você ouviu)":p.en));
   box.appendChild(live);box.appendChild(info);
   var tip=el("div","sub","");box.appendChild(tip);
-  var done=el("button","main","✓ Terminei");done.onclick=function(){if(ctl)ctl.stop();else finishWith("","stopped")};
+  var srDead=false,userStop=false;
+  var done=el("button","main","✓ Terminei");done.onclick=function(){userStop=true;if(ctl&&!srDead)ctl.stop();else finishWith("",srDead?"no-engine":"stopped")};   /* never a dead button: after a recognizer failure Terminei ends the recording */
   var row=el("div","actions");row.appendChild(done);box.appendChild(row);
   function boot(ok){
     if(finished){releaseMic();return}
-    if(ok)rec=evRecStart();
-    ctl=listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){finishWith(t,why)},function(m){info.textContent=m});
+    if(!ok&&MICMSG)info.textContent=MICMSG;
+    /* independent blocks: a recorder problem never blocks the recognizer, and a recognizer problem never stops the recorder */
+    try{if(ok)rec=evRecStart()}catch(e){noteErr("MediaRecorder",e);rec=null}
+    try{ctl=listenOnce(function(t){if(t)got=true;live.textContent=t||"…"},function(t,why){
+      /* the recognizer failed (blocked, network, Brave...) but the MediaRecorder is fine: keep recording until "Terminei" */
+      if(!t&&rec&&!userStop&&!finished&&["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","error"].indexOf(why||"error")>=0){
+        srDead=true;info.textContent=speechErrMsg(why).split(" Você ainda")[0]+" Continue falando: estou gravando. Toque em “Terminei” quando acabar.";return;
+      }
+      finishWith(t,why);
+    },function(m){if(!srDead)info.textContent=m})}catch(e){noteErr("SpeechRecognition",e);ctl=null}
     if(finished)return;
+    if(srDead)return;   /* recognizer already failed; the recording goes on */
     if(!ctl){
       if(!rec){
         finished=true;box.innerHTML="";
-        box.appendChild(el("div","sub","Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
+        box.appendChild(el("div","sub",MICMSG||"Avaliação por voz indisponível aqui. Use o Chrome ou o Edge, ou a transcrição local opcional (transcribe_server.py)."));
+        if(LASTERR)box.appendChild(el("div","sub","Detalhe técnico: "+errText()));
         var dg=el("button","main","🛠 Diagnosticar");dg.onclick=function(){diagPanel(box)};
-        var r0=el("div","actions");r0.appendChild(dg);box.appendChild(r0);return;
+        var r0=el("div","actions");var rt0=el("button","sec","Tentar de novo");rt0.onclick=evalStart;r0.appendChild(rt0);r0.appendChild(permBtn(box,"sec"));r0.appendChild(helpBtn(box,"sec"));r0.appendChild(dg);box.appendChild(r0);if(busyMic())micHelp(box);return;
       }
       info.textContent=noEngineInfo();
       ctl={stop:function(){finishWith("","no-engine")}};
@@ -1991,15 +2135,41 @@ function evalStart(){
   },9000);
 }
 
+/* record-only fallback (no SpeechRecognition): the person records, then hears their voice and compares with the original */
+function evalRecordOnly(p){
+  var box=$("evalbox");stopAll();box.innerHTML="";
+  function fail(){
+    box.innerHTML="";box.appendChild(el("div","sub",MICMSG||"Não consegui gravar neste navegador."));
+    if(LASTERR)box.appendChild(el("div","sub","Detalhe técnico: "+errText()));
+    var row=el("div","actions"),rt=el("button","main","Tentar de novo");rt.onclick=function(){evalRecordOnly(p)};
+    var ob=el("button","sec","▶ Ouvir original");ob.onclick=function(){speak()};
+    var dg=el("button","sec","🛠 Diagnosticar");dg.onclick=function(){diagPanel(box)};
+    row.appendChild(rt);row.appendChild(permBtn(box,"sec"));row.appendChild(helpBtn(box,"sec"));row.appendChild(ob);row.appendChild(dg);box.appendChild(row);if(busyMic())micHelp(box);
+  }
+  box.appendChild(el("div","kick","🎙 Gravando só a sua voz"));box.appendChild(el("div","sub",p.en));
+  var info=el("div","sub","Abrindo o microfone…"),done=el("button","main","✓ Terminei"),row0=el("div","actions"),rec=null,closed=false;
+  done.disabled=true;row0.appendChild(done);box.appendChild(info);box.appendChild(row0);
+  getMic(function(ok){
+    if(!ok){fail();return}
+    try{rec=evRecStart()}catch(e){noteErr("MediaRecorder",e);rec=null}
+    if(!rec){fail();return}
+    info.textContent="Fale a frase e toque em “Terminei”.";done.disabled=false;
+    done.onclick=function(){if(closed)return;closed=true;done.disabled=true;info.textContent="Salvando…";rec.stop().then(function(blob){evalRecorded(p,blob)})};
+  });
+}
 function evalDone(p,said,why,extra,blob){
   releaseMic();   /* the result is on screen: nothing may stay open */
   var box=$("evalbox");box.innerHTML="";
   if(!said){
-    var m=speechErrMsg(why)+(extra?" "+extra:"");
+    var m=(MICMSG||speechErrMsg(why))+(extra?" "+extra:"");   /* if the microphone itself was refused, that is the real cause: say it first */
     box.appendChild(el("div","sub",m));
+    if(LASTERR&&!MICMSG)box.appendChild(el("div","sub","Detalhe técnico: "+errText()));
     var rb=el("button","main","Tentar de novo");rb.onclick=evalStart;var dgb=el("button","sec","🛠 Diagnosticar");dgb.onclick=function(){diagPanel(box)};var r0=el("div","actions");r0.appendChild(rb);
     if(blob)r0.appendChild(mineBtn(blob,"sec"));   /* the recording is never lost: the person can still hear their own voice */
-    var ogb=el("button","sec","▶ Ouvir original");ogb.onclick=function(){speak()};r0.appendChild(ogb);r0.appendChild(dgb);box.appendChild(r0);return;
+    var ogb=el("button","sec","▶ Ouvir original");ogb.onclick=function(){speak()};if(!blob&&micEnv().mr&&micEnv().secure){var ro=el("button","sec","🎙 Gravar só a minha voz");ro.onclick=function(){evalRecordOnly(p)};r0.appendChild(ro)}   /* recognizer failed and nothing was recorded: record without it */
+    if(/not-allowed|audio-capture|service-not-allowed|not_granted/.test(why||"")||/bloqueou|bloqueado/.test(MICMSG))r0.appendChild(permBtn(box,"sec"));
+    if(LASTERR&&/getUserMedia|permissão|contexto|suporte/.test(LASTERR.where)||MICMSG){r0.appendChild(helpBtn(box,"sec"))}
+    r0.appendChild(ogb);r0.appendChild(dgb);box.appendChild(r0);if(busyMic())micHelp(box);return;
   }
   var d=diffWords(p.en,said),ok=d.res.filter(function(r){return r.st==="ok"}).length,pct=d.n?Math.round(ok/d.n*100):0;
   var verdict=pct>=90?"Excelente!":pct>=70?"Muito bom!":pct>=50?"Bom, mas treine as palavras em vermelho.":"Vamos de novo, mais devagar.";
@@ -3727,10 +3897,11 @@ function careerShadow(){
 }
 /* ---- answering by voice ---- */
 function cRecord(area,limit,cb){
-  area.innerHTML="";
+  area.innerHTML="";MICMSG="";LASTERR=null;
   var live=el("div","qt","…"),info=el("div","sub",""),clock=el("div","sub","0 s"),acc="",finished=false,stopping=false,ctl=null,rec=null,t0=Date.now(),empties=0,tick=null;
   area.appendChild(el("div","kick","🎙 Fale a sua resposta"));area.appendChild(live);area.appendChild(clock);area.appendChild(info);
-  var done=cBtn("✓ Terminei","main",function(){stopping=true;if(ctl)ctl.stop();else fin("stopped")});area.appendChild(cRow(done));
+  var srDead=false;
+  var done=cBtn("✓ Terminei","main",function(){stopping=true;if(ctl&&!srDead)ctl.stop();else fin(srDead?"no-engine":"stopped")});area.appendChild(cRow(done));
   function kill(){finished=true;if(tick)clearInterval(tick);tick=null;if(ctl&&ctl.stop){try{ctl.stop()}catch(e){}}}
   function fin(why){
     if(finished)return;kill();CR.stop=null;
@@ -3746,16 +3917,24 @@ function cRecord(area,limit,cb){
       if(finished)return;
       if(t){acc=(acc+" "+t).trim();empties=0;live.textContent=acc}else empties++;
       var hard=["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","aborted"].indexOf(why)>=0;
+      /* recognizer failed but the recorder is alive: keep recording until Terminei (or the time limit) */
+      if(hard&&rec&&!acc&&!stopping){srDead=true;info.textContent=speechErrMsg(why).split(" Você ainda")[0]+" Continue falando: estou gravando. Toque em “Terminei” quando acabar.";return}
       /* a silent round after some speech means the answer is over; with no speech yet, wait up to 3 rounds */
       if(stopping||hard||(!t&&acc)||empties>=3||(Date.now()-t0)/1000>=limit)fin(hard?why:(acc?"stopped":why));else loop();
-    },function(m){info.textContent=m});
+    },function(m){if(!srDead)info.textContent=m});
+    if(srDead)return;
     if(!ctl&&!finished){
       if(!rec)fin("no-engine");
       else{info.textContent=noEngineInfo();ctl={stop:function(){fin("no-engine")}}}
     }
   }
-  tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl)ctl.stop()}},500);
-  function boot(ok){if(finished){releaseMic();return}if(ok)rec=evRecStart();loop()}
+  tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl&&!srDead)ctl.stop();else fin(srDead?"no-engine":"stopped")}},500);
+  function boot(ok){
+    if(finished){releaseMic();return}
+    if(!ok&&MICMSG)info.textContent=MICMSG;
+    try{if(ok)rec=evRecStart()}catch(e){noteErr("MediaRecorder",e);rec=null}
+    try{loop()}catch(e){noteErr("SpeechRecognition",e);if(!rec)fin("no-engine");else{info.textContent=noEngineInfo();ctl={stop:function(){fin("no-engine")}}}}
+  }
   /* permission requested directly inside the tap (see evalStart) */
   if(IS_MOBILE&&hasSR())boot(false);else getMic(boot);
 }
@@ -3787,10 +3966,11 @@ function cQuestion(q,ctx){
       area.innerHTML="";
       if(!text){
         area.appendChild(el("div","sub",speechErrMsg(why)));
+        if(LASTERR)area.appendChild(el("div","sub","Detalhe técnico: "+errText()));
         if(blob){var url=URL.createObjectURL(blob);area.appendChild(cRow(cBtn("▶ Ouvir minha gravação","main",function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})})))}
-        var tb=[cBtn("🎙 Tentar de novo","main",answer)];if(!ctx.sim)tb.push(cBtn("👀 Ver resposta-modelo","sec",function(){model()}));
+        var tb=[cBtn("🎙 Tentar de novo","main",answer)];if(MICMSG||(LASTERR&&/getUserMedia|permissão/.test(LASTERR.where)))tb.push(helpBtn(area,"sec"));if(!ctx.sim)tb.push(cBtn("👀 Ver resposta-modelo","sec",function(){model()}));
         if(ctx.sim)tb.push(cBtn("Pular esta pergunta","sec",function(){ctx.sim.res[ctx.sim.i]=null;simNext(ctx.sim)}));
-        area.appendChild(cRow.apply(null,tb));return;
+        area.appendChild(cRow.apply(null,tb));if(busyMic())micHelp(area);return;
       }
       progMark("cq",q.id);
       var m=cMetrics(text,secs);
@@ -4058,20 +4238,45 @@ function trailSections(){
   return S;
 }
 function trailTotals(S){var d=0,g=0,t=0;S.forEach(function(sec){sec.steps.forEach(function(x){if(x.s==="done")d++;else if(x.s==="doing")g++;else t++})});return {d:d,g:g,t:t,all:d+g+t}}
+var TRAILTAB=null;   /* tab shown in "Minha trilha" (remembered in svo.trailtab; progress data is untouched) */
 function globalTrail(){
   var box=cOpen(showMenu,"Menu"),S=trailSections(),T=trailTotals(S);
+  var pct=T.all?Math.round(T.d/T.all*100):0,pctDoing=T.all?Math.round((T.d+T.g)/T.all*100):0;
+  if(TRAILTAB==null){try{TRAILTAB=localStorage.getItem("svo.trailtab")}catch(e){}}
+  var cur=-1;S.forEach(function(sec,k){if(sec.t===TRAILTAB)cur=k});
+  if(cur<0){   /* first time: open the tab that holds the next step */
+    S.forEach(function(sec,k){if(cur<0&&sec.steps.some(function(x){return x.next}))cur=k});
+    if(cur<0)cur=0;
+  }
   box.appendChild(el("h2","h2","Minha trilha"));
   box.appendChild(el("p","sub",T.d+" concluídas · "+T.g+" em andamento · "+T.t+" próximas"));
-  var pg=el("div","prog"),bar=document.createElement("i");bar.style.width=Math.round(T.d/T.all*100)+"%";pg.appendChild(bar);box.appendChild(pg);
-  S.forEach(function(sec){
-    var n=sec.steps.filter(function(x){return x.s==="done"}).length;
-    box.appendChild(el("div","lvh",sec.t+" · "+n+"/"+sec.steps.length));
+  var pc=el("div","tpct");pc.appendChild(el("b",null,pct+"%"));pc.appendChild(el("span",null,"concluído"+(T.g?" · +"+(pctDoing-pct)+"% em andamento":"")));box.appendChild(pc);
+  var pg=el("div","prog big");pg.setAttribute("role","progressbar");pg.setAttribute("aria-valuemin","0");pg.setAttribute("aria-valuemax","100");pg.setAttribute("aria-valuenow",pct);
+  var bg=document.createElement("i");bg.className="g";bg.style.width=pctDoing+"%";var bar=document.createElement("i");bar.style.width=pct+"%";pg.appendChild(bg);pg.appendChild(bar);box.appendChild(pg);
+  var tabs=el("div","ttabs");tabs.setAttribute("role","tablist");box.appendChild(tabs);
+  var panel=el("div");box.appendChild(panel);
+  function secStat(sec){var n=sec.steps.filter(function(x){return x.s==="done"}).length,tot=sec.steps.length;return {n:n,tot:tot,p:tot?Math.round(n/tot*100):0}}
+  function draw(){
+    tabs.innerHTML="";panel.innerHTML="";
+    S.forEach(function(sec,k){
+      var st=secStat(sec),b=el("button",(k===cur?"on":"")+(st.n===st.tot&&st.tot?" fin":""));
+      b.setAttribute("role","tab");b.setAttribute("aria-selected",k===cur?"true":"false");
+      b.appendChild(document.createTextNode(sec.t));b.appendChild(el("small",null,st.n+"/"+st.tot+" · "+st.p+"%"));
+      var tb=el("span","tb"),ti=document.createElement("i");ti.style.width=st.p+"%";tb.appendChild(ti);b.appendChild(tb);
+      b.onclick=function(){cur=k;TRAILTAB=sec.t;try{localStorage.setItem("svo.trailtab",sec.t)}catch(e){}draw()};
+      tabs.appendChild(b);
+    });
+    var sec=S[cur],st=secStat(sec);
+    panel.appendChild(el("div","lvh",sec.t+" · "+st.n+"/"+st.tot+" · "+st.p+"%"));
+    var p2=el("div","prog"),i2=document.createElement("i");i2.style.width=st.p+"%";p2.appendChild(i2);panel.appendChild(p2);
     sec.steps.forEach(function(x){
       var b=el("button","cat");b.appendChild(el("span","ic",x.ic));b.appendChild(el("span","ct",(x.s==="done"?"✓ ":"")+x.t));
       b.appendChild(el("span","cd",(x.next?"→ Próxima etapa · ":(x.s==="todo"?"○ A seguir · ":""))+x.d));
-      b.onclick=x.open;box.appendChild(b);
+      b.onclick=x.open;panel.appendChild(b);
     });
-  });
+    try{var on=tabs.querySelector(".on");if(on&&on.scrollIntoView)on.scrollIntoView({block:"nearest",inline:"center"})}catch(e){}
+  }
+  draw();
 }
 (function(){
   var b=$("trailbtn"),m=$("menu");
