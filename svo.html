@@ -788,9 +788,7 @@ function rounds(record){
       var rec=null,chunks=[];
       if(ok&&curStream){
         try{
-          var opt={audioBitsPerSecond:128000};
-          if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opt.mimeType="audio/webm;codecs=opus";
-          rec=trackRec(new MediaRecorder(curStream,opt));
+          rec=newRecorder(curStream,128000);
           rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
           rec.onstop=function(){
             if(my===st.run&&chunks.length){
@@ -855,12 +853,17 @@ function mineAudio(i){
 
 function getMic(cb){
   if(curStream&&curStream.getTracks().some(function(t){return t.readyState==="live"})){cb(true);return}
-  if(!navigator.mediaDevices||!window.MediaRecorder){setMsg(window.isSecureContext===false?"O microfone só funciona em https ou em localhost. Abra http://localhost:8000/svo.html ou use um endereço https.":"Gravação não disponível neste navegador.");cb(false);return}
+  if(!micEnv().secure){setMsg(speechErrMsg("insecure"));cb(false);return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){setMsg("Gravação não disponível neste navegador.");cb(false);return}
   var tok=MICTOK;
   navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}).then(function(s){
     if(tok!==MICTOK){s.getTracks().forEach(function(t){try{t.stop()}catch(e){}});return}   /* the person left while the permission prompt was open */
     curStream=s;cb(true);
-  }).catch(function(err){stopStream();setMsg("Sem acesso ao microfone ("+((err&&err.name)||"erro")+"). Use o teste de voz nos Ajustes.");cb(false)});
+  }).catch(function(err){
+    stopStream();var n=(err&&err.name)||"erro";
+    setMsg(/NotAllowed|Security|PermissionDenied/.test(n)?"O navegador bloqueou o microfone neste site. "+micSteps():(/NotFound|Overconstrained/.test(n)?"Nenhum microfone encontrado. Conecte um microfone e tente de novo.":(/NotReadable|Abort/.test(n)?"Outro programa está usando o microfone. Feche-o e tente de novo.":"Sem acesso ao microfone ("+n+"). Use o diagnóstico de voz.")));
+    cb(false);
+  });
 }
 /* Real shadowing: the microphone is already recording while the original plays, so the learner speaks along with it. */
 function along(){
@@ -877,9 +880,7 @@ function along(){
       if(r>=n){releaseMic();renderActions(true);setMsg("Pronto! Toque em “Ambas juntas” para comparar.",true);return}
       r++;var idx=r-1,rec=null,chunks=[];
       try{
-        var opt={audioBitsPerSecond:128000};
-        if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported("audio/webm;codecs=opus"))opt.mimeType="audio/webm;codecs=opus";
-        rec=trackRec(new MediaRecorder(curStream,opt));
+        rec=newRecorder(curStream,128000);
         rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
         rec.onstop=function(){
           if(my===st.run&&chunks.length){var blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});st.urls[idx]=URL.createObjectURL(blob);measureClip(blob,idx);renderActions(true)}
@@ -1712,16 +1713,21 @@ function listenOnce(onPartial,onDone,onInfo){
     reg={abort:function(){quiet=true;try{EV.d.stop().catch(function(){})}catch(e){}}};ACTIVE_SR.push(reg);
     return {stop:function(){try{EV.d.stop().catch(function(){})}catch(e){}}};
   }
-  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var SRc=srCtor();
   if(SRc){
-    var r=new SRc(),err="";r.lang="en-US";r.interimResults=true;r.continuous=false;
-    r.onstart=function(){info("Navegador: ouvindo")};
-    r.onaudiostart=function(){info("Navegador: microfone ativo")};
+    /* only one recognizer at a time: an older one is closed quietly before the new one starts */
+    ACTIVE_SR.slice().forEach(function(o){try{o.abort()}catch(e){}});ACTIVE_SR.length=0;
+    var r=new SRc(),err="",started=false,wd=null;r.lang="en-US";r.interimResults=true;r.continuous=false;
+    /* the speech service never answered (blocked network, Brave, offline): do not leave the screen waiting */
+    wd=setTimeout(function(){if(!started&&!done){try{if(r.abort)r.abort()}catch(e){}err=err||"network";fin(err)}},8000);
+    un.push(function(){clearTimeout(wd)});
+    r.onstart=function(){started=true;clearTimeout(wd);info("Navegador: ouvindo")};
+    r.onaudiostart=function(){started=true;clearTimeout(wd);info("Navegador: microfone ativo")};
     r.onspeechstart=function(){info("Navegador: fala detectada")};
     r.onresult=function(e){var s="";for(var i=0;i<e.results.length;i++)s+=e.results[i][0].transcript+" ";txt=s.trim();onPartial(txt)};
     r.onerror=function(e){err=e.error||"error";info(speechErrMsg(err))};r.onend=function(){fin(err||"stopped")};
     reg={abort:function(){quiet=true;try{if(r.abort)r.abort();else r.stop()}catch(e){}}};ACTIVE_SR.push(reg);
-    try{r.start()}catch(e){fin("error")}
+    try{r.start()}catch(e){if(!(e&&e.name==="InvalidStateError"))fin("error")}   /* InvalidStateError = already running: ignore the second start */
     return {stop:function(){try{r.stop()}catch(e){}}};
   }
   return null;
@@ -1731,11 +1737,16 @@ function diagPanel(box){
   var list=el("div","sub");box.appendChild(list);
   function line(t){var d=el("div",null,t);d.style.margin="5px 0";list.appendChild(d);return d}
   var frame=false;try{frame=window.top!==window.self}catch(e){frame=true}
-  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition,vv=enVoice();
+  var SRc=window.SpeechRecognition||window.webkitSpeechRecognition,vv=enVoice(),env=micEnv(),mt=recMime();
   line((EV.d?"✓":"✗")+" Ditado do Claude: "+(EV.d?"disponível":"indisponível (só funciona ao abrir o link do app em um navegador Chromium, como Chrome ou Edge)"));
-  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?"disponível (precisa de internet)":"indisponível neste navegador"));
+  line((SRc?"✓":"✗")+" Reconhecimento de voz do navegador: "+(SRc?(braveNoSR()?"presente, mas o Brave bloqueia o serviço de voz do Google (o app usa a gravação)":"disponível (precisa de internet)"):"indisponível neste navegador"));
   line((vv?"✓":"✗")+" Voz de leitura em inglês: "+(vv?vv.name:"nenhuma encontrada"));
   line("ℹ️ Onde está rodando: "+(frame?"dentro de uma moldura (Claude)":"página própria")+" · "+location.protocol);
+  line((env.secure?"✓":"✗")+" Contexto seguro (https ou localhost): "+(env.secure?"sim":"não. O microfone só funciona em https, como o GitHub Pages, ou em localhost"));
+  line((env.mr?"✓":"✗")+" Gravação (MediaRecorder): "+(env.mr?(mt?"formato "+mt:"formato padrão do navegador"):"indisponível neste navegador"));
+  line("ℹ️ Navegador: "+(IS_BRAVE?"Brave (a gravação funciona; o reconhecimento de voz do Google costuma ficar bloqueado)":(navigator.userAgent.indexOf("Edg/")>=0?"Edge":"Chrome ou outro Chromium")));
+  var perm=line("… Permissão do microfone neste site");
+  try{navigator.permissions.query({name:"microphone"}).then(function(p){perm.textContent="ℹ️ Permissão do microfone neste site: "+({granted:"permitida",denied:"bloqueada (veja o passo a passo abaixo)",prompt:"será perguntada ao gravar"}[p.state]||p.state)}).catch(function(){perm.textContent="ℹ️ Permissão do microfone: o navegador não informa o estado"})}catch(e){perm.textContent="ℹ️ Permissão do microfone: o navegador não informa o estado"}
   var mic=line("… Testando a permissão do microfone");
   try{navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){s.getTracks().forEach(function(t){t.stop()});mic.textContent="✓ Microfone: permitido"}).catch(function(e){mic.textContent="✗ Microfone: bloqueado ("+((e&&e.name)||"erro")+")"})}catch(e){mic.textContent="✗ Microfone: indisponível neste ambiente"}
   if(location.protocol==="file:")line("⚠ O app está aberto como arquivo (file://). Abra por http://localhost:8000/svo.html (rode py -m http.server 8000 na pasta C:\\svo).");
@@ -1749,6 +1760,7 @@ function diagPanel(box){
     if(!l)info.textContent="Nenhum motor de voz disponível aqui.";
   };
   var row=el("div","actions");row.appendChild(tb);box.appendChild(row);box.appendChild(out);box.appendChild(info);
+  box.appendChild(el("p","sub",micSteps()));
   box.appendChild(el("p","sub","Se tudo aparecer indisponível, abra o link do app no Chrome ou no Edge (computador ou Android). No app do Claude para celular e no Safari essas opções de voz não existem."));
   try{box.scrollIntoView({block:"nearest"})}catch(e){}
 }
@@ -1820,43 +1832,77 @@ function retryHint(){
 /* ---- speech check: error messages, recording and optional local transcription ---- */
 var ASR_LOCAL_DEFAULT="http://127.0.0.1:8765/transcribe";
 function asrUrl(){try{return localStorage.getItem("svo.asrurl")||ASR_LOCAL_DEFAULT}catch(e){return ASR_LOCAL_DEFAULT}}
-function hasSR(){return !!EV.d||!!(window.SpeechRecognition||window.webkitSpeechRecognition)}
+/* ---- voice environment: secure context, engines, Brave ---- */
+var IS_BRAVE=false;
+try{if(navigator.brave&&navigator.brave.isBrave)navigator.brave.isBrave().then(function(v){IS_BRAVE=!!v}).catch(function(){})}catch(e){}
+/* Brave ships SpeechRecognition but blocks Google's speech service, so it is skipped there (set localStorage svo.forcesr=1 to try anyway) */
+function braveNoSR(){try{return IS_BRAVE&&localStorage.getItem("svo.forcesr")!=="1"}catch(e){return IS_BRAVE}}
+function srCtor(){return braveNoSR()?null:(window.SpeechRecognition||window.webkitSpeechRecognition||null)}
+function micEnv(){
+  return {secure:window.isSecureContext!==false,gum:!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia),mr:typeof window.MediaRecorder==="function",sr:!!(window.SpeechRecognition||window.webkitSpeechRecognition),brave:IS_BRAVE};
+}
+function hasSR(){return !!EV.d||!!srCtor()}
+/* recording format: audio/webm;codecs=opus, then audio/webm, then audio/mp4, otherwise the browser default */
+function recMime(){
+  var c=["audio/webm;codecs=opus","audio/webm","audio/mp4"];
+  try{if(window.MediaRecorder&&MediaRecorder.isTypeSupported)for(var i=0;i<c.length;i++)if(MediaRecorder.isTypeSupported(c[i]))return c[i]}catch(e){}
+  return "";
+}
+function newRecorder(stream,bits){
+  var o={},m=recMime(),r;if(bits)o.audioBitsPerSecond=bits;if(m)o.mimeType=m;
+  try{r=new MediaRecorder(stream,o)}catch(e){r=new MediaRecorder(stream)}   /* unsupported option: let the browser choose */
+  return trackRec(r);
+}
+function micSteps(){
+  return "Como liberar o microfone neste site: 1) clique no cadeado (ou no ícone de ajustes) ao lado do endereço; 2) em Microfone, escolha Permitir; 3) recarregue a página e toque em gravar de novo."+(IS_BRAVE?" No Brave, se continuar bloqueado, clique no ícone do leão (Shields) e desative os escudos para este site.":"");
+}
+function noEngineInfo(){return IS_BRAVE?"O Brave bloqueia o reconhecimento de voz do Google. Estou gravando a sua voz: toque em “Terminei” para ouvi-la e comparar com o original.":"Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar."}
+function mineBtn(blob,cls){
+  var url=URL.createObjectURL(blob),b=el("button",cls||"main","▶ Ouvir minha gravação");
+  b.onclick=function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})};
+  return b;
+}
 function speechErrMsg(why){
   var tail=location.protocol==="file:"?" Você abriu o app direto do arquivo (file://): abra http://localhost:8000/svo.html (no PowerShell, na pasta C:\\svo, rode py -m http.server 8000).":"";
+  var keep=" Você ainda pode gravar e ouvir a sua voz e comparar com o original.";
   switch(why){
+    case "insecure":
+      return "O microfone só funciona em https (como o GitHub Pages) ou em localhost. Abra o app por um desses endereços."+tail;
     case "not-allowed":case "service-not-allowed":case "not_granted":
-      return "O navegador bloqueou o microfone ou o reconhecimento de voz (not-allowed). Clique no cadeado ao lado do endereço, permita o microfone e tente de novo."+tail;
+      return "O navegador bloqueou o microfone ou o reconhecimento de voz neste site. "+micSteps()+tail;
     case "network":
-      return "O reconhecimento de voz do navegador precisa de internet e não conseguiu se conectar (network). Confira a conexão ou use a transcrição local opcional (transcribe_server.py)."+tail;
+      return IS_BRAVE
+        ?"O Brave bloqueia o serviço de voz do Google, então o reconhecimento automático não funciona aqui (network)."+keep+" Para ser avaliado automaticamente, use o Chrome ou a transcrição local (transcribe_server.py)."+tail
+        :"O reconhecimento de voz do Chrome precisa de internet e do serviço de voz do Google e não conseguiu se conectar (network). Confira a conexão, desative VPN ou bloqueadores para este site e tente de novo."+keep+tail;
     case "audio-capture":
-      return "Não encontrei um microfone disponível, ou outro programa está usando o microfone (audio-capture)."+tail;
+      return "Não encontrei um microfone disponível, ou outro programa está usando o microfone (audio-capture). Confira se o microfone certo está selecionado nas configurações do navegador e feche outros apps que usem o áudio."+tail;
     case "aborted":
       return "A captura de voz foi interrompida (aborted). Tente de novo e fique nesta tela enquanto fala."+tail;
     case "language-not-supported":
-      return "Este navegador não reconhece inglês (en-US) por voz."+tail;
+      return "Este navegador não reconhece inglês (en-US) por voz."+keep+tail;
     case "rate_limited":
       return "Muitas tentativas seguidas. Aguarde um instante.";
     case "no-speech":case "stopped":case "viewer_stopped":
       return "Não ouvi nenhuma fala. Tente de novo, mais perto do microfone."+tail;
     case "no-engine":
-      return "Este navegador não tem reconhecimento de voz e a transcrição local não respondeu."+tail;
+      return (IS_BRAVE?"O Brave bloqueia o reconhecimento de voz do Google.":"Este navegador não tem reconhecimento de voz e a transcrição local não respondeu.")+keep+tail;
     default:
-      return "Não consegui ouvir sua voz"+(why&&why!=="error"?" ("+why+")":"")+"."+tail;
+      return "Não consegui ouvir sua voz"+(why&&why!=="error"?" ("+why+")":"")+"."+keep+tail;
   }
 }
 function evRecStart(){
   if(!curStream||!window.MediaRecorder)return null;
-  var chunks=[],r=null,types=["audio/webm;codecs=opus","audio/ogg;codecs=opus","audio/mp4"],opt={},i;
+  var chunks=[],r=null;
   try{
-    for(i=0;i<types.length;i++){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(types[i])){opt.mimeType=types[i];break}}
-    r=trackRec(new MediaRecorder(curStream,opt));
+    r=newRecorder(curStream,0);
     r.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
     r.onerror=function(){releaseMic()};
+    if(r.addEventListener)r.addEventListener("stop",function(){stopStream()});   /* tracks are closed whenever the recorder stops */
     r.start();
-  }catch(e){return null}
+  }catch(e){try{stopStream()}catch(x){}return null}
   return {stop:function(){
     return new Promise(function(res){
-      function mk(){res(chunks.length?new Blob(chunks,{type:r.mimeType||opt.mimeType||"audio/webm"}):null)}
+      function mk(){res(chunks.length?new Blob(chunks,{type:r.mimeType||recMime()||"audio/webm"}):null)}
       if(!r||r.state==="inactive"){mk();stopStream();return}
       r.onstop=mk;try{r.stop()}catch(e){mk()}
       stopStream();   /* the microphone closes the moment the recording stops */
@@ -1877,11 +1923,9 @@ function evalRecorded(p,blob){
   var box=$("evalbox");box.innerHTML="";
   box.appendChild(el("div","kick","Sua gravação"));
   box.appendChild(el("div","sub","Sem avaliação automática: ouça a sua voz e compare com o original."));
+  if(IS_BRAVE)box.appendChild(el("div","sub","O Brave bloqueia o serviço de voz do Google. Para ser avaliado automaticamente, use o Chrome ou a transcrição local (transcribe_server.py)."));
   var row=el("div","actions");
-  if(blob){
-    var url=URL.createObjectURL(blob),pb=el("button","main","▶ Ouvir minha gravação");
-    pb.onclick=function(){stopAll();var au=new Audio(url);cur=au;hook(au);var pr=au.play();if(pr&&pr.catch)pr.catch(function(){})};row.appendChild(pb);
-  }
+  if(blob)row.appendChild(mineBtn(blob,"main"));
   var ob=el("button","sec","▶ Ouvir original");ob.onclick=function(){speak()};
   var rb=el("button","sec","🎙 Gravar de novo");rb.onclick=evalStart;
   row.appendChild(ob);row.appendChild(rb);box.appendChild(row);
@@ -1890,6 +1934,11 @@ function evalStart(){
   var box=$("evalbox"),p=PHRASES[st.i];stopAll();box.innerHTML="";
   if(!p||!p.en){box.textContent="Esta fala ainda não tem texto para comparar.";return}
   if(location.protocol==="file:")box.appendChild(el("div","sub","⚠ Você abriu o app direto do arquivo (file://). Para o microfone e o reconhecimento de voz funcionarem, rode py -m http.server 8000 na pasta C:\\svo e abra http://localhost:8000/svo.html."));
+  if(!micEnv().secure){
+    box.appendChild(el("div","sub",speechErrMsg("insecure")));
+    var ob0=el("button","sec","▶ Ouvir original");ob0.onclick=function(){speak()};var dg0=el("button","sec","🛠 Diagnosticar");dg0.onclick=function(){diagPanel(box)};
+    var r00=el("div","actions");r00.appendChild(ob0);r00.appendChild(dg0);box.appendChild(r00);return;
+  }
   var hidden=!STEPS[st.step].text,live=el("div","qt","…"),info=el("div","sub",""),got=false,finished=false,ctl=null,rec=null;
   function finishWith(t,why){
     if(finished)return;finished=true;
@@ -1903,7 +1952,7 @@ function evalStart(){
         else if(why==="no-engine")evalRecorded(p,blob);
         else{
           var hard=!why||["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","error","aborted"].indexOf(why)>=0;
-          evalDone(p,"",why||"no-engine",(w2==="local-unavailable"&&hard)?"(A transcrição local opcional em 127.0.0.1:8765 não respondeu.)":"");
+          evalDone(p,"",why||"no-engine",(w2==="local-unavailable"&&hard)?"(A transcrição local opcional em 127.0.0.1:8765 não respondeu.)":"",blob);
         }
       });
     });
@@ -1926,7 +1975,7 @@ function evalStart(){
         var dg=el("button","main","🛠 Diagnosticar");dg.onclick=function(){diagPanel(box)};
         var r0=el("div","actions");r0.appendChild(dg);box.appendChild(r0);return;
       }
-      info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local opcional; toque em “Terminei” quando acabar.";
+      info.textContent=noEngineInfo();
       ctl={stop:function(){finishWith("","no-engine")}};
     }
   }
@@ -1942,13 +1991,15 @@ function evalStart(){
   },9000);
 }
 
-function evalDone(p,said,why,extra){
+function evalDone(p,said,why,extra,blob){
   releaseMic();   /* the result is on screen: nothing may stay open */
   var box=$("evalbox");box.innerHTML="";
   if(!said){
     var m=speechErrMsg(why)+(extra?" "+extra:"");
     box.appendChild(el("div","sub",m));
-    var rb=el("button","main","Tentar de novo");rb.onclick=evalStart;var dgb=el("button","sec","🛠 Diagnosticar");dgb.onclick=function(){diagPanel(box)};var r0=el("div","actions");r0.appendChild(rb);r0.appendChild(dgb);box.appendChild(r0);return;
+    var rb=el("button","main","Tentar de novo");rb.onclick=evalStart;var dgb=el("button","sec","🛠 Diagnosticar");dgb.onclick=function(){diagPanel(box)};var r0=el("div","actions");r0.appendChild(rb);
+    if(blob)r0.appendChild(mineBtn(blob,"sec"));   /* the recording is never lost: the person can still hear their own voice */
+    var ogb=el("button","sec","▶ Ouvir original");ogb.onclick=function(){speak()};r0.appendChild(ogb);r0.appendChild(dgb);box.appendChild(r0);return;
   }
   var d=diffWords(p.en,said),ok=d.res.filter(function(r){return r.st==="ok"}).length,pct=d.n?Math.round(ok/d.n*100):0;
   var verdict=pct>=90?"Excelente!":pct>=70?"Muito bom!":pct>=50?"Bom, mas treine as palavras em vermelho.":"Vamos de novo, mais devagar.";
@@ -3700,7 +3751,7 @@ function cRecord(area,limit,cb){
     },function(m){info.textContent=m});
     if(!ctl&&!finished){
       if(!rec)fin("no-engine");
-      else{info.textContent="Este navegador não tem reconhecimento de voz. Estou gravando para a transcrição local; toque em Terminei.";ctl={stop:function(){fin("no-engine")}}}
+      else{info.textContent=noEngineInfo();ctl={stop:function(){fin("no-engine")}}}
     }
   }
   tick=setInterval(function(){var s=Math.round((Date.now()-t0)/1000);clock.textContent=s+" s (máximo "+limit+" s)";if(s>=limit){stopping=true;if(ctl)ctl.stop()}},500);
