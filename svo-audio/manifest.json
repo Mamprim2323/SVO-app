@@ -76675,9 +76675,3362 @@
      0.708
     ]
    ]
+  },
+  "in-cores-02": {
+   "text": "blue",
+   "h": "82fbf5cd",
+   "audio": "audio/in-cores-02.mp3",
+   "srt": "srt/in-cores-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.682
+    ]
+   ]
+  },
+  "in-cores-01": {
+   "text": "red",
+   "h": "40f480dc",
+   "audio": "audio/in-cores-01.mp3",
+   "srt": "srt/in-cores-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.668
+    ]
+   ]
+  },
+  "in-cores-03": {
+   "text": "green",
+   "h": "011decbc",
+   "audio": "audio/in-cores-03.mp3",
+   "srt": "srt/in-cores-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.712
+    ]
+   ]
+  },
+  "in-cores-04": {
+   "text": "yellow",
+   "h": "05bf6449",
+   "audio": "audio/in-cores-04.mp3",
+   "srt": "srt/in-cores-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.815
+    ]
+   ]
+  },
+  "in-cores-06": {
+   "text": "white",
+   "h": "de020766",
+   "audio": "audio/in-cores-06.mp3",
+   "srt": "srt/in-cores-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.741
+    ]
+   ]
+  },
+  "in-cores-05": {
+   "text": "black",
+   "h": "568f4ba4",
+   "audio": "audio/in-cores-05.mp3",
+   "srt": "srt/in-cores-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.756
+    ]
+   ]
+  },
+  "in-cores-07": {
+   "text": "orange",
+   "h": "45b473eb",
+   "audio": "audio/in-cores-07.mp3",
+   "srt": "srt/in-cores-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.815
+    ]
+   ]
+  },
+  "in-cores-08": {
+   "text": "pink",
+   "h": "225e036d",
+   "audio": "audio/in-cores-08.mp3",
+   "srt": "srt/in-cores-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.712
+    ]
+   ]
+  },
+  "in-cores-ex": {
+   "text": "Aqui estão as cores mais usadas em inglês. Para dizer a cor de algo, use “It is” mais a cor. Por exemplo, “It is red” quer dizer “É vermelho”. Ouça cada cor e repita em voz alta.",
+   "h": "8ad10c6b",
+   "audio": "audio/in-cores-ex.mp3",
+   "srt": "srt/in-cores-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 12.98,
+   "w": [
+    [
+     0.103,
+     0.366
+    ],
+    [
+     0.379,
+     0.708
+    ],
+    [
+     0.721,
+     0.839
+    ],
+    [
+     0.853,
+     1.195
+    ],
+    [
+     1.208,
+     1.418
+    ],
+    [
+     1.432,
+     1.918
+    ],
+    [
+     1.932,
+     2.103
+    ],
+    [
+     2.116,
+     2.655
+    ],
+    [
+     2.934,
+     3.145
+    ],
+    [
+     3.158,
+     3.487
+    ],
+    [
+     3.5,
+     3.566
+    ],
+    [
+     3.579,
+     3.803
+    ],
+    [
+     3.816,
+     3.974
+    ],
+    [
+     3.987,
+     4.408
+    ],
+    [
+     4.618,
+     4.961
+    ],
+    [
+     4.987,
+     5.25
+    ],
+    [
+     5.263,
+     5.487
+    ],
+    [
+     5.513,
+     5.724
+    ],
+    [
+     5.737,
+     5.882
+    ],
+    [
+     5.895,
+     6.197
+    ],
+    [
+     6.474,
+     6.618
+    ],
+    [
+     6.632,
+     7.237
+    ],
+    [
+     7.289,
+     7.513
+    ],
+    [
+     7.526,
+     7.645
+    ],
+    [
+     7.658,
+     8.053
+    ],
+    [
+     8.079,
+     8.276
+    ],
+    [
+     8.289,
+     8.737
+    ],
+    [
+     8.289,
+     8.737
+    ],
+    [
+     8.921,
+     9.526
+    ],
+    [
+     9.803,
+     10.158
+    ],
+    [
+     10.171,
+     10.487
+    ],
+    [
+     10.5,
+     10.724
+    ],
+    [
+     10.737,
+     10.776
+    ],
+    [
+     10.789,
+     11.237
+    ],
+    [
+     11.25,
+     11.342
+    ],
+    [
+     11.355,
+     11.526
+    ],
+    [
+     11.539,
+     12.053
+    ]
+   ]
+  },
+  "in-cores-09": {
+   "text": "purple",
+   "h": "9a6e02ff",
+   "audio": "audio/in-cores-09.mp3",
+   "srt": "srt/in-cores-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.785
+    ]
+   ]
+  },
+  "in-cores-10": {
+   "text": "brown",
+   "h": "30be372f",
+   "audio": "audio/in-cores-10.mp3",
+   "srt": "srt/in-cores-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.712
+    ]
+   ]
+  },
+  "in-cores-sh-1": {
+   "text": "It is red.",
+   "h": "d308e2b3",
+   "audio": "audio/in-cores-sh-1.mp3",
+   "srt": "srt/in-cores-sh-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.09,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.521
+    ],
+    [
+     0.535,
+     1.065
+    ]
+   ]
+  },
+  "in-cores-sh-2": {
+   "text": "It is blue.",
+   "h": "5630500e",
+   "audio": "audio/in-cores-sh-2.mp3",
+   "srt": "srt/in-cores-sh-2.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.11,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.506
+    ],
+    [
+     0.521,
+     1.094
+    ]
+   ]
+  },
+  "in-cores-sh-3": {
+   "text": "It is green.",
+   "h": "2dbf07af",
+   "audio": "audio/in-cores-sh-3.mp3",
+   "srt": "srt/in-cores-sh-3.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.11,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.506
+    ],
+    [
+     0.521,
+     1.079
+    ]
+   ]
+  },
+  "in-cores-sh-4": {
+   "text": "It is yellow.",
+   "h": "8f1cfcaa",
+   "audio": "audio/in-cores-sh-4.mp3",
+   "srt": "srt/in-cores-sh-4.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.16,
+   "w": [
+    [
+     0.109,
+     0.329
+    ],
+    [
+     0.344,
+     0.521
+    ],
+    [
+     0.535,
+     1.124
+    ]
+   ]
+  },
+  "in-cores-sh-5": {
+   "text": "It is black.",
+   "h": "807a96df",
+   "audio": "audio/in-cores-sh-5.mp3",
+   "srt": "srt/in-cores-sh-5.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.26,
+   "w": [
+    [
+     0.109,
+     0.329
+    ],
+    [
+     0.344,
+     0.565
+    ],
+    [
+     0.579,
+     1.226
+    ]
+   ]
+  },
+  "in-numeros-01": {
+   "text": "zero",
+   "h": "8b6fe763",
+   "audio": "audio/in-numeros-01.mp3",
+   "srt": "srt/in-numeros-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.829
+    ]
+   ]
+  },
+  "in-numeros-02": {
+   "text": "one",
+   "h": "ba2719ef",
+   "audio": "audio/in-numeros-02.mp3",
+   "srt": "srt/in-numeros-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-numeros-03": {
+   "text": "two",
+   "h": "be248829",
+   "audio": "audio/in-numeros-03.mp3",
+   "srt": "srt/in-numeros-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-numeros-04": {
+   "text": "three",
+   "h": "888603c3",
+   "audio": "audio/in-numeros-04.mp3",
+   "srt": "srt/in-numeros-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.609
+    ]
+   ]
+  },
+  "in-numeros-ex": {
+   "text": "Vamos aprender os números de zero a dez. Ouça com atenção e repita na ordem: zero, um, dois, e assim por diante. Números são muito úteis para falar de idade, preço e horas.",
+   "h": "5486f0fd",
+   "audio": "audio/in-numeros-ex.mp3",
+   "srt": "srt/in-numeros-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 12.41,
+   "w": [
+    [
+     0.103,
+     0.418
+    ],
+    [
+     0.432,
+     0.958
+    ],
+    [
+     0.971,
+     1.116
+    ],
+    [
+     1.129,
+     1.537
+    ],
+    [
+     1.55,
+     1.668
+    ],
+    [
+     1.682,
+     2.037
+    ],
+    [
+     2.05,
+     2.116
+    ],
+    [
+     2.129,
+     2.313
+    ],
+    [
+     2.326,
+     2.787
+    ],
+    [
+     2.8,
+     2.958
+    ],
+    [
+     2.971,
+     3.576
+    ],
+    [
+     3.603,
+     3.642
+    ],
+    [
+     3.655,
+     4.129
+    ],
+    [
+     4.142,
+     4.3
+    ],
+    [
+     4.313,
+     4.761
+    ],
+    [
+     4.945,
+     5.432
+    ],
+    [
+     5.524,
+     5.774
+    ],
+    [
+     5.984,
+     6.379
+    ],
+    [
+     6.458,
+     6.537
+    ],
+    [
+     6.55,
+     6.879
+    ],
+    [
+     6.892,
+     7.037
+    ],
+    [
+     7.05,
+     7.642
+    ],
+    [
+     7.921,
+     8.368
+    ],
+    [
+     8.382,
+     8.553
+    ],
+    [
+     8.566,
+     8.908
+    ],
+    [
+     8.921,
+     9.276
+    ],
+    [
+     9.289,
+     9.5
+    ],
+    [
+     9.513,
+     9.842
+    ],
+    [
+     9.855,
+     9.947
+    ],
+    [
+     9.961,
+     10.447
+    ],
+    [
+     10.513,
+     10.882
+    ],
+    [
+     10.895,
+     11.0
+    ],
+    [
+     11.013,
+     11.474
+    ]
+   ]
+  },
+  "in-numeros-05": {
+   "text": "four",
+   "h": "2f69f5a5",
+   "audio": "audio/in-numeros-05.mp3",
+   "srt": "srt/in-numeros-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.785
+    ]
+   ]
+  },
+  "in-numeros-06": {
+   "text": "five",
+   "h": "aeb44395",
+   "audio": "audio/in-numeros-06.mp3",
+   "srt": "srt/in-numeros-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.8
+    ]
+   ]
+  },
+  "in-numeros-07": {
+   "text": "six",
+   "h": "ca3007ab",
+   "audio": "audio/in-numeros-07.mp3",
+   "srt": "srt/in-numeros-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.844
+    ]
+   ]
+  },
+  "in-numeros-09": {
+   "text": "eight",
+   "h": "d4fa8470",
+   "audio": "audio/in-numeros-09.mp3",
+   "srt": "srt/in-numeros-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.638
+    ]
+   ]
+  },
+  "in-numeros-08": {
+   "text": "seven",
+   "h": "3583acfe",
+   "audio": "audio/in-numeros-08.mp3",
+   "srt": "srt/in-numeros-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.829
+    ]
+   ]
+  },
+  "in-numeros-10": {
+   "text": "nine",
+   "h": "16266f55",
+   "audio": "audio/in-numeros-10.mp3",
+   "srt": "srt/in-numeros-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.726
+    ]
+   ]
+  },
+  "in-numeros-11": {
+   "text": "ten",
+   "h": "bd01f454",
+   "audio": "audio/in-numeros-11.mp3",
+   "srt": "srt/in-numeros-11.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-numeros-sh-1": {
+   "text": "One, two, three.",
+   "h": "6c5a8a91",
+   "audio": "audio/in-numeros-sh-1.mp3",
+   "srt": "srt/in-numeros-sh-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 3.1,
+   "w": [
+    [
+     0.109,
+     0.609
+    ],
+    [
+     0.815,
+     1.241
+    ],
+    [
+     1.506,
+     2.079
+    ]
+   ]
+  },
+  "in-numeros-sh-2": {
+   "text": "Three, four, five.",
+   "h": "46f85a2b",
+   "audio": "audio/in-numeros-sh-2.mp3",
+   "srt": "srt/in-numeros-sh-2.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 3.22,
+   "w": [
+    [
+     0.109,
+     0.624
+    ],
+    [
+     0.829,
+     1.329
+    ],
+    [
+     1.506,
+     2.182
+    ]
+   ]
+  },
+  "in-numeros-sh-3": {
+   "text": "Six, seven, eight.",
+   "h": "d45a9b13",
+   "audio": "audio/in-numeros-sh-3.mp3",
+   "srt": "srt/in-numeros-sh-3.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 3.14,
+   "w": [
+    [
+     0.109,
+     0.741
+    ],
+    [
+     0.932,
+     1.418
+    ],
+    [
+     1.638,
+     2.109
+    ]
+   ]
+  },
+  "in-numeros-sh-4": {
+   "text": "Nine, ten.",
+   "h": "971e5d1a",
+   "audio": "audio/in-numeros-sh-4.mp3",
+   "srt": "srt/in-numeros-sh-4.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.47,
+   "w": [
+    [
+     0.109,
+     0.668
+    ],
+    [
+     0.859,
+     1.447
+    ]
+   ]
+  },
+  "in-numeros-sh-5": {
+   "text": "One, two, three, four, five.",
+   "h": "8a784d99",
+   "audio": "audio/in-numeros-sh-5.mp3",
+   "srt": "srt/in-numeros-sh-5.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 4.54,
+   "w": [
+    [
+     0.109,
+     0.609
+    ],
+    [
+     0.815,
+     1.241
+    ],
+    [
+     1.491,
+     1.991
+    ],
+    [
+     2.197,
+     2.668
+    ],
+    [
+     2.859,
+     3.506
+    ]
+   ]
+  },
+  "in-basicas-01": {
+   "text": "yes",
+   "h": "4e9f3590",
+   "audio": "audio/in-basicas-01.mp3",
+   "srt": "srt/in-basicas-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.815
+    ]
+   ]
+  },
+  "in-basicas-02": {
+   "text": "no",
+   "h": "62366ffa",
+   "audio": "audio/in-basicas-02.mp3",
+   "srt": "srt/in-basicas-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.697
+    ]
+   ]
+  },
+  "in-basicas-03": {
+   "text": "please",
+   "h": "4dd58d63",
+   "audio": "audio/in-basicas-03.mp3",
+   "srt": "srt/in-basicas-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.756
+    ]
+   ]
+  },
+  "in-basicas-04": {
+   "text": "thank you",
+   "h": "3c694558",
+   "audio": "audio/in-basicas-04.mp3",
+   "srt": "srt/in-basicas-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.447
+    ],
+    [
+     0.462,
+     0.859
+    ]
+   ]
+  },
+  "in-basicas-05": {
+   "text": "sorry",
+   "h": "44f1708a",
+   "audio": "audio/in-basicas-05.mp3",
+   "srt": "srt/in-basicas-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.829
+    ]
+   ]
+  },
+  "in-basicas-06": {
+   "text": "excuse me",
+   "h": "2483ee0e",
+   "audio": "audio/in-basicas-06.mp3",
+   "srt": "srt/in-basicas-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.16,
+   "w": [
+    [
+     0.109,
+     0.726
+    ],
+    [
+     0.741,
+     1.123
+    ]
+   ]
+  },
+  "in-basicas-07": {
+   "text": "help",
+   "h": "3871a3fa",
+   "audio": "audio/in-basicas-07.mp3",
+   "srt": "srt/in-basicas-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.668
+    ]
+   ]
+  },
+  "in-basicas-ex": {
+   "text": "Estas são palavras que você usa todos os dias: sim, não, por favor, obrigado. Aprenda o som de cada uma. Com elas, você já consegue ser educado e pedir ajuda.",
+   "h": "7764baa6",
+   "audio": "audio/in-basicas-ex.mp3",
+   "srt": "srt/in-basicas-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 12.05,
+   "w": [
+    [
+     0.103,
+     0.471
+    ],
+    [
+     0.484,
+     0.655
+    ],
+    [
+     0.668,
+     1.234
+    ],
+    [
+     1.247,
+     1.353
+    ],
+    [
+     1.366,
+     1.668
+    ],
+    [
+     1.682,
+     2.024
+    ],
+    [
+     2.05,
+     2.353
+    ],
+    [
+     2.366,
+     2.576
+    ],
+    [
+     2.589,
+     3.01
+    ],
+    [
+     3.182,
+     3.524
+    ],
+    [
+     3.721,
+     3.971
+    ],
+    [
+     3.997,
+     4.155
+    ],
+    [
+     4.168,
+     4.642
+    ],
+    [
+     4.721,
+     5.379
+    ],
+    [
+     5.658,
+     6.184
+    ],
+    [
+     6.197,
+     6.263
+    ],
+    [
+     6.276,
+     6.539
+    ],
+    [
+     6.553,
+     6.684
+    ],
+    [
+     6.697,
+     7.079
+    ],
+    [
+     7.092,
+     7.447
+    ],
+    [
+     7.724,
+     7.921
+    ],
+    [
+     7.934,
+     8.329
+    ],
+    [
+     8.421,
+     8.697
+    ],
+    [
+     8.711,
+     8.842
+    ],
+    [
+     8.855,
+     9.355
+    ],
+    [
+     9.368,
+     9.553
+    ],
+    [
+     9.566,
+     10.197
+    ],
+    [
+     10.211,
+     10.25
+    ],
+    [
+     10.263,
+     10.605
+    ],
+    [
+     10.618,
+     11.132
+    ]
+   ]
+  },
+  "in-basicas-08": {
+   "text": "water",
+   "h": "49c69a10",
+   "audio": "audio/in-basicas-08.mp3",
+   "srt": "srt/in-basicas-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.741
+    ]
+   ]
+  },
+  "in-basicas-09": {
+   "text": "food",
+   "h": "3d5073c9",
+   "audio": "audio/in-basicas-09.mp3",
+   "srt": "srt/in-basicas-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.726
+    ]
+   ]
+  },
+  "in-basicas-10": {
+   "text": "good",
+   "h": "fa6031d8",
+   "audio": "audio/in-basicas-10.mp3",
+   "srt": "srt/in-basicas-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.638
+    ]
+   ]
+  },
+  "in-basicas-11": {
+   "text": "bad",
+   "h": "60b75a78",
+   "audio": "audio/in-basicas-11.mp3",
+   "srt": "srt/in-basicas-11.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.668
+    ]
+   ]
+  },
+  "in-basicas-12": {
+   "text": "friend",
+   "h": "cba09f8d",
+   "audio": "audio/in-basicas-12.mp3",
+   "srt": "srt/in-basicas-12.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.756
+    ]
+   ]
+  },
+  "in-basicas-sh-1": {
+   "text": "Yes, please.",
+   "h": "e739b8c4",
+   "audio": "audio/in-basicas-sh-1.mp3",
+   "srt": "srt/in-basicas-sh-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.5,
+   "w": [
+    [
+     0.109,
+     0.653
+    ],
+    [
+     0.815,
+     1.476
+    ]
+   ]
+  },
+  "in-basicas-sh-2": {
+   "text": "No, thank you.",
+   "h": "fe9bf425",
+   "audio": "audio/in-basicas-sh-2.mp3",
+   "srt": "srt/in-basicas-sh-2.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.5,
+   "w": [
+    [
+     0.109,
+     0.594
+    ],
+    [
+     0.771,
+     1.079
+    ],
+    [
+     1.094,
+     1.447
+    ]
+   ]
+  },
+  "in-basicas-sh-3": {
+   "text": "Excuse me, please.",
+   "h": "27d749be",
+   "audio": "audio/in-basicas-sh-3.mp3",
+   "srt": "srt/in-basicas-sh-3.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.9,
+   "w": [
+    [
+     0.109,
+     0.756
+    ],
+    [
+     0.771,
+     1.065
+    ],
+    [
+     1.226,
+     1.873
+    ]
+   ]
+  },
+  "in-basicas-sh-4": {
+   "text": "Water, please.",
+   "h": "335b9244",
+   "audio": "audio/in-basicas-sh-4.mp3",
+   "srt": "srt/in-basicas-sh-4.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.59,
+   "w": [
+    [
+     0.109,
+     0.697
+    ],
+    [
+     0.874,
+     1.55
+    ]
+   ]
+  },
+  "in-basicas-sh-5": {
+   "text": "Help, please.",
+   "h": "cfc91bca",
+   "audio": "audio/in-basicas-sh-5.mp3",
+   "srt": "srt/in-basicas-sh-5.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%",
+   "duration": 2.4,
+   "w": [
+    [
+     0.109,
+     0.521
+    ],
+    [
+     0.668,
+     1.374
+    ]
+   ]
+  },
+  "in-dias-01": {
+   "text": "Monday",
+   "h": "3a56e759",
+   "audio": "audio/in-dias-01.mp3",
+   "srt": "srt/in-dias-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.815
+    ]
+   ]
+  },
+  "in-dias-02": {
+   "text": "Tuesday",
+   "h": "fe18fbb0",
+   "audio": "audio/in-dias-02.mp3",
+   "srt": "srt/in-dias-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.9,
+   "w": [
+    [
+     0.109,
+     0.874
+    ]
+   ]
+  },
+  "in-dias-03": {
+   "text": "Wednesday",
+   "h": "e8239b77",
+   "audio": "audio/in-dias-03.mp3",
+   "srt": "srt/in-dias-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.99,
+   "w": [
+    [
+     0.109,
+     0.962
+    ]
+   ]
+  },
+  "in-dias-04": {
+   "text": "Thursday",
+   "h": "99eb4fd7",
+   "audio": "audio/in-dias-04.mp3",
+   "srt": "srt/in-dias-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.109,
+     0.903
+    ]
+   ]
+  },
+  "in-dias-05": {
+   "text": "Friday",
+   "h": "bc09cf52",
+   "audio": "audio/in-dias-05.mp3",
+   "srt": "srt/in-dias-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.844
+    ]
+   ]
+  },
+  "in-dias-06": {
+   "text": "Saturday",
+   "h": "0e68b936",
+   "audio": "audio/in-dias-06.mp3",
+   "srt": "srt/in-dias-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.04,
+   "w": [
+    [
+     0.109,
+     1.006
+    ]
+   ]
+  },
+  "in-dias-07": {
+   "text": "Sunday",
+   "h": "d0f065f9",
+   "audio": "audio/in-dias-07.mp3",
+   "srt": "srt/in-dias-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.109,
+     0.903
+    ]
+   ]
+  },
+  "in-dias-ex": {
+   "text": "A semana tem sete dias. Em inglês, os dias da semana começam sempre com letra maiúscula. Aprenda também as palavras hoje, amanhã e ontem.",
+   "h": "63983e71",
+   "audio": "audio/in-dias-ex.mp3",
+   "srt": "srt/in-dias-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 10.34,
+   "w": [
+    [
+     0.103,
+     0.208
+    ],
+    [
+     0.221,
+     0.708
+    ],
+    [
+     0.721,
+     0.905
+    ],
+    [
+     0.918,
+     1.326
+    ],
+    [
+     1.339,
+     1.866
+    ],
+    [
+     2.145,
+     2.303
+    ],
+    [
+     2.316,
+     2.776
+    ],
+    [
+     2.895,
+     3.053
+    ],
+    [
+     3.066,
+     3.316
+    ],
+    [
+     3.329,
+     3.447
+    ],
+    [
+     3.461,
+     3.895
+    ],
+    [
+     3.908,
+     4.408
+    ],
+    [
+     4.421,
+     4.829
+    ],
+    [
+     4.842,
+     5.013
+    ],
+    [
+     5.026,
+     5.355
+    ],
+    [
+     5.368,
+     6.013
+    ],
+    [
+     6.289,
+     6.763
+    ],
+    [
+     6.776,
+     7.158
+    ],
+    [
+     7.171,
+     7.276
+    ],
+    [
+     7.289,
+     7.75
+    ],
+    [
+     7.763,
+     8.263
+    ],
+    [
+     8.355,
+     8.803
+    ],
+    [
+     8.829,
+     8.961
+    ],
+    [
+     8.974,
+     9.408
+    ]
+   ]
+  },
+  "in-dias-08": {
+   "text": "today",
+   "h": "420372be",
+   "audio": "audio/in-dias-08.mp3",
+   "srt": "srt/in-dias-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.741
+    ]
+   ]
+  },
+  "in-dias-09": {
+   "text": "tomorrow",
+   "h": "ac3c2a26",
+   "audio": "audio/in-dias-09.mp3",
+   "srt": "srt/in-dias-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.97,
+   "w": [
+    [
+     0.109,
+     0.947
+    ]
+   ]
+  },
+  "in-dias-10": {
+   "text": "yesterday",
+   "h": "63fe3327",
+   "audio": "audio/in-dias-10.mp3",
+   "srt": "srt/in-dias-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.02,
+   "w": [
+    [
+     0.109,
+     0.991
+    ]
+   ]
+  },
+  "in-objetos-01": {
+   "text": "book",
+   "h": "c1948a38",
+   "audio": "audio/in-objetos-01.mp3",
+   "srt": "srt/in-objetos-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.682
+    ]
+   ]
+  },
+  "in-objetos-02": {
+   "text": "phone",
+   "h": "773611af",
+   "audio": "audio/in-objetos-02.mp3",
+   "srt": "srt/in-objetos-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.712
+    ]
+   ]
+  },
+  "in-objetos-ex": {
+   "text": "Estes são objetos que você vê todos os dias, em casa e na rua. Ouça o nome de cada um e, se puder, aponte para o objeto enquanto repete.",
+   "h": "f9b641d1",
+   "audio": "audio/in-objetos-ex.mp3",
+   "srt": "srt/in-objetos-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 10.2,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     0.616
+    ],
+    [
+     0.629,
+     1.274
+    ],
+    [
+     1.287,
+     1.405
+    ],
+    [
+     1.418,
+     1.721
+    ],
+    [
+     1.734,
+     1.892
+    ],
+    [
+     1.984,
+     2.261
+    ],
+    [
+     2.274,
+     2.484
+    ],
+    [
+     2.497,
+     2.892
+    ],
+    [
+     2.997,
+     3.116
+    ],
+    [
+     3.129,
+     3.537
+    ],
+    [
+     3.55,
+     3.589
+    ],
+    [
+     3.603,
+     3.734
+    ],
+    [
+     3.747,
+     4.116
+    ],
+    [
+     4.395,
+     4.75
+    ],
+    [
+     4.763,
+     4.803
+    ],
+    [
+     4.816,
+     5.132
+    ],
+    [
+     5.145,
+     5.263
+    ],
+    [
+     5.276,
+     5.632
+    ],
+    [
+     5.645,
+     5.868
+    ],
+    [
+     6.013,
+     6.039
+    ],
+    [
+     6.066,
+     6.211
+    ],
+    [
+     6.224,
+     6.671
+    ],
+    [
+     6.895,
+     7.368
+    ],
+    [
+     7.382,
+     7.566
+    ],
+    [
+     7.579,
+     7.605
+    ],
+    [
+     7.618,
+     8.197
+    ],
+    [
+     8.211,
+     8.618
+    ],
+    [
+     8.632,
+     9.289
+    ]
+   ]
+  },
+  "in-objetos-03": {
+   "text": "key",
+   "h": "6815c86c",
+   "audio": "audio/in-objetos-03.mp3",
+   "srt": "srt/in-objetos-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-objetos-04": {
+   "text": "bag",
+   "h": "63b75f31",
+   "audio": "audio/in-objetos-04.mp3",
+   "srt": "srt/in-objetos-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-objetos-05": {
+   "text": "table",
+   "h": "4a9c9bdf",
+   "audio": "audio/in-objetos-05.mp3",
+   "srt": "srt/in-objetos-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.756
+    ]
+   ]
+  },
+  "in-objetos-06": {
+   "text": "chair",
+   "h": "5cb49d8a",
+   "audio": "audio/in-objetos-06.mp3",
+   "srt": "srt/in-objetos-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.682
+    ]
+   ]
+  },
+  "in-objetos-07": {
+   "text": "door",
+   "h": "21f5b729",
+   "audio": "audio/in-objetos-07.mp3",
+   "srt": "srt/in-objetos-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.668
+    ]
+   ]
+  },
+  "in-objetos-08": {
+   "text": "window",
+   "h": "a172b7dd",
+   "audio": "audio/in-objetos-08.mp3",
+   "srt": "srt/in-objetos-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.815
+    ]
+   ]
+  },
+  "in-objetos-09": {
+   "text": "cup",
+   "h": "fa56340f",
+   "audio": "audio/in-objetos-09.mp3",
+   "srt": "srt/in-objetos-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.609
+    ]
+   ]
+  },
+  "in-objetos-10": {
+   "text": "pen",
+   "h": "6f4b93f0",
+   "audio": "audio/in-objetos-10.mp3",
+   "srt": "srt/in-objetos-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.653
+    ]
+   ]
+  },
+  "in-objetos-11": {
+   "text": "bed",
+   "h": "50ae46ec",
+   "audio": "audio/in-objetos-11.mp3",
+   "srt": "srt/in-objetos-11.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.624
+    ]
+   ]
+  },
+  "in-objetos-12": {
+   "text": "clock",
+   "h": "15a40f5d",
+   "audio": "audio/in-objetos-12.mp3",
+   "srt": "srt/in-objetos-12.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.785
+    ]
+   ]
+  },
+  "in-apresentacoes-01": {
+   "text": "My name is Ana.",
+   "h": "0f0eacf2",
+   "audio": "audio/in-apresentacoes-01.mp3",
+   "srt": "srt/in-apresentacoes-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.26,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     0.579
+    ],
+    [
+     0.594,
+     0.741
+    ],
+    [
+     0.756,
+     1.241
+    ]
+   ]
+  },
+  "in-apresentacoes-02": {
+   "text": "I am Ana.",
+   "h": "c5831b9e",
+   "audio": "audio/in-apresentacoes-02.mp3",
+   "srt": "srt/in-apresentacoes-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.99,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     0.447
+    ],
+    [
+     0.462,
+     0.962
+    ]
+   ]
+  },
+  "in-apresentacoes-03": {
+   "text": "I am from Brazil.",
+   "h": "09536072",
+   "audio": "audio/in-apresentacoes-03.mp3",
+   "srt": "srt/in-apresentacoes-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.35,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     0.432
+    ],
+    [
+     0.447,
+     0.653
+    ],
+    [
+     0.668,
+     1.329
+    ]
+   ]
+  },
+  "in-apresentacoes-04": {
+   "text": "I am a student.",
+   "h": "d5420724",
+   "audio": "audio/in-apresentacoes-04.mp3",
+   "srt": "srt/in-apresentacoes-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.23,
+   "w": [
+    [
+     0.109,
+     0.285
+    ],
+    [
+     0.3,
+     0.418
+    ],
+    [
+     0.432,
+     0.506
+    ],
+    [
+     0.521,
+     1.197
+    ]
+   ]
+  },
+  "in-apresentacoes-05": {
+   "text": "I am a nurse.",
+   "h": "3a77b472",
+   "audio": "audio/in-apresentacoes-05.mp3",
+   "srt": "srt/in-apresentacoes-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.16,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     0.432
+    ],
+    [
+     0.447,
+     0.506
+    ],
+    [
+     0.521,
+     1.138
+    ]
+   ]
+  },
+  "in-apresentacoes-06": {
+   "text": "Nice to meet you.",
+   "h": "a3d72107",
+   "audio": "audio/in-apresentacoes-06.mp3",
+   "srt": "srt/in-apresentacoes-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.3,
+   "w": [
+    [
+     0.109,
+     0.476
+    ],
+    [
+     0.491,
+     0.609
+    ],
+    [
+     0.624,
+     0.888
+    ],
+    [
+     0.903,
+     1.285
+    ]
+   ]
+  },
+  "in-apresentacoes-ex": {
+   "text": "Para se apresentar, use frases curtas. “My name is” quer dizer “meu nome é”, e “I am” quer dizer “eu sou”. Repita cada frase em voz alta e troque o nome pelo seu.",
+   "h": "74490072",
+   "audio": "audio/in-apresentacoes-ex.mp3",
+   "srt": "srt/in-apresentacoes-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 11.76,
+   "w": [
+    [
+     0.103,
+     0.3
+    ],
+    [
+     0.313,
+     0.432
+    ],
+    [
+     0.445,
+     1.142
+    ],
+    [
+     1.379,
+     1.655
+    ],
+    [
+     1.668,
+     2.129
+    ],
+    [
+     2.142,
+     2.774
+    ],
+    [
+     3.053,
+     3.289
+    ],
+    [
+     3.303,
+     3.671
+    ],
+    [
+     3.684,
+     3.921
+    ],
+    [
+     3.961,
+     4.158
+    ],
+    [
+     4.171,
+     4.618
+    ],
+    [
+     4.645,
+     4.79
+    ],
+    [
+     4.803,
+     5.145
+    ],
+    [
+     4.803,
+     5.145
+    ],
+    [
+     5.526,
+     5.579
+    ],
+    [
+     5.605,
+     5.71
+    ],
+    [
+     5.763,
+     5.803
+    ],
+    [
+     5.829,
+     6.039
+    ],
+    [
+     6.053,
+     6.5
+    ],
+    [
+     6.592,
+     6.711
+    ],
+    [
+     6.724,
+     7.118
+    ],
+    [
+     7.395,
+     7.895
+    ],
+    [
+     7.921,
+     8.25
+    ],
+    [
+     8.263,
+     8.658
+    ],
+    [
+     8.671,
+     8.763
+    ],
+    [
+     8.776,
+     8.921
+    ],
+    [
+     8.934,
+     9.421
+    ],
+    [
+     9.434,
+     9.526
+    ],
+    [
+     9.539,
+     9.868
+    ],
+    [
+     9.882,
+     9.921
+    ],
+    [
+     9.934,
+     10.237
+    ],
+    [
+     10.25,
+     10.461
+    ],
+    [
+     10.474,
+     10.842
+    ]
+   ]
+  },
+  "in-apresentacoes-07": {
+   "text": "What is your name?",
+   "h": "bb1fc4f8",
+   "audio": "audio/in-apresentacoes-07.mp3",
+   "srt": "srt/in-apresentacoes-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.16,
+   "w": [
+    [
+     0.109,
+     0.344
+    ],
+    [
+     0.359,
+     0.491
+    ],
+    [
+     0.506,
+     0.638
+    ],
+    [
+     0.653,
+     1.138
+    ]
+   ]
+  },
+  "in-apresentacoes-08": {
+   "text": "Where are you from?",
+   "h": "280c6c10",
+   "audio": "audio/in-apresentacoes-08.mp3",
+   "srt": "srt/in-apresentacoes-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.23,
+   "w": [
+    [
+     0.109,
+     0.359
+    ],
+    [
+     0.374,
+     0.506
+    ],
+    [
+     0.521,
+     0.668
+    ],
+    [
+     0.682,
+     1.197
+    ]
+   ]
+  },
+  "in-apresentacoes-10": {
+   "text": "I speak Portuguese.",
+   "h": "768d5343",
+   "audio": "audio/in-apresentacoes-10.mp3",
+   "srt": "srt/in-apresentacoes-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.62,
+   "w": [
+    [
+     0.109,
+     0.271
+    ],
+    [
+     0.285,
+     0.609
+    ],
+    [
+     0.624,
+     1.594
+    ]
+   ]
+  },
+  "in-apresentacoes-09": {
+   "text": "I live in Brazil.",
+   "h": "8bfbe259",
+   "audio": "audio/in-apresentacoes-09.mp3",
+   "srt": "srt/in-apresentacoes-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.38,
+   "w": [
+    [
+     0.109,
+     0.271
+    ],
+    [
+     0.285,
+     0.521
+    ],
+    [
+     0.535,
+     0.638
+    ],
+    [
+     0.653,
+     1.359
+    ]
+   ]
+  },
+  "in-cumprimentos-01": {
+   "text": "Hello.",
+   "h": "a521c1ff",
+   "audio": "audio/in-cumprimentos-01.mp3",
+   "srt": "srt/in-cumprimentos-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.8
+    ]
+   ]
+  },
+  "in-cumprimentos-02": {
+   "text": "Hi.",
+   "h": "2b5cf4fc",
+   "audio": "audio/in-cumprimentos-02.mp3",
+   "srt": "srt/in-cumprimentos-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.638
+    ]
+   ]
+  },
+  "in-cumprimentos-03": {
+   "text": "Good morning.",
+   "h": "575b1d3a",
+   "audio": "audio/in-cumprimentos-03.mp3",
+   "srt": "srt/in-cumprimentos-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.02,
+   "w": [
+    [
+     0.109,
+     0.329
+    ],
+    [
+     0.344,
+     0.991
+    ]
+   ]
+  },
+  "in-cumprimentos-04": {
+   "text": "Good afternoon.",
+   "h": "ec325166",
+   "audio": "audio/in-cumprimentos-04.mp3",
+   "srt": "srt/in-cumprimentos-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.11,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     1.094
+    ]
+   ]
+  },
+  "in-cumprimentos-05": {
+   "text": "Good evening.",
+   "h": "9e17682e",
+   "audio": "audio/in-cumprimentos-05.mp3",
+   "srt": "srt/in-cumprimentos-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.888
+    ]
+   ]
+  },
+  "in-cumprimentos-ex": {
+   "text": "Cumprimentar bem é o primeiro passo de qualquer conversa. Aprenda a dizer olá, bom dia, boa tarde e tchau. Preste atenção: good night se diz ao se despedir para dormir.",
+   "h": "dc6d4f4a",
+   "audio": "audio/in-cumprimentos-ex.mp3",
+   "srt": "srt/in-cumprimentos-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 11.69,
+   "w": [
+    [
+     0.103,
+     0.8
+    ],
+    [
+     0.813,
+     1.089
+    ],
+    [
+     0.813,
+     1.089
+    ],
+    [
+     1.168,
+     1.221
+    ],
+    [
+     1.234,
+     1.629
+    ],
+    [
+     1.642,
+     1.997
+    ],
+    [
+     2.011,
+     2.103
+    ],
+    [
+     2.116,
+     2.511
+    ],
+    [
+     2.524,
+     3.182
+    ],
+    [
+     3.461,
+     3.921
+    ],
+    [
+     3.934,
+     3.974
+    ],
+    [
+     3.987,
+     4.329
+    ],
+    [
+     4.342,
+     4.645
+    ],
+    [
+     4.737,
+     4.987
+    ],
+    [
+     5.0,
+     5.382
+    ],
+    [
+     5.421,
+     5.645
+    ],
+    [
+     5.658,
+     6.145
+    ],
+    [
+     6.158,
+     6.224
+    ],
+    [
+     6.237,
+     6.632
+    ],
+    [
+     6.908,
+     7.237
+    ],
+    [
+     7.25,
+     7.842
+    ],
+    [
+     8.105,
+     8.368
+    ],
+    [
+     8.382,
+     8.697
+    ],
+    [
+     8.711,
+     8.868
+    ],
+    [
+     8.882,
+     9.039
+    ],
+    [
+     9.053,
+     9.289
+    ],
+    [
+     9.303,
+     9.447
+    ],
+    [
+     9.461,
+     10.039
+    ],
+    [
+     10.053,
+     10.276
+    ],
+    [
+     10.289,
+     10.776
+    ]
+   ]
+  },
+  "in-cumprimentos-06": {
+   "text": "Good night.",
+   "h": "b4bc6200",
+   "audio": "audio/in-cumprimentos-06.mp3",
+   "srt": "srt/in-cumprimentos-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.109,
+     0.329
+    ],
+    [
+     0.344,
+     0.888
+    ]
+   ]
+  },
+  "in-cumprimentos-08": {
+   "text": "See you later.",
+   "h": "0dd54251",
+   "audio": "audio/in-cumprimentos-08.mp3",
+   "srt": "srt/in-cumprimentos-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.16,
+   "w": [
+    [
+     0.109,
+     0.374
+    ],
+    [
+     0.388,
+     0.579
+    ],
+    [
+     0.594,
+     1.138
+    ]
+   ]
+  },
+  "in-cumprimentos-07": {
+   "text": "Goodbye.",
+   "h": "fc911b7a",
+   "audio": "audio/in-cumprimentos-07.mp3",
+   "srt": "srt/in-cumprimentos-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.109,
+     0.785
+    ]
+   ]
+  },
+  "in-cumprimentos-09": {
+   "text": "How are you?",
+   "h": "73b95561",
+   "audio": "audio/in-cumprimentos-09.mp3",
+   "srt": "srt/in-cumprimentos-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.02,
+   "w": [
+    [
+     0.109,
+     0.359
+    ],
+    [
+     0.374,
+     0.55
+    ],
+    [
+     0.565,
+     0.991
+    ]
+   ]
+  },
+  "in-cumprimentos-10": {
+   "text": "I am fine, thank you.",
+   "h": "5a5ae7a5",
+   "audio": "audio/in-cumprimentos-10.mp3",
+   "srt": "srt/in-cumprimentos-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.95,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.476
+    ],
+    [
+     0.491,
+     1.05
+    ],
+    [
+     1.226,
+     1.506
+    ],
+    [
+     1.521,
+     1.918
+    ]
+   ]
+  },
+  "in-pedidos-01": {
+   "text": "Water, please.",
+   "h": "335b9244",
+   "audio": "audio/in-pedidos-01.mp3",
+   "srt": "srt/in-pedidos-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.57,
+   "w": [
+    [
+     0.109,
+     0.668
+    ],
+    [
+     0.874,
+     1.535
+    ]
+   ]
+  },
+  "in-pedidos-02": {
+   "text": "A coffee, please.",
+   "h": "aed6babc",
+   "audio": "audio/in-pedidos-02.mp3",
+   "srt": "srt/in-pedidos-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.74,
+   "w": [
+    [
+     0.109,
+     0.256
+    ],
+    [
+     0.271,
+     0.844
+    ],
+    [
+     1.035,
+     1.712
+    ]
+   ]
+  },
+  "in-pedidos-03": {
+   "text": "I would like a tea.",
+   "h": "258fafdd",
+   "audio": "audio/in-pedidos-03.mp3",
+   "srt": "srt/in-pedidos-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.38,
+   "w": [
+    [
+     0.109,
+     0.256
+    ],
+    [
+     0.271,
+     0.447
+    ],
+    [
+     0.462,
+     0.668
+    ],
+    [
+     0.682,
+     0.756
+    ],
+    [
+     0.771,
+     1.344
+    ]
+   ]
+  },
+  "in-pedidos-04": {
+   "text": "Can I have the menu?",
+   "h": "b94b6a6b",
+   "audio": "audio/in-pedidos-04.mp3",
+   "srt": "srt/in-pedidos-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.3,
+   "w": [
+    [
+     0.109,
+     0.3
+    ],
+    [
+     0.315,
+     0.403
+    ],
+    [
+     0.418,
+     0.609
+    ],
+    [
+     0.624,
+     0.712
+    ],
+    [
+     0.726,
+     1.285
+    ]
+   ]
+  },
+  "in-pedidos-05": {
+   "text": "The bill, please.",
+   "h": "6332f817",
+   "audio": "audio/in-pedidos-05.mp3",
+   "srt": "srt/in-pedidos-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.64,
+   "w": [
+    [
+     0.109,
+     0.285
+    ],
+    [
+     0.3,
+     0.8
+    ],
+    [
+     0.932,
+     1.609
+    ]
+   ]
+  },
+  "in-pedidos-06": {
+   "text": "Can you help me?",
+   "h": "78a7d9c2",
+   "audio": "audio/in-pedidos-06.mp3",
+   "srt": "srt/in-pedidos-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.06,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.447
+    ],
+    [
+     0.462,
+     0.682
+    ],
+    [
+     0.697,
+     1.035
+    ]
+   ]
+  },
+  "in-pedidos-ex": {
+   "text": "Para pedir algo com educação, use “please”, que quer dizer “por favor”, e “I would like”, que quer dizer “eu gostaria”. Com estas frases você pede comida, bebida e ajuda.",
+   "h": "5bd5b643",
+   "audio": "audio/in-pedidos-ex.mp3",
+   "srt": "srt/in-pedidos-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 11.45,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.3,
+     0.668
+    ],
+    [
+     0.682,
+     0.984
+    ],
+    [
+     0.997,
+     1.168
+    ],
+    [
+     1.182,
+     1.866
+    ],
+    [
+     1.984,
+     2.234
+    ],
+    [
+     2.261,
+     2.616
+    ],
+    [
+     2.642,
+     2.787
+    ],
+    [
+     2.8,
+     2.997
+    ],
+    [
+     3.011,
+     3.405
+    ],
+    [
+     3.432,
+     3.589
+    ],
+    [
+     3.603,
+     4.089
+    ],
+    [
+     4.326,
+     4.392
+    ],
+    [
+     4.418,
+     4.55
+    ],
+    [
+     4.563,
+     4.813
+    ],
+    [
+     4.826,
+     5.3
+    ],
+    [
+     5.339,
+     5.471
+    ],
+    [
+     5.484,
+     5.682
+    ],
+    [
+     5.695,
+     6.129
+    ],
+    [
+     6.182,
+     6.287
+    ],
+    [
+     6.3,
+     6.958
+    ],
+    [
+     7.237,
+     7.408
+    ],
+    [
+     7.421,
+     7.75
+    ],
+    [
+     7.763,
+     8.25
+    ],
+    [
+     8.263,
+     8.513
+    ],
+    [
+     8.526,
+     8.829
+    ],
+    [
+     8.842,
+     9.316
+    ],
+    [
+     9.342,
+     9.882
+    ],
+    [
+     9.895,
+     9.961
+    ],
+    [
+     9.974,
+     10.539
+    ]
+   ]
+  },
+  "in-pedidos-07": {
+   "text": "I need help.",
+   "h": "1792dc97",
+   "audio": "audio/in-pedidos-07.mp3",
+   "srt": "srt/in-pedidos-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.09,
+   "w": [
+    [
+     0.109,
+     0.241
+    ],
+    [
+     0.256,
+     0.535
+    ],
+    [
+     0.55,
+     1.065
+    ]
+   ]
+  },
+  "in-pedidos-08": {
+   "text": "How much is it?",
+   "h": "3d06cfac",
+   "audio": "audio/in-pedidos-08.mp3",
+   "srt": "srt/in-pedidos-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.23,
+   "w": [
+    [
+     0.109,
+     0.329
+    ],
+    [
+     0.344,
+     0.624
+    ],
+    [
+     0.638,
+     0.815
+    ],
+    [
+     0.829,
+     1.212
+    ]
+   ]
+  },
+  "in-pedidos-09": {
+   "text": "More water, please.",
+   "h": "4881b8d1",
+   "audio": "audio/in-pedidos-09.mp3",
+   "srt": "srt/in-pedidos-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.83,
+   "w": [
+    [
+     0.109,
+     0.447
+    ],
+    [
+     0.462,
+     0.962
+    ],
+    [
+     1.153,
+     1.815
+    ]
+   ]
+  },
+  "in-pedidos-10": {
+   "text": "I want this one.",
+   "h": "0274c0dc",
+   "audio": "audio/in-pedidos-10.mp3",
+   "srt": "srt/in-pedidos-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.3,
+   "w": [
+    [
+     0.109,
+     0.256
+    ],
+    [
+     0.271,
+     0.579
+    ],
+    [
+     0.594,
+     0.844
+    ],
+    [
+     0.859,
+     1.285
+    ]
+   ]
+  },
+  "in-perguntas-01": {
+   "text": "What is this?",
+   "h": "6a5bc848",
+   "audio": "audio/in-perguntas-01.mp3",
+   "srt": "srt/in-perguntas-01.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.11,
+   "w": [
+    [
+     0.109,
+     0.344
+    ],
+    [
+     0.359,
+     0.506
+    ],
+    [
+     0.521,
+     1.094
+    ]
+   ]
+  },
+  "in-perguntas-02": {
+   "text": "Who is that?",
+   "h": "dd20429b",
+   "audio": "audio/in-perguntas-02.mp3",
+   "srt": "srt/in-perguntas-02.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.06,
+   "w": [
+    [
+     0.109,
+     0.344
+    ],
+    [
+     0.359,
+     0.521
+    ],
+    [
+     0.535,
+     1.05
+    ]
+   ]
+  },
+  "in-perguntas-03": {
+   "text": "Where is the bathroom?",
+   "h": "8952b0d0",
+   "audio": "audio/in-perguntas-03.mp3",
+   "srt": "srt/in-perguntas-03.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.38,
+   "w": [
+    [
+     0.109,
+     0.359
+    ],
+    [
+     0.374,
+     0.506
+    ],
+    [
+     0.521,
+     0.624
+    ],
+    [
+     0.638,
+     1.344
+    ]
+   ]
+  },
+  "in-perguntas-ex": {
+   "text": "As perguntas em inglês começam com palavras-chave: what, que quer dizer o quê, who, quem, e where, onde. Ouça a melodia de cada pergunta: a voz costuma subir no final.",
+   "h": "09ccf1f4",
+   "audio": "audio/in-perguntas-ex.mp3",
+   "srt": "srt/in-perguntas-ex.srt",
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%",
+   "duration": 11.88,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.839
+    ],
+    [
+     0.853,
+     1.024
+    ],
+    [
+     1.037,
+     1.445
+    ],
+    [
+     1.458,
+     2.01
+    ],
+    [
+     2.024,
+     2.195
+    ],
+    [
+     2.208,
+     3.155
+    ],
+    [
+     3.379,
+     3.839
+    ],
+    [
+     3.892,
+     4.024
+    ],
+    [
+     4.037,
+     4.221
+    ],
+    [
+     4.234,
+     4.576
+    ],
+    [
+     4.589,
+     4.655
+    ],
+    [
+     4.668,
+     4.826
+    ],
+    [
+     4.853,
+     5.155
+    ],
+    [
+     5.326,
+     5.563
+    ],
+    [
+     5.603,
+     5.695
+    ],
+    [
+     5.708,
+     6.037
+    ],
+    [
+     6.234,
+     6.655
+    ],
+    [
+     6.934,
+     7.263
+    ],
+    [
+     7.276,
+     7.303
+    ],
+    [
+     7.316,
+     7.842
+    ],
+    [
+     7.855,
+     7.96
+    ],
+    [
+     7.974,
+     8.289
+    ],
+    [
+     8.303,
+     8.921
+    ],
+    [
+     9.184,
+     9.263
+    ],
+    [
+     9.276,
+     9.526
+    ],
+    [
+     9.539,
+     9.987
+    ],
+    [
+     10.0,
+     10.382
+    ],
+    [
+     10.395,
+     10.513
+    ],
+    [
+     10.526,
+     10.974
+    ]
+   ]
+  },
+  "in-perguntas-04": {
+   "text": "What time is it?",
+   "h": "1f73ce42",
+   "audio": "audio/in-perguntas-04.mp3",
+   "srt": "srt/in-perguntas-04.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.28,
+   "w": [
+    [
+     0.109,
+     0.374
+    ],
+    [
+     0.388,
+     0.668
+    ],
+    [
+     0.682,
+     0.859
+    ],
+    [
+     0.874,
+     1.256
+    ]
+   ]
+  },
+  "in-perguntas-05": {
+   "text": "How old are you?",
+   "h": "4d62bdfa",
+   "audio": "audio/in-perguntas-05.mp3",
+   "srt": "srt/in-perguntas-05.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.21,
+   "w": [
+    [
+     0.109,
+     0.359
+    ],
+    [
+     0.374,
+     0.594
+    ],
+    [
+     0.609,
+     0.785
+    ],
+    [
+     0.8,
+     1.182
+    ]
+   ]
+  },
+  "in-perguntas-06": {
+   "text": "Do you speak English?",
+   "h": "416a0d4a",
+   "audio": "audio/in-perguntas-06.mp3",
+   "srt": "srt/in-perguntas-06.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.42,
+   "w": [
+    [
+     0.109,
+     0.241
+    ],
+    [
+     0.256,
+     0.388
+    ],
+    [
+     0.403,
+     0.726
+    ],
+    [
+     0.741,
+     1.388
+    ]
+   ]
+  },
+  "in-perguntas-07": {
+   "text": "Can you repeat, please?",
+   "h": "cd0a3940",
+   "audio": "audio/in-perguntas-07.mp3",
+   "srt": "srt/in-perguntas-07.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.88,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.462
+    ],
+    [
+     0.476,
+     1.006
+    ],
+    [
+     1.197,
+     1.844
+    ]
+   ]
+  },
+  "in-perguntas-08": {
+   "text": "What day is it today?",
+   "h": "26c22d7e",
+   "audio": "audio/in-perguntas-08.mp3",
+   "srt": "srt/in-perguntas-08.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.42,
+   "w": [
+    [
+     0.109,
+     0.359
+    ],
+    [
+     0.374,
+     0.565
+    ],
+    [
+     0.579,
+     0.726
+    ],
+    [
+     0.741,
+     0.859
+    ],
+    [
+     0.874,
+     1.403
+    ]
+   ]
+  },
+  "in-perguntas-09": {
+   "text": "Is this your bag?",
+   "h": "93d18d9d",
+   "audio": "audio/in-perguntas-09.mp3",
+   "srt": "srt/in-perguntas-09.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.23,
+   "w": [
+    [
+     0.109,
+     0.315
+    ],
+    [
+     0.329,
+     0.535
+    ],
+    [
+     0.55,
+     0.697
+    ],
+    [
+     0.712,
+     1.212
+    ]
+   ]
+  },
+  "in-perguntas-10": {
+   "text": "Where is the door?",
+   "h": "e6020ef6",
+   "audio": "audio/in-perguntas-10.mp3",
+   "srt": "srt/in-perguntas-10.srt",
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%",
+   "duration": 2.21,
+   "w": [
+    [
+     0.109,
+     0.374
+    ],
+    [
+     0.388,
+     0.521
+    ],
+    [
+     0.535,
+     0.653
+    ],
+    [
+     0.668,
+     1.182
+    ]
+   ]
   }
  },
- "generated": "2026-12-31T09:03:07+00:00",
+ "generated": "2027-01-01T14:47:55+00:00",
  "engine": "edge-tts",
  "rate": "-5%",
  "preferTts": false

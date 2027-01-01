@@ -340,6 +340,7 @@ input[type=range]{min-height:var(--tap)}
   <div class="grid">
     <button class="cat" id="cat-shadow"><span class="ic">🗣️</span><span class="ct">Shadowing</span><span class="cd">Frases e conversas para ouvir, repetir e gravar.</span></button>
     <button class="cat" id="cat-grammar"><span class="ic">✏️</span><span class="ct">Gramática</span><span class="cd">Exercícios do A1 ao C1 e biblioteca de livros.</span></button>
+    <button class="cat" id="cat-begin"><span class="ic">🌱</span><span class="ct">Iniciantes</span><span class="cd">Cores, números e frases básicas, com exercícios.</span></button>
     <button class="cat" id="cat-reading"><span class="ic">🧠</span><span class="ct">Vocabulário e leitura</span><span class="cd">Palavras novas por dia e artigos em inglês.</span></button>
     <button class="cat" id="cat-games"><span class="ic">🎮</span><span class="ct">Jogos</span><span class="cd">SVO Drop, Caça-palavras, Word Chain e Sentence Rush.</span></button>
     <button class="cat" id="cat-career"><span class="ic">💼</span><span class="ct">Carreira</span><span class="cd">Dicas, treino de entrevista e shadowing para vagas em inglês.</span></button>
@@ -702,7 +703,7 @@ var PROG_KEY="svo_progress_v1";
 function progLoad(){
   var o=null;try{o=JSON.parse(localStorage.getItem(PROG_KEY)||"null")}catch(e){}
   if(!o||o.v!==1)o={v:1};
-  o.phrases=o.phrases||{};o.grammar=o.grammar||{};o.convs=o.convs||{};o.cdays=o.cdays||{};o.ctips=o.ctips||{};o.cq=o.cq||{};return o;
+  o.phrases=o.phrases||{};o.grammar=o.grammar||{};o.convs=o.convs||{};o.cdays=o.cdays||{};o.ctips=o.ctips||{};o.cq=o.cq||{};o.beg=o.beg||{};return o;
 }
 var PROG=progLoad();
 function progSave(){try{localStorage.setItem(PROG_KEY,JSON.stringify(PROG))}catch(e){}}
@@ -3335,6 +3336,7 @@ function showHub(k){
   var box=$("hubbox");box.innerHTML="";
   var items=H.items.slice();
   if(k==="shadow"&&retryCount()>0)items.push(["🔁","Repetir erros",retryCount()+" frases para repetir, com o áudio de IA.",openRetry]);
+  if(k==="shadow")box.appendChild(shadowTutorial());
   if(k==="career")cTrackBar(box);
   items.forEach(function(it){
     var b=el("button","cat");b.appendChild(el("span","ic",it[0]));b.appendChild(el("span","ct",it[1]));
@@ -3344,6 +3346,7 @@ function showHub(k){
 }
 $("cat-shadow").onclick=function(){showHub("shadow")};
 $("cat-grammar").onclick=function(){showHub("grammar")};
+$("cat-begin").onclick=function(){showHub("begin")};
 $("cat-reading").onclick=function(){showHub("reading")};
 $("cat-games").onclick=showGame;
 $("cat-career").onclick=function(){showHub("career")};
@@ -3837,6 +3840,138 @@ function cDay(d){
   }
   box.appendChild(el("p","sub",s.ok?"✓ Dia concluído. Volte amanhã para o próximo.":"Complete os passos para concluir o dia."));
 }
+
+/* ---- Shadowing: short tutorial at the top of the tab ---- */
+function shadowTutorial(){
+  var d=el("div","rule");d.appendChild(el("b",null,"Como funciona o shadowing"));
+  ["1. Ouça a frase inteira, sem ler.","2. Repita logo depois, no mesmo ritmo e com a mesma melodia.","3. Não trave tentando traduzir: foque no som, não em cada palavra.","4. Seja constante: 10 minutos por dia valem mais do que 1 hora de vez em quando."].forEach(function(t){d.appendChild(el("div",null,t))});
+  return d;
+}
+/* ============ Iniciantes: modules, 15 exercises each, and the learning path ============ */
+var BEGIN={"mods": [{"id": "cores", "ic": "🎨", "t": "Cores", "kind": "word", "ex": {"id": "in-cores-ex", "text": "Aqui estão as cores mais usadas em inglês. Para dizer a cor de algo, use “It is” mais a cor. Por exemplo, “It is red” quer dizer “É vermelho”. Ouça cada cor e repita em voz alta."}, "items": [{"id": "in-cores-01", "en": "red", "pt": "vermelho", "b": null}, {"id": "in-cores-02", "en": "blue", "pt": "azul", "b": null}, {"id": "in-cores-03", "en": "green", "pt": "verde", "b": null}, {"id": "in-cores-04", "en": "yellow", "pt": "amarelo", "b": null}, {"id": "in-cores-05", "en": "black", "pt": "preto", "b": null}, {"id": "in-cores-06", "en": "white", "pt": "branco", "b": null}, {"id": "in-cores-07", "en": "orange", "pt": "laranja", "b": null}, {"id": "in-cores-08", "en": "pink", "pt": "rosa", "b": null}, {"id": "in-cores-09", "en": "purple", "pt": "roxo", "b": null}, {"id": "in-cores-10", "en": "brown", "pt": "marrom", "b": null}], "sh": [{"id": "in-cores-sh-1", "en": "It is red.", "pt": "É vermelho.", "lvl": "A1"}, {"id": "in-cores-sh-2", "en": "It is blue.", "pt": "É azul.", "lvl": "A1"}, {"id": "in-cores-sh-3", "en": "It is green.", "pt": "É verde.", "lvl": "A1"}, {"id": "in-cores-sh-4", "en": "It is yellow.", "pt": "É amarelo.", "lvl": "A1"}, {"id": "in-cores-sh-5", "en": "It is black.", "pt": "É preto.", "lvl": "A1"}]}, {"id": "numeros", "ic": "🔢", "t": "Números", "kind": "word", "ex": {"id": "in-numeros-ex", "text": "Vamos aprender os números de zero a dez. Ouça com atenção e repita na ordem: zero, um, dois, e assim por diante. Números são muito úteis para falar de idade, preço e horas."}, "items": [{"id": "in-numeros-01", "en": "zero", "pt": "zero", "b": null}, {"id": "in-numeros-02", "en": "one", "pt": "um", "b": null}, {"id": "in-numeros-03", "en": "two", "pt": "dois", "b": null}, {"id": "in-numeros-04", "en": "three", "pt": "três", "b": null}, {"id": "in-numeros-05", "en": "four", "pt": "quatro", "b": null}, {"id": "in-numeros-06", "en": "five", "pt": "cinco", "b": null}, {"id": "in-numeros-07", "en": "six", "pt": "seis", "b": null}, {"id": "in-numeros-08", "en": "seven", "pt": "sete", "b": null}, {"id": "in-numeros-09", "en": "eight", "pt": "oito", "b": null}, {"id": "in-numeros-10", "en": "nine", "pt": "nove", "b": null}, {"id": "in-numeros-11", "en": "ten", "pt": "dez", "b": null}], "sh": [{"id": "in-numeros-sh-1", "en": "One, two, three.", "pt": "Um, dois, três.", "lvl": "A1"}, {"id": "in-numeros-sh-2", "en": "Three, four, five.", "pt": "Três, quatro, cinco.", "lvl": "A1"}, {"id": "in-numeros-sh-3", "en": "Six, seven, eight.", "pt": "Seis, sete, oito.", "lvl": "A1"}, {"id": "in-numeros-sh-4", "en": "Nine, ten.", "pt": "Nove, dez.", "lvl": "A1"}, {"id": "in-numeros-sh-5", "en": "One, two, three, four, five.", "pt": "Um, dois, três, quatro, cinco.", "lvl": "A1"}]}, {"id": "basicas", "ic": "💬", "t": "Palavras Básicas", "kind": "word", "ex": {"id": "in-basicas-ex", "text": "Estas são palavras que você usa todos os dias: sim, não, por favor, obrigado. Aprenda o som de cada uma. Com elas, você já consegue ser educado e pedir ajuda."}, "items": [{"id": "in-basicas-01", "en": "yes", "pt": "sim", "b": null}, {"id": "in-basicas-02", "en": "no", "pt": "não", "b": null}, {"id": "in-basicas-03", "en": "please", "pt": "por favor", "b": null}, {"id": "in-basicas-04", "en": "thank you", "pt": "obrigado", "b": null}, {"id": "in-basicas-05", "en": "sorry", "pt": "desculpe", "b": null}, {"id": "in-basicas-06", "en": "excuse me", "pt": "com licença", "b": null}, {"id": "in-basicas-07", "en": "help", "pt": "ajuda", "b": null}, {"id": "in-basicas-08", "en": "water", "pt": "água", "b": null}, {"id": "in-basicas-09", "en": "food", "pt": "comida", "b": null}, {"id": "in-basicas-10", "en": "good", "pt": "bom", "b": null}, {"id": "in-basicas-11", "en": "bad", "pt": "ruim", "b": null}, {"id": "in-basicas-12", "en": "friend", "pt": "amigo", "b": null}], "sh": [{"id": "in-basicas-sh-1", "en": "Yes, please.", "pt": "Sim, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-2", "en": "No, thank you.", "pt": "Não, obrigado.", "lvl": "A1"}, {"id": "in-basicas-sh-3", "en": "Excuse me, please.", "pt": "Com licença, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-4", "en": "Water, please.", "pt": "Água, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-5", "en": "Help, please.", "pt": "Ajuda, por favor.", "lvl": "A1"}]}, {"id": "dias", "ic": "📅", "t": "Dias da Semana", "kind": "word", "ex": {"id": "in-dias-ex", "text": "A semana tem sete dias. Em inglês, os dias da semana começam sempre com letra maiúscula. Aprenda também as palavras hoje, amanhã e ontem."}, "items": [{"id": "in-dias-01", "en": "Monday", "pt": "segunda-feira", "b": null}, {"id": "in-dias-02", "en": "Tuesday", "pt": "terça-feira", "b": null}, {"id": "in-dias-03", "en": "Wednesday", "pt": "quarta-feira", "b": null}, {"id": "in-dias-04", "en": "Thursday", "pt": "quinta-feira", "b": null}, {"id": "in-dias-05", "en": "Friday", "pt": "sexta-feira", "b": null}, {"id": "in-dias-06", "en": "Saturday", "pt": "sábado", "b": null}, {"id": "in-dias-07", "en": "Sunday", "pt": "domingo", "b": null}, {"id": "in-dias-08", "en": "today", "pt": "hoje", "b": null}, {"id": "in-dias-09", "en": "tomorrow", "pt": "amanhã", "b": null}, {"id": "in-dias-10", "en": "yesterday", "pt": "ontem", "b": null}], "sh": []}, {"id": "objetos", "ic": "🏠", "t": "Objetos do Dia a Dia", "kind": "word", "ex": {"id": "in-objetos-ex", "text": "Estes são objetos que você vê todos os dias, em casa e na rua. Ouça o nome de cada um e, se puder, aponte para o objeto enquanto repete."}, "items": [{"id": "in-objetos-01", "en": "book", "pt": "livro", "b": null}, {"id": "in-objetos-02", "en": "phone", "pt": "celular", "b": null}, {"id": "in-objetos-03", "en": "key", "pt": "chave", "b": null}, {"id": "in-objetos-04", "en": "bag", "pt": "bolsa", "b": null}, {"id": "in-objetos-05", "en": "table", "pt": "mesa", "b": null}, {"id": "in-objetos-06", "en": "chair", "pt": "cadeira", "b": null}, {"id": "in-objetos-07", "en": "door", "pt": "porta", "b": null}, {"id": "in-objetos-08", "en": "window", "pt": "janela", "b": null}, {"id": "in-objetos-09", "en": "cup", "pt": "xícara", "b": null}, {"id": "in-objetos-10", "en": "pen", "pt": "caneta", "b": null}, {"id": "in-objetos-11", "en": "bed", "pt": "cama", "b": null}, {"id": "in-objetos-12", "en": "clock", "pt": "relógio", "b": null}], "sh": []}, {"id": "apresentacoes", "ic": "🙋", "t": "Apresentações", "kind": "phrase", "ex": {"id": "in-apresentacoes-ex", "text": "Para se apresentar, use frases curtas. “My name is” quer dizer “meu nome é”, e “I am” quer dizer “eu sou”. Repita cada frase em voz alta e troque o nome pelo seu."}, "items": [{"id": "in-apresentacoes-01", "en": "My name is Ana.", "pt": "Meu nome é Ana.", "b": "name"}, {"id": "in-apresentacoes-02", "en": "I am Ana.", "pt": "Eu sou a Ana.", "b": "am"}, {"id": "in-apresentacoes-03", "en": "I am from Brazil.", "pt": "Eu sou do Brasil.", "b": "from"}, {"id": "in-apresentacoes-04", "en": "I am a student.", "pt": "Eu sou estudante.", "b": "student"}, {"id": "in-apresentacoes-05", "en": "I am a nurse.", "pt": "Eu sou enfermeiro.", "b": "nurse"}, {"id": "in-apresentacoes-06", "en": "Nice to meet you.", "pt": "Prazer em conhecer você.", "b": "meet"}, {"id": "in-apresentacoes-07", "en": "What is your name?", "pt": "Qual é o seu nome?", "b": "name"}, {"id": "in-apresentacoes-08", "en": "Where are you from?", "pt": "De onde você é?", "b": "from"}, {"id": "in-apresentacoes-09", "en": "I live in Brazil.", "pt": "Eu moro no Brasil.", "b": "live"}, {"id": "in-apresentacoes-10", "en": "I speak Portuguese.", "pt": "Eu falo português.", "b": "speak"}], "sh": []}, {"id": "cumprimentos", "ic": "👋", "t": "Cumprimentos", "kind": "phrase", "ex": {"id": "in-cumprimentos-ex", "text": "Cumprimentar bem é o primeiro passo de qualquer conversa. Aprenda a dizer olá, bom dia, boa tarde e tchau. Preste atenção: good night se diz ao se despedir para dormir."}, "items": [{"id": "in-cumprimentos-01", "en": "Hello.", "pt": "Olá.", "b": null}, {"id": "in-cumprimentos-02", "en": "Hi.", "pt": "Oi.", "b": null}, {"id": "in-cumprimentos-03", "en": "Good morning.", "pt": "Bom dia.", "b": "morning"}, {"id": "in-cumprimentos-04", "en": "Good afternoon.", "pt": "Boa tarde.", "b": "afternoon"}, {"id": "in-cumprimentos-05", "en": "Good evening.", "pt": "Boa noite, ao chegar.", "b": "evening"}, {"id": "in-cumprimentos-06", "en": "Good night.", "pt": "Boa noite, ao dormir.", "b": "night"}, {"id": "in-cumprimentos-07", "en": "Goodbye.", "pt": "Tchau.", "b": null}, {"id": "in-cumprimentos-08", "en": "See you later.", "pt": "Até mais tarde.", "b": "later"}, {"id": "in-cumprimentos-09", "en": "How are you?", "pt": "Como vai você?", "b": "are"}, {"id": "in-cumprimentos-10", "en": "I am fine, thank you.", "pt": "Estou bem, obrigado.", "b": "fine"}], "sh": []}, {"id": "pedidos", "ic": "🛎️", "t": "Pedidos", "kind": "phrase", "ex": {"id": "in-pedidos-ex", "text": "Para pedir algo com educação, use “please”, que quer dizer “por favor”, e “I would like”, que quer dizer “eu gostaria”. Com estas frases você pede comida, bebida e ajuda."}, "items": [{"id": "in-pedidos-01", "en": "Water, please.", "pt": "Água, por favor.", "b": "water"}, {"id": "in-pedidos-02", "en": "A coffee, please.", "pt": "Um café, por favor.", "b": "coffee"}, {"id": "in-pedidos-03", "en": "I would like a tea.", "pt": "Eu gostaria de um chá.", "b": "tea"}, {"id": "in-pedidos-04", "en": "Can I have the menu?", "pt": "Posso ver o cardápio?", "b": "menu"}, {"id": "in-pedidos-05", "en": "The bill, please.", "pt": "A conta, por favor.", "b": "bill"}, {"id": "in-pedidos-06", "en": "Can you help me?", "pt": "Você pode me ajudar?", "b": "help"}, {"id": "in-pedidos-07", "en": "I need help.", "pt": "Preciso de ajuda.", "b": "need"}, {"id": "in-pedidos-08", "en": "How much is it?", "pt": "Quanto custa?", "b": "much"}, {"id": "in-pedidos-09", "en": "More water, please.", "pt": "Mais água, por favor.", "b": "more"}, {"id": "in-pedidos-10", "en": "I want this one.", "pt": "Eu quero este.", "b": "want"}], "sh": []}, {"id": "perguntas", "ic": "❓", "t": "Perguntas Simples", "kind": "phrase", "ex": {"id": "in-perguntas-ex", "text": "As perguntas em inglês começam com palavras-chave: what, que quer dizer o quê, who, quem, e where, onde. Ouça a melodia de cada pergunta: a voz costuma subir no final."}, "items": [{"id": "in-perguntas-01", "en": "What is this?", "pt": "O que é isto?", "b": "what"}, {"id": "in-perguntas-02", "en": "Who is that?", "pt": "Quem é aquele?", "b": "who"}, {"id": "in-perguntas-03", "en": "Where is the bathroom?", "pt": "Onde fica o banheiro?", "b": "where"}, {"id": "in-perguntas-04", "en": "What time is it?", "pt": "Que horas são?", "b": "time"}, {"id": "in-perguntas-05", "en": "How old are you?", "pt": "Quantos anos você tem?", "b": "old"}, {"id": "in-perguntas-06", "en": "Do you speak English?", "pt": "Você fala inglês?", "b": "speak"}, {"id": "in-perguntas-07", "en": "Can you repeat, please?", "pt": "Pode repetir, por favor?", "b": "repeat"}, {"id": "in-perguntas-08", "en": "What day is it today?", "pt": "Que dia é hoje?", "b": "day"}, {"id": "in-perguntas-09", "en": "Is this your bag?", "pt": "Esta bolsa é sua?", "b": "bag"}, {"id": "in-perguntas-10", "en": "Where is the door?", "pt": "Onde fica a porta?", "b": "door"}], "sh": []}]};
+var BEG_N=15;
+function beginMod(id){var r=null;BEGIN.mods.forEach(function(m){if(m.id===id)r=m});return r}
+function beginP(id){return PROG.beg[id]||(PROG.beg[id]={n:0,best:0,fin:false,cur:null})}
+function beginState(m){var P=PROG.beg[m.id];if(!P)return "todo";if(P.fin)return "done";return (P.n>0||(P.cur&&P.cur.i>0))?"doing":"todo"}
+function beginDesc(m){
+  var P=PROG.beg[m.id],s=beginState(m),extra=m.sh.length?" + shadowing":"";
+  if(s==="done")return "✓ Concluído · melhor "+P.best+"/"+BEG_N+extra;
+  if(s==="doing")return "Em andamento · "+Math.max(P.n,P.cur?P.cur.i:0)+"/"+BEG_N+" respondidas";
+  return "Explicação com áudio + "+BEG_N+" exercícios"+extra;
+}
+function beginRng(seed){var x=2166136261,i;for(i=0;i<seed.length;i++){x^=seed.charCodeAt(i);x=Math.imul(x,16777619)}return function(){x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)%100000/100000}}
+function beginShuffle(a,r){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+/* 15 fixed questions per module: listen and choose the meaning, Portuguese -> English, English -> Portuguese, and fill the blank in phrase modules */
+function beginQs(m){
+  var r=beginRng(m.id),it=m.items,order=beginShuffle(it.map(function(_,i){return i}),r),k=0,qs=[],phrase=m.kind==="phrase";
+  var plan=phrase?["A","B","C","D","A","B","D","C","A","D","B","A","D","C","B"]:["A","B","C","A","B","C","A","B","C","A","B","C","A","B","C"];
+  var withB=it.filter(function(x){return x.b}),dorder=beginShuffle(withB.map(function(_,i){return i}),r),dk=0;
+  function opts3(x,field){
+    var out=[x[field]];beginShuffle(it.filter(function(y){return y[field]!==x[field]}),r).forEach(function(y){if(out.length<3&&out.indexOf(y[field])<0)out.push(y[field])});
+    var s=beginShuffle(out,r);return {o:s,a:s.indexOf(x[field])};
+  }
+  plan.forEach(function(t){
+    var x=t==="D"?withB[dorder[dk++%dorder.length]]:it[order[k++%order.length]],q,o;
+    if(t==="A"){o=opts3(x,"pt");q={t:t,p:"Ouça e escolha o significado.",au:x,o:o.o,a:o.a,fb:x.en+" = "+x.pt}}
+    else if(t==="B"){o=opts3(x,"en");q={t:t,p:"Como se diz “"+x.pt+"” em inglês?",o:o.o,a:o.a,fb:x.en+" = "+x.pt}}
+    else if(t==="C"){o=opts3(x,"pt");q={t:t,p:"O que significa “"+x.en+"”?",o:o.o,a:o.a,fb:x.en+" = "+x.pt}}
+    else{
+      var out=[x.b];beginShuffle(withB.filter(function(y){return y.b.toLowerCase()!==x.b.toLowerCase()}),r).forEach(function(y){if(out.length<3&&out.indexOf(y.b)<0)out.push(y.b)});
+      var s=beginShuffle(out,r);
+      q={t:t,p:"Complete a frase: "+x.en.replace(new RegExp("\\b"+x.b+"\\b","i"),"___"),sub:x.pt,au:x,noauto:true,o:s,a:s.indexOf(x.b),fb:x.en+" = "+x.pt};
+    }
+    qs.push(q);
+  });
+  return qs;
+}
+function beginModule(id){
+  var m=beginMod(id),box=cOpen(function(){showHub("begin")},"Iniciantes"),P=beginP(id);
+  box.appendChild(el("h2","h2",m.ic+" "+m.t));
+  box.appendChild(el("div","rule",m.ex.text));
+  box.appendChild(cRow(cBtn("🔊 Ouvir a explicação","sec",function(){msay(m.ex.id,m.ex.text)})));
+  box.appendChild(el("div","lvh",m.kind==="word"?"Palavras":"Frases"));
+  m.items.forEach(function(it){
+    var b=el("button","sec","🔊 "+it.en);b.style.cssText="display:block;text-align:left;margin:6px 0 0;padding:8px 12px;font-size:14px;width:100%";
+    b.onclick=function(){msay(it.id,it.en)};box.appendChild(b);box.appendChild(el("div","sub",it.pt));
+  });
+  var s=beginState(m),rows=[cBtn(s==="doing"?"🎯 Continuar exercícios":"🎯 Exercícios ("+BEG_N+")","main",function(){beginExercise(m,false)})];
+  if(m.sh.length)rows.push(cBtn("🎧 Shadowing básico ("+m.sh.length+" frases)","sec",function(){cPlay(m.sh,function(){beginModule(id)})}));
+  box.appendChild(cRow.apply(null,rows));
+  if(m.sh.length)box.appendChild(el("p","sub","As frases de shadowing usam só o que você viu neste módulo."+progTxt(m.sh)));
+  if(s==="done")box.appendChild(el("p","sub","✓ Concluído. Melhor pontuação: "+P.best+" de "+BEG_N+"."));
+}
+function beginExercise(m,fresh){
+  var P=beginP(m.id),qs=beginQs(m);
+  if(fresh||P.fin||!P.cur||P.cur.i<=0||P.cur.i>=qs.length)P.cur={i:0,ok:0};
+  progSave();beginAsk(m,qs);
+}
+function beginAsk(m,qs){
+  var P=beginP(m.id),box=cOpen(function(){beginModule(m.id)},m.t);
+  if(!P.cur){beginModule(m.id);return}
+  var i=P.cur.i;
+  if(i>=qs.length){
+    var sc=P.cur.ok;P.best=Math.max(P.best||0,sc);P.last=sc;P.fin=true;P.n=qs.length;P.cur=null;progSave();
+    box.appendChild(el("h2","h2",m.ic+" "+m.t));
+    box.appendChild(el("div","qt","Você acertou "+sc+" de "+qs.length+"."));
+    box.appendChild(el("p","sub",sc>=12?"Muito bem! Você já domina este módulo.":(sc>=8?"Bom trabalho! Ouça a explicação de novo e tente melhorar.":"Sem pressa: ouça a explicação e repita em voz alta. Depois tente de novo.")));
+    box.appendChild(el("p","sub","Melhor pontuação: "+P.best+" de "+qs.length+"."));
+    var idx=BEGIN.mods.indexOf(m),nx=BEGIN.mods[idx+1],rows=[cBtn("Refazer","main",function(){beginExercise(m,true)}),cBtn("← Módulo","sec",function(){beginModule(m.id)})];
+    if(nx)rows.push(cBtn("Próximo: "+nx.t+" →","sec",function(){beginModule(nx.id)}));
+    box.appendChild(cRow.apply(null,rows));
+    if(m.sh.length)box.appendChild(cRow(cBtn("🎧 Praticar o shadowing deste módulo","sec",function(){cPlay(m.sh,function(){beginModule(m.id)})})));
+    return;
+  }
+  var q=qs[i];
+  box.appendChild(el("div","sub","Pergunta "+(i+1)+" de "+qs.length+" · acertos: "+P.cur.ok));
+  var pg=el("div","prog"),bar=document.createElement("i");bar.style.width=Math.round(i/qs.length*100)+"%";pg.appendChild(bar);box.appendChild(pg);
+  box.appendChild(el("div","qt",q.p));
+  if(q.sub)box.appendChild(el("p","sub",q.sub));
+  if(q.au){box.appendChild(cRow(cBtn("🔊 Ouvir","sec",function(){msay(q.au.id,q.au.en)})));if(q.t==="A"&&!q.noauto)msay(q.au.id,q.au.en)}
+  var fb=el("div","fb"),nx2=el("button","main",i+1<qs.length?"Próxima →":"Ver resultado");nx2.hidden=true;
+  var done=false,opts=[];
+  q.o.forEach(function(o,k){
+    var b=el("button","opt",o);opts.push(b);
+    b.onclick=function(){
+      if(done)return;done=true;opts[q.a].classList.add("ok");
+      var right=k===q.a;if(right){P.cur.ok++;fb.textContent="✓ Correto! "+q.fb}else{b.classList.add("bad");fb.textContent="✗ Quase. "+q.fb}
+      P.cur.i=i+1;P.n=Math.max(P.n||0,P.cur.i);progSave();   /* progress is saved after every answer */
+      nx2.hidden=false;
+    };
+    box.appendChild(b);
+  });
+  box.appendChild(fb);
+  nx2.onclick=function(){beginAsk(m,qs)};
+  box.appendChild(cRow(nx2));
+}
+/* ---- learning path: finished, in progress and next steps ---- */
+function beginSteps(){
+  var steps=BEGIN.mods.map(function(m){
+    var P=PROG.beg[m.id],s=beginState(m);
+    return {ic:m.ic,t:m.t,s:s,prog:s==="doing"?Math.max(P.n,P.cur?P.cur.i:0)+"/"+BEG_N:"",open:function(){beginModule(m.id)}};
+  });
+  var a2=AIPH.A2,na=a2.filter(function(p){return PROG.phrases[p.id]}).length;
+  steps.push({ic:"🗣️",t:"Shadowing: frases do dia a dia",s:na>=a2.length?"done":(na>0?"doing":"todo"),prog:na>0&&na<a2.length?na+"/"+a2.length:"",open:function(){cPlay(a2,beginTrail)}});
+  var g=[GRAM[0],GRAM[1]].filter(function(t){return t}),ng=g.filter(function(t){return PROG.grammar[t.title]}).length;
+  steps.push({ic:"✏️",t:"Gramática A1: to be e presente simples",s:ng>=g.length?"done":(ng>0?"doing":"todo"),prog:ng>0&&ng<g.length?ng+"/"+g.length:"",open:showGram});
+  var nextSet=false;
+  steps.forEach(function(x){x.next=false;if(x.s==="todo"&&!nextSet){x.next=true;nextSet=true}});
+  return steps;
+}
+function beginTrail(){
+  var box=cOpen(function(){showHub("begin")},"Iniciantes"),steps=beginSteps();
+  var d=steps.filter(function(x){return x.s==="done"}).length,g=steps.filter(function(x){return x.s==="doing"}).length,n=steps.length-d-g;
+  box.appendChild(el("h2","h2","Minha trilha"));
+  box.appendChild(el("p","sub",d+" concluídas · "+g+" em andamento · "+n+" próximas"));
+  var pg=el("div","prog"),bar=document.createElement("i");bar.style.width=Math.round(d/steps.length*100)+"%";pg.appendChild(bar);box.appendChild(pg);
+  box.appendChild(el("div","lvh","Iniciantes"));
+  steps.forEach(function(x,k){
+    if(k===BEGIN.mods.length)box.appendChild(el("div","lvh","Depois"));
+    var b=el("button","cat");b.appendChild(el("span","ic",x.ic));b.appendChild(el("span","ct",(x.s==="done"?"✓ ":"")+x.t));
+    b.appendChild(el("span","cd",x.s==="done"?"Concluído":(x.s==="doing"?"Em andamento"+(x.prog?" · "+x.prog:""):(x.next?"→ Próxima etapa":"○ A seguir"))));
+    b.onclick=x.open;box.appendChild(b);
+  });
+}
+HUBS.begin={t:"Iniciantes",items:[["🧭","Minha trilha",function(){var s=beginSteps(),d=s.filter(function(x){return x.s==="done"}).length;return d+" de "+s.length+" etapas concluídas. Veja o que vem a seguir."},beginTrail]].concat(BEGIN.mods.map(function(m){return [m.ic,m.t,function(){return beginDesc(m)},function(){beginModule(m.id)}]}))};
 $("cat-gram").onclick=showGram;$("cat-lib").onclick=showLib;
 $("gramback").onclick=showMenu;$("libback").onclick=showMenu;
 applyAppVol();showMenu();renderGoal();audioStatus();

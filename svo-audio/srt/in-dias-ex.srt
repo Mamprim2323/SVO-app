@@ -1,0 +1,19 @@
+1
+00:00:00,103 --> 00:00:01,916
+A semana tem sete dias.
+
+2
+00:00:02,145 --> 00:00:04,879
+Em inglês, os dias da semana começam sempre
+
+3
+00:00:04,842 --> 00:00:06,063
+com letra maiúscula.
+
+4
+00:00:06,289 --> 00:00:08,313
+Aprenda também as palavras hoje,
+
+5
+00:00:08,355 --> 00:00:09,458
+amanhã e ontem.

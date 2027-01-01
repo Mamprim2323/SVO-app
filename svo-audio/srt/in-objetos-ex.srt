@@ -1,0 +1,15 @@
+1
+00:00:00,103 --> 00:00:02,534
+Estes são objetos que você vê todos os
+
+2
+00:00:02,497 --> 00:00:04,166
+dias, em casa e na rua.
+
+3
+00:00:04,395 --> 00:00:06,089
+Ouça o nome de cada um e,
+
+4
+00:00:06,066 --> 00:00:09,339
+se puder, aponte para o objeto enquanto repete.

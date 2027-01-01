@@ -1,0 +1,19 @@
+1
+00:00:00,103 --> 00:00:02,363
+Vamos aprender os números de zero a dez.
+
+2
+00:00:02,326 --> 00:00:05,482
+Ouça com atenção e repita na ordem: zero,
+
+3
+00:00:05,524 --> 00:00:07,692
+um, dois, e assim por diante.
+
+4
+00:00:07,921 --> 00:00:10,497
+Números são muito úteis para falar de idade,
+
+5
+00:00:10,513 --> 00:00:11,524
+preço e horas.

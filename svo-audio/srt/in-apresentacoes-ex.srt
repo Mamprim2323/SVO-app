@@ -1,0 +1,23 @@
+1
+00:00:00,103 --> 00:00:01,192
+Para se apresentar,
+
+2
+00:00:01,379 --> 00:00:02,824
+use frases curtas.
+
+3
+00:00:03,053 --> 00:00:05,195
+“My name is” quer dizer “meu nome é”,
+
+4
+00:00:05,526 --> 00:00:07,168
+e “I am” quer dizer “eu sou”.
+
+5
+00:00:07,395 --> 00:00:09,918
+Repita cada frase em voz alta e troque
+
+6
+00:00:09,882 --> 00:00:10,892
+o nome pelo seu.

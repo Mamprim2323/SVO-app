@@ -29025,6 +29025,1196 @@
    "pt": "fio de metal",
    "native": false,
    "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "in-cores-ex",
+   "kind": "begin-explain",
+   "group": "cores",
+   "text": "Aqui estão as cores mais usadas em inglês. Para dizer a cor de algo, use “It is” mais a cor. Por exemplo, “It is red” quer dizer “É vermelho”. Ouça cada cor e repita em voz alta.",
+   "pt": "Aqui estão as cores mais usadas em inglês. Para dizer a cor de algo, use “It is” mais a cor. Por exemplo, “It is red” quer dizer “É vermelho”. Ouça cada cor e repita em voz alta.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-cores-01",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "red",
+   "pt": "vermelho",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-02",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "blue",
+   "pt": "azul",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-03",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "green",
+   "pt": "verde",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-04",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "yellow",
+   "pt": "amarelo",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-05",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "black",
+   "pt": "preto",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-06",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "white",
+   "pt": "branco",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-07",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "orange",
+   "pt": "laranja",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-08",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "pink",
+   "pt": "rosa",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-09",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "purple",
+   "pt": "roxo",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-10",
+   "kind": "begin-word",
+   "group": "cores",
+   "text": "brown",
+   "pt": "marrom",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-sh-1",
+   "kind": "begin-shadow",
+   "group": "cores",
+   "text": "It is red.",
+   "pt": "É vermelho.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-sh-2",
+   "kind": "begin-shadow",
+   "group": "cores",
+   "text": "It is blue.",
+   "pt": "É azul.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-sh-3",
+   "kind": "begin-shadow",
+   "group": "cores",
+   "text": "It is green.",
+   "pt": "É verde.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-sh-4",
+   "kind": "begin-shadow",
+   "group": "cores",
+   "text": "It is yellow.",
+   "pt": "É amarelo.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cores-sh-5",
+   "kind": "begin-shadow",
+   "group": "cores",
+   "text": "It is black.",
+   "pt": "É preto.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-ex",
+   "kind": "begin-explain",
+   "group": "numeros",
+   "text": "Vamos aprender os números de zero a dez. Ouça com atenção e repita na ordem: zero, um, dois, e assim por diante. Números são muito úteis para falar de idade, preço e horas.",
+   "pt": "Vamos aprender os números de zero a dez. Ouça com atenção e repita na ordem: zero, um, dois, e assim por diante. Números são muito úteis para falar de idade, preço e horas.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-numeros-01",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "zero",
+   "pt": "zero",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-02",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "one",
+   "pt": "um",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-03",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "two",
+   "pt": "dois",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-04",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "three",
+   "pt": "três",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-05",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "four",
+   "pt": "quatro",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-06",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "five",
+   "pt": "cinco",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-07",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "six",
+   "pt": "seis",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-08",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "seven",
+   "pt": "sete",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-09",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "eight",
+   "pt": "oito",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-10",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "nine",
+   "pt": "nove",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-11",
+   "kind": "begin-word",
+   "group": "numeros",
+   "text": "ten",
+   "pt": "dez",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-sh-1",
+   "kind": "begin-shadow",
+   "group": "numeros",
+   "text": "One, two, three.",
+   "pt": "Um, dois, três.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-sh-2",
+   "kind": "begin-shadow",
+   "group": "numeros",
+   "text": "Three, four, five.",
+   "pt": "Três, quatro, cinco.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-sh-3",
+   "kind": "begin-shadow",
+   "group": "numeros",
+   "text": "Six, seven, eight.",
+   "pt": "Seis, sete, oito.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-sh-4",
+   "kind": "begin-shadow",
+   "group": "numeros",
+   "text": "Nine, ten.",
+   "pt": "Nove, dez.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-numeros-sh-5",
+   "kind": "begin-shadow",
+   "group": "numeros",
+   "text": "One, two, three, four, five.",
+   "pt": "Um, dois, três, quatro, cinco.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-ex",
+   "kind": "begin-explain",
+   "group": "basicas",
+   "text": "Estas são palavras que você usa todos os dias: sim, não, por favor, obrigado. Aprenda o som de cada uma. Com elas, você já consegue ser educado e pedir ajuda.",
+   "pt": "Estas são palavras que você usa todos os dias: sim, não, por favor, obrigado. Aprenda o som de cada uma. Com elas, você já consegue ser educado e pedir ajuda.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-basicas-01",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "yes",
+   "pt": "sim",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-02",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "no",
+   "pt": "não",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-03",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "please",
+   "pt": "por favor",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-04",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "thank you",
+   "pt": "obrigado",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-05",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "sorry",
+   "pt": "desculpe",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-06",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "excuse me",
+   "pt": "com licença",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-07",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "help",
+   "pt": "ajuda",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-08",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "water",
+   "pt": "água",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-09",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "food",
+   "pt": "comida",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-10",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "good",
+   "pt": "bom",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-11",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "bad",
+   "pt": "ruim",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-12",
+   "kind": "begin-word",
+   "group": "basicas",
+   "text": "friend",
+   "pt": "amigo",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-sh-1",
+   "kind": "begin-shadow",
+   "group": "basicas",
+   "text": "Yes, please.",
+   "pt": "Sim, por favor.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-sh-2",
+   "kind": "begin-shadow",
+   "group": "basicas",
+   "text": "No, thank you.",
+   "pt": "Não, obrigado.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-sh-3",
+   "kind": "begin-shadow",
+   "group": "basicas",
+   "text": "Excuse me, please.",
+   "pt": "Com licença, por favor.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-sh-4",
+   "kind": "begin-shadow",
+   "group": "basicas",
+   "text": "Water, please.",
+   "pt": "Água, por favor.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-basicas-sh-5",
+   "kind": "begin-shadow",
+   "group": "basicas",
+   "text": "Help, please.",
+   "pt": "Ajuda, por favor.",
+   "native": false,
+   "voice": "en-US-AriaNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-ex",
+   "kind": "begin-explain",
+   "group": "dias",
+   "text": "A semana tem sete dias. Em inglês, os dias da semana começam sempre com letra maiúscula. Aprenda também as palavras hoje, amanhã e ontem.",
+   "pt": "A semana tem sete dias. Em inglês, os dias da semana começam sempre com letra maiúscula. Aprenda também as palavras hoje, amanhã e ontem.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-dias-01",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Monday",
+   "pt": "segunda-feira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-02",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Tuesday",
+   "pt": "terça-feira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-03",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Wednesday",
+   "pt": "quarta-feira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-04",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Thursday",
+   "pt": "quinta-feira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-05",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Friday",
+   "pt": "sexta-feira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-06",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Saturday",
+   "pt": "sábado",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-07",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "Sunday",
+   "pt": "domingo",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-08",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "today",
+   "pt": "hoje",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-09",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "tomorrow",
+   "pt": "amanhã",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-dias-10",
+   "kind": "begin-word",
+   "group": "dias",
+   "text": "yesterday",
+   "pt": "ontem",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-ex",
+   "kind": "begin-explain",
+   "group": "objetos",
+   "text": "Estes são objetos que você vê todos os dias, em casa e na rua. Ouça o nome de cada um e, se puder, aponte para o objeto enquanto repete.",
+   "pt": "Estes são objetos que você vê todos os dias, em casa e na rua. Ouça o nome de cada um e, se puder, aponte para o objeto enquanto repete.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-objetos-01",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "book",
+   "pt": "livro",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-02",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "phone",
+   "pt": "celular",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-03",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "key",
+   "pt": "chave",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-04",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "bag",
+   "pt": "bolsa",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-05",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "table",
+   "pt": "mesa",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-06",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "chair",
+   "pt": "cadeira",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-07",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "door",
+   "pt": "porta",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-08",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "window",
+   "pt": "janela",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-09",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "cup",
+   "pt": "xícara",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-10",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "pen",
+   "pt": "caneta",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-11",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "bed",
+   "pt": "cama",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-objetos-12",
+   "kind": "begin-word",
+   "group": "objetos",
+   "text": "clock",
+   "pt": "relógio",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-ex",
+   "kind": "begin-explain",
+   "group": "apresentacoes",
+   "text": "Para se apresentar, use frases curtas. “My name is” quer dizer “meu nome é”, e “I am” quer dizer “eu sou”. Repita cada frase em voz alta e troque o nome pelo seu.",
+   "pt": "Para se apresentar, use frases curtas. “My name is” quer dizer “meu nome é”, e “I am” quer dizer “eu sou”. Repita cada frase em voz alta e troque o nome pelo seu.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-apresentacoes-01",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "My name is Ana.",
+   "pt": "Meu nome é Ana.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-02",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I am Ana.",
+   "pt": "Eu sou a Ana.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-03",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I am from Brazil.",
+   "pt": "Eu sou do Brasil.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-04",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I am a student.",
+   "pt": "Eu sou estudante.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-05",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I am a nurse.",
+   "pt": "Eu sou enfermeiro.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-06",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "Nice to meet you.",
+   "pt": "Prazer em conhecer você.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-07",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "What is your name?",
+   "pt": "Qual é o seu nome?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-08",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "Where are you from?",
+   "pt": "De onde você é?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-09",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I live in Brazil.",
+   "pt": "Eu moro no Brasil.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-apresentacoes-10",
+   "kind": "begin-phrase",
+   "group": "apresentacoes",
+   "text": "I speak Portuguese.",
+   "pt": "Eu falo português.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-ex",
+   "kind": "begin-explain",
+   "group": "cumprimentos",
+   "text": "Cumprimentar bem é o primeiro passo de qualquer conversa. Aprenda a dizer olá, bom dia, boa tarde e tchau. Preste atenção: good night se diz ao se despedir para dormir.",
+   "pt": "Cumprimentar bem é o primeiro passo de qualquer conversa. Aprenda a dizer olá, bom dia, boa tarde e tchau. Preste atenção: good night se diz ao se despedir para dormir.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-cumprimentos-01",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Hello.",
+   "pt": "Olá.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-02",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Hi.",
+   "pt": "Oi.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-03",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Good morning.",
+   "pt": "Bom dia.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-04",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Good afternoon.",
+   "pt": "Boa tarde.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-05",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Good evening.",
+   "pt": "Boa noite, ao chegar.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-06",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Good night.",
+   "pt": "Boa noite, ao dormir.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-07",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "Goodbye.",
+   "pt": "Tchau.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-08",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "See you later.",
+   "pt": "Até mais tarde.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-09",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "How are you?",
+   "pt": "Como vai você?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-cumprimentos-10",
+   "kind": "begin-phrase",
+   "group": "cumprimentos",
+   "text": "I am fine, thank you.",
+   "pt": "Estou bem, obrigado.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-ex",
+   "kind": "begin-explain",
+   "group": "pedidos",
+   "text": "Para pedir algo com educação, use “please”, que quer dizer “por favor”, e “I would like”, que quer dizer “eu gostaria”. Com estas frases você pede comida, bebida e ajuda.",
+   "pt": "Para pedir algo com educação, use “please”, que quer dizer “por favor”, e “I would like”, que quer dizer “eu gostaria”. Com estas frases você pede comida, bebida e ajuda.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-pedidos-01",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "Water, please.",
+   "pt": "Água, por favor.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-02",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "A coffee, please.",
+   "pt": "Um café, por favor.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-03",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "I would like a tea.",
+   "pt": "Eu gostaria de um chá.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-04",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "Can I have the menu?",
+   "pt": "Posso ver o cardápio?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-05",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "The bill, please.",
+   "pt": "A conta, por favor.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-06",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "Can you help me?",
+   "pt": "Você pode me ajudar?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-07",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "I need help.",
+   "pt": "Preciso de ajuda.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-08",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "How much is it?",
+   "pt": "Quanto custa?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-09",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "More water, please.",
+   "pt": "Mais água, por favor.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-pedidos-10",
+   "kind": "begin-phrase",
+   "group": "pedidos",
+   "text": "I want this one.",
+   "pt": "Eu quero este.",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-ex",
+   "kind": "begin-explain",
+   "group": "perguntas",
+   "text": "As perguntas em inglês começam com palavras-chave: what, que quer dizer o quê, who, quem, e where, onde. Ouça a melodia de cada pergunta: a voz costuma subir no final.",
+   "pt": "As perguntas em inglês começam com palavras-chave: what, que quer dizer o quê, who, quem, e where, onde. Ouça a melodia de cada pergunta: a voz costuma subir no final.",
+   "native": false,
+   "voice": "pt-BR-FranciscaNeural",
+   "rate": "-5%"
+  },
+  {
+   "id": "in-perguntas-01",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "What is this?",
+   "pt": "O que é isto?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-02",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Who is that?",
+   "pt": "Quem é aquele?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-03",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Where is the bathroom?",
+   "pt": "Onde fica o banheiro?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-04",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "What time is it?",
+   "pt": "Que horas são?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-05",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "How old are you?",
+   "pt": "Quantos anos você tem?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-06",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Do you speak English?",
+   "pt": "Você fala inglês?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-07",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Can you repeat, please?",
+   "pt": "Pode repetir, por favor?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-08",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "What day is it today?",
+   "pt": "Que dia é hoje?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-09",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Is this your bag?",
+   "pt": "Esta bolsa é sua?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
+  },
+  {
+   "id": "in-perguntas-10",
+   "kind": "begin-phrase",
+   "group": "perguntas",
+   "text": "Where is the door?",
+   "pt": "Onde fica a porta?",
+   "native": false,
+   "voice": "en-US-JennyNeural",
+   "rate": "-15%"
   }
  ]
 }

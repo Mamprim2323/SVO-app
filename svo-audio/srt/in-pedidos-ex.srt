@@ -1,0 +1,23 @@
+1
+00:00:00,103 --> 00:00:01,916
+Para pedir algo com educação,
+
+2
+00:00:01,984 --> 00:00:04,139
+use “please”, que quer dizer “por favor”,
+
+3
+00:00:04,326 --> 00:00:05,350
+e “I would like”,
+
+4
+00:00:05,339 --> 00:00:07,008
+que quer dizer “eu gostaria”.
+
+5
+00:00:07,237 --> 00:00:09,366
+Com estas frases você pede comida,
+
+6
+00:00:09,342 --> 00:00:10,589
+bebida e ajuda.

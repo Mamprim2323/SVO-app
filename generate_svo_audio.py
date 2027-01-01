@@ -184,7 +184,7 @@ async def render_item(item, voices, args, synth):
     audio_all, times_all, offset = b"", [], 0.0
     ok_times = True
     for text, voice in zip(texts, voices):
-        data, bounds = await synth(text, voice, args.rate)
+        data, bounds = await synth(text, voice, item.get("rate") or args.rate)   # an item may carry its own rate (slower for beginners)
         dur = mp3_duration(data, (bounds[-1][1] + 0.2) if bounds else 1.0)
         t = align_tokens(text, bounds, offset)
         if t is None:
@@ -220,12 +220,15 @@ async def main_async(args):
     with open(content_path, encoding="utf-8") as fh:
         items = json.load(fh)["items"]
     aliases = {"ai-phrases": "ai-phrase", "ai-convs": "ai-conversation", "ai-conversations": "ai-conversation",
-               "ws": "wordsearch", "caca-palavras": "wordsearch", "wc": "wordchain", "word-chain": "wordchain"}
+               "ws": "wordsearch", "caca-palavras": "wordsearch", "wc": "wordchain", "word-chain": "wordchain",
+               "iniciantes": "beginner"}
     kinds = {aliases.get(k.strip(), k.strip()) for k in args.only.split(",")} if args.only else None
     if kinds and "ai" in kinds:  # --only ai = AI phrases + AI conversations
         kinds |= {"ai-phrase", "ai-conversation"}
     if kinds and "career" in kinds:  # --only career = interview phrases, questions, model answers (whole and sentence by sentence) and the two interviews
         kinds |= {"career-phrase", "career-question", "career-answer", "career-answer-part", "career-conversation"}
+    if kinds and "beginner" in kinds:  # --only beginner = Iniciantes: explanations (pt-BR), words, phrases and the basic shadowing phrases
+        kinds |= {"begin-explain", "begin-word", "begin-phrase", "begin-shadow"}
     if kinds and "games" in kinds:  # --only games = word search terms + SVO Drop sentences + Word Chain words
         kinds |= {"wordsearch", "drop", "wordchain"}
     wanted = {i.strip() for i in args.ids.split(",")} if args.ids else None
@@ -282,12 +285,13 @@ async def main_async(args):
     async def work(pos, n, item):
         nonlocal done, failed, skipped
         voices = pick_voice(item, n, args, valid)
+        rate = item.get("rate") or args.rate
         sig = fnv1a(item["text"])
         prev = manifest["items"].get(item["id"])
         mp3 = os.path.join(out_dir, "audio", item["id"] + ".mp3")
         srt = os.path.join(out_dir, "srt", item["id"] + ".srt")
         if (prev and not args.force and prev.get("h") == sig and prev.get("voice") == "+".join(voices)
-                and prev.get("rate") == args.rate and os.path.exists(mp3) and os.path.exists(srt)):
+                and prev.get("rate") == rate and os.path.exists(mp3) and os.path.exists(srt)):
             skipped += 1
             return
         async with sem:
@@ -303,7 +307,7 @@ async def main_async(args):
         with open(srt, "w", encoding="utf-8") as fh:
             fh.write(srt_text)
         entry = {"text": item["text"], "h": sig, "audio": "audio/%s.mp3" % item["id"], "srt": "srt/%s.srt" % item["id"],
-                 "voice": "+".join(voices), "rate": args.rate, "duration": round(dur, 2)}
+                 "voice": "+".join(voices), "rate": rate, "duration": round(dur, 2)}
         if times:
             entry["w"] = times
         manifest["items"][item["id"]] = entry
@@ -326,7 +330,7 @@ def main():
     ap = argparse.ArgumentParser(description="Pre-generate SVO audio (.mp3), subtitles (.srt) and manifest.json with Edge TTS.")
     ap.add_argument("--content", help="path to svo-content.json (default: next to this script)")
     ap.add_argument("--out", help="output folder (default: svo-audio next to this script)")
-    ap.add_argument("--only", help="comma list: phrase,essential,conversation,vocab,ai-phrases,ai-convs,wordsearch (ws),drop,wordchain (wc),career  or an essential group: daily,travel,work  (ai = ai-phrases + ai-convs, games = wordsearch + drop)")
+    ap.add_argument("--only", help="comma list: phrase,essential,conversation,vocab,ai-phrases,ai-convs,wordsearch (ws),drop,wordchain (wc),career,beginner (iniciantes)  or an essential group: daily,travel,work  (ai = ai-phrases + ai-convs, games = wordsearch + drop)")
     ap.add_argument("--ids", help="comma list of ids to (re)generate, e.g. es-travel-01,cv1-001")
     ap.add_argument("--limit", type=int, help="generate only the first N items (good for a quick test)")
     ap.add_argument("--voice", help="force one voice for everything, e.g. en-US-AriaNeural")
