@@ -80028,9 +80028,3711 @@
      1.182
     ]
    ]
+  },
+  "slang-no-worries-w": {
+   "text": "no worries",
+   "h": "bd6d0843",
+   "audio": "audio/slang-no-worries-w.mp3",
+   "srt": "srt/slang-no-worries-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.94,
+   "w": [
+    [
+     0.103,
+     0.405
+    ],
+    [
+     0.418,
+     1.011
+    ]
+   ]
+  },
+  "slang-hang-out-w": {
+   "text": "hang out",
+   "h": "a704ec0d",
+   "audio": "audio/slang-hang-out-w.mp3",
+   "srt": "srt/slang-hang-out-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     0.932
+    ]
+   ]
+  },
+  "slang-no-worries-1": {
+   "text": "“Sorry I’m late!” “No worries, we just sat down.”",
+   "h": "dec98174",
+   "audio": "audio/slang-no-worries-1.mp3",
+   "srt": "srt/slang-no-worries-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 5.23,
+   "w": [
+    [
+     0.103,
+     0.603
+    ],
+    [
+     0.616,
+     0.747
+    ],
+    [
+     0.761,
+     1.182
+    ],
+    [
+     2.092,
+     2.395
+    ],
+    [
+     2.408,
+     2.868
+    ],
+    [
+     3.026,
+     3.158
+    ],
+    [
+     3.171,
+     3.46
+    ],
+    [
+     3.474,
+     3.803
+    ],
+    [
+     3.816,
+     4.303
+    ]
+   ]
+  },
+  "slang-catch-up-w": {
+   "text": "catch up",
+   "h": "f7688769",
+   "audio": "audio/slang-catch-up-w.mp3",
+   "srt": "srt/slang-catch-up-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.458
+    ],
+    [
+     0.471,
+     0.892
+    ]
+   ]
+  },
+  "slang-hang-out-1": {
+   "text": "Do you want to hang out after work on Friday?",
+   "h": "ecf0a774",
+   "audio": "audio/slang-hang-out-1.mp3",
+   "srt": "srt/slang-hang-out-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.41,
+   "w": [
+    [
+     0.103,
+     0.195
+    ],
+    [
+     0.208,
+     0.313
+    ],
+    [
+     0.326,
+     0.524
+    ],
+    [
+     0.537,
+     0.603
+    ],
+    [
+     0.629,
+     0.918
+    ],
+    [
+     0.932,
+     1.129
+    ],
+    [
+     1.142,
+     1.484
+    ],
+    [
+     1.511,
+     1.761
+    ],
+    [
+     1.774,
+     1.905
+    ],
+    [
+     1.932,
+     2.471
+    ]
+   ]
+  },
+  "slang-catch-up-1": {
+   "text": "We should grab a coffee and catch up sometime.",
+   "h": "bfea3497",
+   "audio": "audio/slang-catch-up-1.mp3",
+   "srt": "srt/slang-catch-up-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.5,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.458
+    ],
+    [
+     0.471,
+     0.774
+    ],
+    [
+     0.787,
+     0.853
+    ],
+    [
+     0.866,
+     1.326
+    ],
+    [
+     1.339,
+     1.458
+    ],
+    [
+     1.471,
+     1.774
+    ],
+    [
+     1.787,
+     1.905
+    ],
+    [
+     1.918,
+     2.576
+    ]
+   ]
+  },
+  "slang-grab-a-bite-w": {
+   "text": "grab a bite",
+   "h": "dd897036",
+   "audio": "audio/slang-grab-a-bite-w.mp3",
+   "srt": "srt/slang-grab-a-bite-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.94,
+   "w": [
+    [
+     0.103,
+     0.458
+    ],
+    [
+     0.484,
+     0.563
+    ],
+    [
+     0.589,
+     1.037
+    ]
+   ]
+  },
+  "slang-grab-a-bite-1": {
+   "text": "Do you want to grab a bite before the movie?",
+   "h": "992b4700",
+   "audio": "audio/slang-grab-a-bite-1.mp3",
+   "srt": "srt/slang-grab-a-bite-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.22,
+   "w": [
+    [
+     0.103,
+     0.208
+    ],
+    [
+     0.221,
+     0.313
+    ],
+    [
+     0.326,
+     0.524
+    ],
+    [
+     0.537,
+     0.616
+    ],
+    [
+     0.642,
+     0.918
+    ],
+    [
+     0.932,
+     1.011
+    ],
+    [
+     1.037,
+     1.3
+    ],
+    [
+     1.313,
+     1.668
+    ],
+    [
+     1.695,
+     1.787
+    ],
+    [
+     1.813,
+     2.261
+    ]
+   ]
+  },
+  "slang-i-m-beat-w": {
+   "text": "I’m beat",
+   "h": "b9a1f562",
+   "audio": "audio/slang-i-m-beat-w.mp3",
+   "srt": "srt/slang-i-m-beat-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.866
+    ]
+   ]
+  },
+  "slang-i-m-beat-1": {
+   "text": "I’m beat. I think I’ll just go to bed early tonight.",
+   "h": "e6d2e351",
+   "audio": "audio/slang-i-m-beat-1.mp3",
+   "srt": "srt/slang-i-m-beat-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.92,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.866
+    ],
+    [
+     1.776,
+     1.934
+    ],
+    [
+     1.947,
+     2.224
+    ],
+    [
+     2.237,
+     2.342
+    ],
+    [
+     2.355,
+     2.605
+    ],
+    [
+     2.618,
+     2.75
+    ],
+    [
+     2.763,
+     2.882
+    ],
+    [
+     2.895,
+     3.105
+    ],
+    [
+     3.118,
+     3.395
+    ],
+    [
+     3.408,
+     4.0
+    ]
+   ]
+  },
+  "slang-hit-the-sack-w": {
+   "text": "hit the sack",
+   "h": "f1a10a4d",
+   "audio": "audio/slang-hit-the-sack-w.mp3",
+   "srt": "srt/slang-hit-the-sack-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 2.04,
+   "w": [
+    [
+     0.103,
+     0.392
+    ],
+    [
+     0.418,
+     0.55
+    ],
+    [
+     0.576,
+     1.103
+    ]
+   ]
+  },
+  "slang-hit-the-sack-1": {
+   "text": "It’s almost midnight. I’m going to hit the sack.",
+   "h": "a8e80132",
+   "audio": "audio/slang-hit-the-sack-1.mp3",
+   "srt": "srt/slang-hit-the-sack-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.82,
+   "w": [
+    [
+     0.103,
+     0.366
+    ],
+    [
+     0.392,
+     0.879
+    ],
+    [
+     0.905,
+     1.537
+    ],
+    [
+     2.447,
+     2.684
+    ],
+    [
+     2.697,
+     2.934
+    ],
+    [
+     2.947,
+     3.013
+    ],
+    [
+     3.026,
+     3.263
+    ],
+    [
+     3.289,
+     3.421
+    ],
+    [
+     3.447,
+     3.908
+    ]
+   ]
+  },
+  "slang-a-piece-of-cake-w": {
+   "text": "a piece of cake",
+   "h": "bfdbdb95",
+   "audio": "audio/slang-a-piece-of-cake-w.mp3",
+   "srt": "srt/slang-a-piece-of-cake-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.14,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.576
+    ],
+    [
+     0.589,
+     0.708
+    ],
+    [
+     0.721,
+     1.221
+    ]
+   ]
+  },
+  "slang-a-piece-of-cake-1": {
+   "text": "The test was a piece of cake. I finished in twenty minutes.",
+   "h": "026b7fe7",
+   "audio": "audio/slang-a-piece-of-cake-1.mp3",
+   "srt": "srt/slang-a-piece-of-cake-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 5.42,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.3,
+     0.721
+    ],
+    [
+     0.734,
+     0.879
+    ],
+    [
+     0.892,
+     0.958
+    ],
+    [
+     0.971,
+     1.247
+    ],
+    [
+     1.261,
+     1.366
+    ],
+    [
+     1.379,
+     1.879
+    ],
+    [
+     2.789,
+     2.96
+    ],
+    [
+     2.974,
+     3.46
+    ],
+    [
+     3.474,
+     3.566
+    ],
+    [
+     3.579,
+     3.908
+    ],
+    [
+     3.921,
+     4.487
+    ]
+   ]
+  },
+  "slang-my-bad-w": {
+   "text": "my bad",
+   "h": "f6c335fc",
+   "audio": "audio/slang-my-bad-w.mp3",
+   "srt": "srt/slang-my-bad-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.366
+    ],
+    [
+     0.392,
+     0.853
+    ]
+   ]
+  },
+  "slang-my-bad-1": {
+   "text": "Oh, my bad. I thought that seat was free.",
+   "h": "aeb2353a",
+   "audio": "audio/slang-my-bad-1.mp3",
+   "srt": "srt/slang-my-bad-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.7,
+   "w": [
+    [
+     0.103,
+     0.432
+    ],
+    [
+     0.655,
+     0.8
+    ],
+    [
+     0.826,
+     1.261
+    ],
+    [
+     2.184,
+     2.355
+    ],
+    [
+     2.368,
+     2.605
+    ],
+    [
+     2.632,
+     2.803
+    ],
+    [
+     2.816,
+     3.066
+    ],
+    [
+     3.092,
+     3.276
+    ],
+    [
+     3.303,
+     3.776
+    ]
+   ]
+  },
+  "slang-bummer-w": {
+   "text": "bummer",
+   "h": "f6196049",
+   "audio": "audio/slang-bummer-w.mp3",
+   "srt": "srt/slang-bummer-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.642
+    ]
+   ]
+  },
+  "slang-bummer-1": {
+   "text": "You missed the concert? What a bummer.",
+   "h": "58a250cc",
+   "audio": "audio/slang-bummer-1.mp3",
+   "srt": "srt/slang-bummer-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.03,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.3,
+     0.603
+    ],
+    [
+     0.616,
+     0.708
+    ],
+    [
+     0.721,
+     1.353
+    ],
+    [
+     2.263,
+     2.553
+    ],
+    [
+     2.566,
+     2.632
+    ],
+    [
+     2.645,
+     3.105
+    ]
+   ]
+  },
+  "slang-chill-out-w": {
+   "text": "chill out",
+   "h": "3c0f71f1",
+   "audio": "audio/slang-chill-out-w.mp3",
+   "srt": "srt/slang-chill-out-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.432
+    ],
+    [
+     0.445,
+     0.866
+    ]
+   ]
+  },
+  "slang-chill-out-1": {
+   "text": "Just chill out. We have plenty of time.",
+   "h": "097d8857",
+   "audio": "audio/slang-chill-out-1.mp3",
+   "srt": "srt/slang-chill-out-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.44,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     0.721
+    ],
+    [
+     0.747,
+     1.103
+    ],
+    [
+     2.013,
+     2.237
+    ],
+    [
+     2.263,
+     2.474
+    ],
+    [
+     2.5,
+     2.921
+    ],
+    [
+     2.947,
+     3.039
+    ],
+    [
+     3.066,
+     3.513
+    ]
+   ]
+  },
+  "slang-i-m-down-w": {
+   "text": "I’m down",
+   "h": "056d8252",
+   "audio": "audio/slang-i-m-down-w.mp3",
+   "srt": "srt/slang-i-m-down-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.353
+    ],
+    [
+     0.366,
+     0.905
+    ]
+   ]
+  },
+  "slang-i-m-down-1": {
+   "text": "Pizza tonight? Yeah, I’m down.",
+   "h": "1ac595e7",
+   "audio": "audio/slang-i-m-down-1.mp3",
+   "srt": "srt/slang-i-m-down-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.25,
+   "w": [
+    [
+     0.103,
+     0.484
+    ],
+    [
+     0.497,
+     1.076
+    ],
+    [
+     1.987,
+     2.342
+    ],
+    [
+     2.566,
+     2.789
+    ],
+    [
+     2.803,
+     3.329
+    ]
+   ]
+  },
+  "slang-for-real-w": {
+   "text": "for real",
+   "h": "1a5f9ecc",
+   "audio": "audio/slang-for-real-w.mp3",
+   "srt": "srt/slang-for-real-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.9,
+   "w": [
+    [
+     0.103,
+     0.471
+    ],
+    [
+     0.484,
+     0.971
+    ]
+   ]
+  },
+  "slang-for-real-1": {
+   "text": "You got the job? For real?",
+   "h": "87bf2e6d",
+   "audio": "audio/slang-for-real-1.mp3",
+   "srt": "srt/slang-for-real-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.79,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.313,
+     0.511
+    ],
+    [
+     0.537,
+     0.642
+    ],
+    [
+     0.655,
+     1.089
+    ],
+    [
+     2.026,
+     2.395
+    ],
+    [
+     2.421,
+     2.868
+    ]
+   ]
+  },
+  "slang-dude-w": {
+   "text": "dude",
+   "h": "b93efc45",
+   "audio": "audio/slang-dude-w.mp3",
+   "srt": "srt/slang-dude-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.668
+    ]
+   ]
+  },
+  "slang-dude-1": {
+   "text": "Dude, you won’t believe what just happened.",
+   "h": "9e034e24",
+   "audio": "audio/slang-dude-1.mp3",
+   "srt": "srt/slang-dude-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.36,
+   "w": [
+    [
+     0.103,
+     0.524
+    ],
+    [
+     0.668,
+     0.813
+    ],
+    [
+     0.826,
+     1.076
+    ],
+    [
+     1.089,
+     1.432
+    ],
+    [
+     1.445,
+     1.576
+    ],
+    [
+     1.589,
+     1.813
+    ],
+    [
+     1.826,
+     2.418
+    ]
+   ]
+  },
+  "slang-gonna-w": {
+   "text": "gonna",
+   "h": "1f3cf7c6",
+   "audio": "audio/slang-gonna-w.mp3",
+   "srt": "srt/slang-gonna-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.682
+    ]
+   ]
+  },
+  "slang-gonna-1": {
+   "text": "I’m gonna call her tonight and explain everything.",
+   "h": "96535d5c",
+   "audio": "audio/slang-gonna-1.mp3",
+   "srt": "srt/slang-gonna-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.6,
+   "w": [
+    [
+     0.103,
+     0.326
+    ],
+    [
+     0.353,
+     0.603
+    ],
+    [
+     0.616,
+     0.879
+    ],
+    [
+     0.905,
+     1.037
+    ],
+    [
+     1.063,
+     1.445
+    ],
+    [
+     1.471,
+     1.576
+    ],
+    [
+     1.603,
+     2.089
+    ],
+    [
+     2.116,
+     2.655
+    ]
+   ]
+  },
+  "slang-a-buck-w": {
+   "text": "a buck",
+   "h": "36be837b",
+   "audio": "audio/slang-a-buck-w.mp3",
+   "srt": "srt/slang-a-buck-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.76
+    ]
+   ]
+  },
+  "slang-a-buck-1": {
+   "text": "That jacket only cost me fifty bucks.",
+   "h": "10c24eb3",
+   "audio": "audio/slang-a-buck-1.mp3",
+   "srt": "srt/slang-a-buck-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.6,
+   "w": [
+    [
+     0.103,
+     0.405
+    ],
+    [
+     0.418,
+     0.932
+    ],
+    [
+     0.945,
+     1.208
+    ],
+    [
+     1.221,
+     1.589
+    ],
+    [
+     1.603,
+     1.721
+    ],
+    [
+     1.734,
+     2.103
+    ],
+    [
+     2.116,
+     2.682
+    ]
+   ]
+  },
+  "slang-wiped-out-w": {
+   "text": "wiped out",
+   "h": "53e1e7e6",
+   "audio": "audio/slang-wiped-out-w.mp3",
+   "srt": "srt/slang-wiped-out-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.537
+    ],
+    [
+     0.55,
+     0.958
+    ]
+   ]
+  },
+  "slang-wiped-out-1": {
+   "text": "After the hike, we were completely wiped out.",
+   "h": "1c246e17",
+   "audio": "audio/slang-wiped-out-1.mp3",
+   "srt": "srt/slang-wiped-out-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.65,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     0.55
+    ],
+    [
+     0.563,
+     0.892
+    ],
+    [
+     1.142,
+     1.261
+    ],
+    [
+     1.287,
+     1.445
+    ],
+    [
+     1.471,
+     2.01
+    ],
+    [
+     2.037,
+     2.366
+    ],
+    [
+     2.379,
+     2.695
+    ]
+   ]
+  },
+  "slang-ghost-w": {
+   "text": "ghost",
+   "h": "784003d0",
+   "audio": "audio/slang-ghost-w.mp3",
+   "srt": "srt/slang-ghost-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.747
+    ]
+   ]
+  },
+  "slang-ghost-1": {
+   "text": "He ghosted me after our second date.",
+   "h": "27cee710",
+   "audio": "audio/slang-ghost-1.mp3",
+   "srt": "srt/slang-ghost-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.12,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.708
+    ],
+    [
+     0.721,
+     0.879
+    ],
+    [
+     0.892,
+     1.234
+    ],
+    [
+     1.247,
+     1.366
+    ],
+    [
+     1.379,
+     1.747
+    ],
+    [
+     1.761,
+     2.208
+    ]
+   ]
+  },
+  "slang-vibe-w": {
+   "text": "vibe",
+   "h": "bd9e09f9",
+   "audio": "audio/slang-vibe-w.mp3",
+   "srt": "srt/slang-vibe-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.708
+    ]
+   ]
+  },
+  "slang-vibe-1": {
+   "text": "I love the vibe of this place. It’s so relaxed.",
+   "h": "dfd8b727",
+   "audio": "audio/slang-vibe-1.mp3",
+   "srt": "srt/slang-vibe-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.97,
+   "w": [
+    [
+     0.103,
+     0.274
+    ],
+    [
+     0.287,
+     0.589
+    ],
+    [
+     0.616,
+     0.721
+    ],
+    [
+     0.747,
+     1.037
+    ],
+    [
+     1.063,
+     1.155
+    ],
+    [
+     1.182,
+     1.366
+    ],
+    [
+     1.379,
+     1.866
+    ],
+    [
+     2.789,
+     3.053
+    ],
+    [
+     3.079,
+     3.289
+    ],
+    [
+     3.316,
+     4.026
+    ]
+   ]
+  },
+  "slang-no-cap-w": {
+   "text": "no cap",
+   "h": "2cd81e56",
+   "audio": "audio/slang-no-cap-w.mp3",
+   "srt": "srt/slang-no-cap-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.405
+    ],
+    [
+     0.418,
+     0.945
+    ]
+   ]
+  },
+  "slang-no-cap-1": {
+   "text": "That was the best burger I’ve ever had, no cap.",
+   "h": "7207ca94",
+   "audio": "audio/slang-no-cap-1.mp3",
+   "srt": "srt/slang-no-cap-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.98,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.537
+    ],
+    [
+     0.55,
+     0.655
+    ],
+    [
+     0.668,
+     1.011
+    ],
+    [
+     1.024,
+     1.392
+    ],
+    [
+     1.405,
+     1.55
+    ],
+    [
+     1.563,
+     1.826
+    ],
+    [
+     1.839,
+     2.089
+    ],
+    [
+     2.313,
+     2.537
+    ],
+    [
+     2.55,
+     3.076
+    ]
+   ]
+  },
+  "slang-salty-w": {
+   "text": "salty",
+   "h": "74c6db68",
+   "audio": "audio/slang-salty-w.mp3",
+   "srt": "srt/slang-salty-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.8
+    ]
+   ]
+  },
+  "slang-salty-1": {
+   "text": "He’s still salty about losing the match.",
+   "h": "ec9b566c",
+   "audio": "audio/slang-salty-1.mp3",
+   "srt": "srt/slang-salty-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.24,
+   "w": [
+    [
+     0.103,
+     0.326
+    ],
+    [
+     0.353,
+     0.603
+    ],
+    [
+     0.629,
+     1.024
+    ],
+    [
+     1.05,
+     1.339
+    ],
+    [
+     1.366,
+     1.695
+    ],
+    [
+     1.721,
+     1.813
+    ],
+    [
+     1.839,
+     2.3
+    ]
+   ]
+  },
+  "slang-gg-w": {
+   "text": "GG",
+   "h": "59d0eb33",
+   "audio": "audio/slang-gg-w.mp3",
+   "srt": "srt/slang-gg-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.892
+    ]
+   ]
+  },
+  "slang-gg-1": {
+   "text": "GG, that was a close one!",
+   "h": "3f897043",
+   "audio": "audio/slang-gg-1.mp3",
+   "srt": "srt/slang-gg-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.95,
+   "w": [
+    [
+     0.103,
+     0.721
+    ],
+    [
+     0.892,
+     1.063
+    ],
+    [
+     1.076,
+     1.208
+    ],
+    [
+     1.221,
+     1.287
+    ],
+    [
+     1.3,
+     1.629
+    ],
+    [
+     1.642,
+     2.011
+    ]
+   ]
+  },
+  "slang-noob-w": {
+   "text": "noob",
+   "h": "94ab5a17",
+   "audio": "audio/slang-noob-w.mp3",
+   "srt": "srt/slang-noob-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.668
+    ]
+   ]
+  },
+  "slang-noob-1": {
+   "text": "Don’t worry. Everyone is a noob at the beginning.",
+   "h": "1f3a86af",
+   "audio": "audio/slang-noob-1.mp3",
+   "srt": "srt/slang-noob-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.78,
+   "w": [
+    [
+     0.103,
+     0.392
+    ],
+    [
+     0.418,
+     0.945
+    ],
+    [
+     1.868,
+     2.408
+    ],
+    [
+     2.434,
+     2.566
+    ],
+    [
+     2.592,
+     2.645
+    ],
+    [
+     2.658,
+     3.013
+    ],
+    [
+     3.039,
+     3.145
+    ],
+    [
+     3.171,
+     3.276
+    ],
+    [
+     3.289,
+     3.855
+    ]
+   ]
+  },
+  "slang-lag-w": {
+   "text": "lag",
+   "h": "5f608e3b",
+   "audio": "audio/slang-lag-w.mp3",
+   "srt": "srt/slang-lag-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.787
+    ]
+   ]
+  },
+  "slang-lag-1": {
+   "text": "I lost because of the lag, not because I’m bad!",
+   "h": "ed147506",
+   "audio": "audio/slang-lag-1.mp3",
+   "srt": "srt/slang-lag-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.1,
+   "w": [
+    [
+     0.103,
+     0.247
+    ],
+    [
+     0.261,
+     0.695
+    ],
+    [
+     0.708,
+     1.037
+    ],
+    [
+     1.05,
+     1.116
+    ],
+    [
+     1.129,
+     1.234
+    ],
+    [
+     1.247,
+     1.655
+    ],
+    [
+     1.905,
+     2.168
+    ],
+    [
+     2.182,
+     2.511
+    ],
+    [
+     2.524,
+     2.695
+    ],
+    [
+     2.708,
+     3.195
+    ]
+   ]
+  },
+  "slang-grind-w": {
+   "text": "grind",
+   "h": "4a95de15",
+   "audio": "audio/slang-grind-w.mp3",
+   "srt": "srt/slang-grind-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.76
+    ]
+   ]
+  },
+  "slang-grind-1": {
+   "text": "I’ve been grinding for hours to reach level fifty.",
+   "h": "b1b3901a",
+   "audio": "audio/slang-grind-1.mp3",
+   "srt": "srt/slang-grind-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.7,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.326,
+     0.471
+    ],
+    [
+     0.497,
+     0.945
+    ],
+    [
+     0.971,
+     1.168
+    ],
+    [
+     1.195,
+     1.524
+    ],
+    [
+     1.55,
+     1.655
+    ],
+    [
+     1.682,
+     1.918
+    ],
+    [
+     1.945,
+     2.247
+    ],
+    [
+     2.261,
+     2.774
+    ]
+   ]
+  },
+  "slang-afk-w": {
+   "text": "AFK",
+   "h": "bc7a392f",
+   "audio": "audio/slang-afk-w.mp3",
+   "srt": "srt/slang-afk-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.04,
+   "w": [
+    [
+     0.103,
+     1.116
+    ]
+   ]
+  },
+  "slang-clutch-w": {
+   "text": "clutch",
+   "h": "a2897150",
+   "audio": "audio/slang-clutch-w.mp3",
+   "srt": "srt/slang-clutch-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.747
+    ]
+   ]
+  },
+  "slang-afk-1": {
+   "text": "Give me five minutes. I’m going to be AFK.",
+   "h": "b44db0cc",
+   "audio": "audio/slang-afk-1.mp3",
+   "srt": "srt/slang-afk-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.85,
+   "w": [
+    [
+     0.103,
+     0.339
+    ],
+    [
+     0.353,
+     0.497
+    ],
+    [
+     0.511,
+     0.839
+    ],
+    [
+     0.853,
+     1.445
+    ],
+    [
+     2.368,
+     2.553
+    ],
+    [
+     2.566,
+     2.816
+    ],
+    [
+     2.829,
+     2.908
+    ],
+    [
+     2.921,
+     3.092
+    ],
+    [
+     3.105,
+     3.921
+    ]
+   ]
+  },
+  "slang-clutch-1": {
+   "text": "That last shot was so clutch!",
+   "h": "14e36d61",
+   "audio": "audio/slang-clutch-1.mp3",
+   "srt": "srt/slang-clutch-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 2.76,
+   "w": [
+    [
+     0.103,
+     0.339
+    ],
+    [
+     0.353,
+     0.616
+    ],
+    [
+     0.642,
+     0.905
+    ],
+    [
+     0.918,
+     1.076
+    ],
+    [
+     1.103,
+     1.313
+    ],
+    [
+     1.326,
+     1.826
+    ]
+   ]
+  },
+  "slang-nerf-w": {
+   "text": "nerf",
+   "h": "4ece7cc4",
+   "audio": "audio/slang-nerf-w.mp3",
+   "srt": "srt/slang-nerf-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.747
+    ]
+   ]
+  },
+  "slang-troll-w": {
+   "text": "troll",
+   "h": "b68a10bc",
+   "audio": "audio/slang-troll-w.mp3",
+   "srt": "srt/slang-troll-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.747
+    ]
+   ]
+  },
+  "slang-nerf-1": {
+   "text": "They nerfed my favorite character in the new update.",
+   "h": "ea69dff3",
+   "audio": "audio/slang-nerf-1.mp3",
+   "srt": "srt/slang-nerf-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.79,
+   "w": [
+    [
+     0.103,
+     0.3
+    ],
+    [
+     0.313,
+     0.655
+    ],
+    [
+     0.668,
+     0.826
+    ],
+    [
+     0.839,
+     1.287
+    ],
+    [
+     1.3,
+     1.826
+    ],
+    [
+     1.839,
+     1.932
+    ],
+    [
+     1.945,
+     2.011
+    ],
+    [
+     2.024,
+     2.221
+    ],
+    [
+     2.234,
+     2.879
+    ]
+   ]
+  },
+  "slang-binge-watch-w": {
+   "text": "binge-watch",
+   "h": "e095a8d8",
+   "audio": "audio/slang-binge-watch-w.mp3",
+   "srt": "srt/slang-binge-watch-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.94,
+   "w": [
+    [
+     0.103,
+     1.037
+    ]
+   ]
+  },
+  "slang-troll-1": {
+   "text": "Don’t feed the trolls. Just ignore their comments.",
+   "h": "6f10be20",
+   "audio": "audio/slang-troll-1.mp3",
+   "srt": "srt/slang-troll-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.78,
+   "w": [
+    [
+     0.103,
+     0.392
+    ],
+    [
+     0.418,
+     0.695
+    ],
+    [
+     0.721,
+     0.813
+    ],
+    [
+     0.826,
+     1.405
+    ],
+    [
+     2.329,
+     2.671
+    ],
+    [
+     2.697,
+     3.026
+    ],
+    [
+     3.039,
+     3.197
+    ],
+    [
+     3.224,
+     3.855
+    ]
+   ]
+  },
+  "slang-binge-watch-1": {
+   "text": "I binge-watched the whole season in two days.",
+   "h": "4bba75b7",
+   "audio": "audio/slang-binge-watch-1.mp3",
+   "srt": "srt/slang-binge-watch-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.53,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.945
+    ],
+    [
+     0.958,
+     1.05
+    ],
+    [
+     1.063,
+     1.287
+    ],
+    [
+     1.3,
+     1.695
+    ],
+    [
+     1.708,
+     1.813
+    ],
+    [
+     1.826,
+     2.024
+    ],
+    [
+     2.037,
+     2.589
+    ]
+   ]
+  },
+  "slang-dm-w": {
+   "text": "DM",
+   "h": "43ce89fa",
+   "audio": "audio/slang-dm-w.mp3",
+   "srt": "srt/slang-dm-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.905
+    ]
+   ]
+  },
+  "slang-dm-1": {
+   "text": "Just DM me the details and I’ll check.",
+   "h": "e0e1713c",
+   "audio": "audio/slang-dm-1.mp3",
+   "srt": "srt/slang-dm-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.26,
+   "w": [
+    [
+     0.103,
+     0.418
+    ],
+    [
+     0.445,
+     0.747
+    ],
+    [
+     0.774,
+     0.905
+    ],
+    [
+     0.918,
+     1.05
+    ],
+    [
+     1.076,
+     1.616
+    ],
+    [
+     1.629,
+     1.721
+    ],
+    [
+     1.747,
+     1.879
+    ],
+    [
+     1.892,
+     2.313
+    ]
+   ]
+  },
+  "slang-tl-dr-w": {
+   "text": "TL;DR",
+   "h": "0aa184d0",
+   "audio": "audio/slang-tl-dr-w.mp3",
+   "srt": "srt/slang-tl-dr-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.11,
+   "w": [
+    [
+     0.103,
+     1.195
+    ]
+   ]
+  },
+  "slang-tl-dr-1": {
+   "text": "TL;DR: the meeting is moved to Thursday.",
+   "h": "90f22e10",
+   "audio": "audio/slang-tl-dr-1.mp3",
+   "srt": "srt/slang-tl-dr-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.89,
+   "w": [
+    [
+     0.103,
+     0.971
+    ],
+    [
+     1.195,
+     1.3
+    ],
+    [
+     1.313,
+     1.682
+    ],
+    [
+     1.695,
+     1.826
+    ],
+    [
+     1.839,
+     2.168
+    ],
+    [
+     2.182,
+     2.287
+    ],
+    [
+     2.3,
+     2.971
+    ]
+   ]
+  },
+  "slang-irl-w": {
+   "text": "IRL",
+   "h": "c0e184ca",
+   "audio": "audio/slang-irl-w.mp3",
+   "srt": "srt/slang-irl-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.99,
+   "w": [
+    [
+     0.103,
+     1.076
+    ]
+   ]
+  },
+  "slang-irl-1": {
+   "text": "We’ve only talked online. We’ve never met IRL.",
+   "h": "ab922c06",
+   "audio": "audio/slang-irl-1.mp3",
+   "srt": "srt/slang-irl-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 5.02,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.405,
+     0.682
+    ],
+    [
+     0.708,
+     1.037
+    ],
+    [
+     1.063,
+     1.642
+    ],
+    [
+     2.553,
+     2.803
+    ],
+    [
+     2.816,
+     3.132
+    ],
+    [
+     3.158,
+     3.382
+    ],
+    [
+     3.395,
+     4.079
+    ]
+   ]
+  },
+  "slang-fomo-w": {
+   "text": "FOMO",
+   "h": "3fa85c16",
+   "audio": "audio/slang-fomo-w.mp3",
+   "srt": "srt/slang-fomo-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.826
+    ]
+   ]
+  },
+  "slang-fomo-1": {
+   "text": "I only went to the party because of FOMO.",
+   "h": "05b13140",
+   "audio": "audio/slang-fomo-1.mp3",
+   "srt": "srt/slang-fomo-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.41,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.3,
+     0.642
+    ],
+    [
+     0.655,
+     0.866
+    ],
+    [
+     0.879,
+     0.958
+    ],
+    [
+     0.971,
+     1.076
+    ],
+    [
+     1.089,
+     1.471
+    ],
+    [
+     1.484,
+     1.853
+    ],
+    [
+     1.866,
+     1.945
+    ],
+    [
+     1.958,
+     2.484
+    ]
+   ]
+  },
+  "slang-cringe-w": {
+   "text": "cringe",
+   "h": "24a34277",
+   "audio": "audio/slang-cringe-w.mp3",
+   "srt": "srt/slang-cringe-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.826
+    ]
+   ]
+  },
+  "slang-flex-w": {
+   "text": "flex",
+   "h": "cae02ff2",
+   "audio": "audio/slang-flex-w.mp3",
+   "srt": "srt/slang-flex-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.853
+    ]
+   ]
+  },
+  "slang-cringe-1": {
+   "text": "That video was so cringe. I couldn’t finish it.",
+   "h": "2c2e78f5",
+   "audio": "audio/slang-cringe-1.mp3",
+   "srt": "srt/slang-cringe-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.99,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.826
+    ],
+    [
+     0.853,
+     1.024
+    ],
+    [
+     1.05,
+     1.287
+    ],
+    [
+     1.3,
+     1.853
+    ],
+    [
+     2.763,
+     2.961
+    ],
+    [
+     2.987,
+     3.368
+    ],
+    [
+     3.395,
+     3.803
+    ],
+    [
+     3.816,
+     4.039
+    ]
+   ]
+  },
+  "slang-flex-1": {
+   "text": "He’s always flexing his new watch on social media.",
+   "h": "86cfa08b",
+   "audio": "audio/slang-flex-1.mp3",
+   "srt": "srt/slang-flex-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.03,
+   "w": [
+    [
+     0.103,
+     0.353
+    ],
+    [
+     0.366,
+     0.747
+    ],
+    [
+     0.761,
+     1.208
+    ],
+    [
+     1.221,
+     1.379
+    ],
+    [
+     1.392,
+     1.603
+    ],
+    [
+     1.616,
+     1.997
+    ],
+    [
+     2.011,
+     2.168
+    ],
+    [
+     2.182,
+     2.563
+    ],
+    [
+     2.576,
+     3.103
+    ]
+   ]
+  },
+  "slang-touch-base-w": {
+   "text": "touch base",
+   "h": "b165b22d",
+   "audio": "audio/slang-touch-base-w.mp3",
+   "srt": "srt/slang-touch-base-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     1.01
+    ]
+   ]
+  },
+  "slang-touch-base-1": {
+   "text": "Let’s touch base on Friday to see where we are.",
+   "h": "11b7a7f7",
+   "audio": "audio/slang-touch-base-1.mp3",
+   "srt": "srt/slang-touch-base-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.55,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.405,
+     0.655
+    ],
+    [
+     0.682,
+     0.958
+    ],
+    [
+     0.984,
+     1.116
+    ],
+    [
+     1.142,
+     1.511
+    ],
+    [
+     1.537,
+     1.629
+    ],
+    [
+     1.642,
+     1.826
+    ],
+    [
+     1.853,
+     2.05
+    ],
+    [
+     2.076,
+     2.234
+    ],
+    [
+     2.247,
+     2.603
+    ]
+   ]
+  },
+  "slang-circle-back-w": {
+   "text": "circle back",
+   "h": "e063fdc4",
+   "audio": "audio/slang-circle-back-w.mp3",
+   "srt": "srt/slang-circle-back-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.99,
+   "w": [
+    [
+     0.103,
+     0.603
+    ],
+    [
+     0.616,
+     1.076
+    ]
+   ]
+  },
+  "slang-heads-up-w": {
+   "text": "heads-up",
+   "h": "c6745472",
+   "audio": "audio/slang-heads-up-w.mp3",
+   "srt": "srt/slang-heads-up-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.892
+    ]
+   ]
+  },
+  "slang-circle-back-1": {
+   "text": "I’ll circle back with you after the meeting.",
+   "h": "eb13b4bb",
+   "audio": "audio/slang-circle-back-1.mp3",
+   "srt": "srt/slang-circle-back-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.14,
+   "w": [
+    [
+     0.103,
+     0.326
+    ],
+    [
+     0.339,
+     0.721
+    ],
+    [
+     0.734,
+     0.984
+    ],
+    [
+     0.997,
+     1.142
+    ],
+    [
+     1.155,
+     1.3
+    ],
+    [
+     1.313,
+     1.629
+    ],
+    [
+     1.642,
+     1.734
+    ],
+    [
+     1.747,
+     2.221
+    ]
+   ]
+  },
+  "slang-heads-up-1": {
+   "text": "Just a quick heads-up: the client moved the call to 3 p.m.",
+   "h": "636715ff",
+   "audio": "audio/slang-heads-up-1.mp3",
+   "srt": "srt/slang-heads-up-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.51
+  },
+  "slang-ballpark-w": {
+   "text": "ballpark",
+   "h": "8c7762ac",
+   "audio": "audio/slang-ballpark-w.mp3",
+   "srt": "srt/slang-ballpark-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.932
+    ]
+   ]
+  },
+  "slang-on-the-same-page-w": {
+   "text": "on the same page",
+   "h": "51431636",
+   "audio": "audio/slang-on-the-same-page-w.mp3",
+   "srt": "srt/slang-on-the-same-page-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 2.28,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.339,
+     0.445
+    ],
+    [
+     0.471,
+     0.774
+    ],
+    [
+     0.787,
+     1.326
+    ]
+   ]
+  },
+  "slang-ballpark-1": {
+   "text": "Can you give me a ballpark figure for the budget?",
+   "h": "7df1d845",
+   "audio": "audio/slang-ballpark-1.mp3",
+   "srt": "srt/slang-ballpark-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.53,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.326,
+     0.445
+    ],
+    [
+     0.458,
+     0.668
+    ],
+    [
+     0.682,
+     0.813
+    ],
+    [
+     0.826,
+     0.905
+    ],
+    [
+     0.918,
+     1.432
+    ],
+    [
+     1.445,
+     1.8
+    ],
+    [
+     1.813,
+     1.918
+    ],
+    [
+     1.932,
+     2.024
+    ],
+    [
+     2.037,
+     2.589
+    ]
+   ]
+  },
+  "slang-on-the-same-page-1": {
+   "text": "Let’s make sure we’re all on the same page before we start.",
+   "h": "4fda81b8",
+   "audio": "audio/slang-on-the-same-page-1.mp3",
+   "srt": "srt/slang-on-the-same-page-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.98,
+   "w": [
+    [
+     0.103,
+     0.366
+    ],
+    [
+     0.379,
+     0.55
+    ],
+    [
+     0.563,
+     0.774
+    ],
+    [
+     0.8,
+     0.971
+    ],
+    [
+     0.997,
+     1.168
+    ],
+    [
+     1.195,
+     1.287
+    ],
+    [
+     1.313,
+     1.418
+    ],
+    [
+     1.432,
+     1.721
+    ],
+    [
+     1.734,
+     2.089
+    ],
+    [
+     2.103,
+     2.445
+    ],
+    [
+     2.471,
+     2.603
+    ],
+    [
+     2.629,
+     3.063
+    ]
+   ]
+  },
+  "slang-loop-in-w": {
+   "text": "loop in",
+   "h": "5b0744f2",
+   "audio": "audio/slang-loop-in-w.mp3",
+   "srt": "srt/slang-loop-in-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.432
+    ],
+    [
+     0.445,
+     0.84
+    ]
+   ]
+  },
+  "slang-loop-in-1": {
+   "text": "I’ll loop you in on the email thread.",
+   "h": "275ea9e1",
+   "audio": "audio/slang-loop-in-1.mp3",
+   "srt": "srt/slang-loop-in-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.0,
+   "w": [
+    [
+     0.103,
+     0.326
+    ],
+    [
+     0.339,
+     0.55
+    ],
+    [
+     0.563,
+     0.721
+    ],
+    [
+     0.734,
+     0.905
+    ],
+    [
+     0.918,
+     1.037
+    ],
+    [
+     1.05,
+     1.116
+    ],
+    [
+     1.129,
+     1.603
+    ],
+    [
+     1.616,
+     2.076
+    ]
+   ]
+  },
+  "slang-bandwidth-w": {
+   "text": "bandwidth",
+   "h": "91739772",
+   "audio": "audio/slang-bandwidth-w.mp3",
+   "srt": "srt/slang-bandwidth-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.932
+    ]
+   ]
+  },
+  "slang-bandwidth-1": {
+   "text": "I don’t have the bandwidth to take on another project right now.",
+   "h": "d39be4f9",
+   "audio": "audio/slang-bandwidth-1.mp3",
+   "srt": "srt/slang-bandwidth-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.34,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.471
+    ],
+    [
+     0.497,
+     0.682
+    ],
+    [
+     0.708,
+     0.826
+    ],
+    [
+     0.853,
+     1.379
+    ],
+    [
+     1.405,
+     1.497
+    ],
+    [
+     1.511,
+     1.761
+    ],
+    [
+     1.774,
+     1.905
+    ],
+    [
+     1.918,
+     2.274
+    ],
+    [
+     2.3,
+     2.774
+    ],
+    [
+     2.8,
+     3.011
+    ],
+    [
+     3.037,
+     3.405
+    ]
+   ]
+  },
+  "slang-ping-w": {
+   "text": "ping",
+   "h": "165df089",
+   "audio": "audio/slang-ping-w.mp3",
+   "srt": "srt/slang-ping-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.655
+    ]
+   ]
+  },
+  "slang-ping-1": {
+   "text": "Ping me when you’re free and we’ll go over it.",
+   "h": "bf2afb4b",
+   "audio": "audio/slang-ping-1.mp3",
+   "srt": "srt/slang-ping-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.36,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.563
+    ],
+    [
+     0.576,
+     0.721
+    ],
+    [
+     0.734,
+     0.866
+    ],
+    [
+     0.879,
+     1.261
+    ],
+    [
+     1.274,
+     1.418
+    ],
+    [
+     1.432,
+     1.563
+    ],
+    [
+     1.576,
+     1.787
+    ],
+    [
+     1.8,
+     2.089
+    ],
+    [
+     2.103,
+     2.418
+    ]
+   ]
+  },
+  "slang-take-it-offline-w": {
+   "text": "take it offline",
+   "h": "b5d04280",
+   "audio": "audio/slang-take-it-offline-w.mp3",
+   "srt": "srt/slang-take-it-offline-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 2.14,
+   "w": [
+    [
+     0.103,
+     0.339
+    ],
+    [
+     0.366,
+     0.471
+    ],
+    [
+     0.497,
+     1.182
+    ]
+   ]
+  },
+  "slang-take-it-offline-1": {
+   "text": "This is getting long. Let’s take it offline.",
+   "h": "cc644bb1",
+   "audio": "audio/slang-take-it-offline-1.mp3",
+   "srt": "srt/slang-take-it-offline-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 4.56,
+   "w": [
+    [
+     0.103,
+     0.379
+    ],
+    [
+     0.392,
+     0.537
+    ],
+    [
+     0.563,
+     0.892
+    ],
+    [
+     0.905,
+     1.353
+    ],
+    [
+     2.263,
+     2.592
+    ],
+    [
+     2.605,
+     2.816
+    ],
+    [
+     2.842,
+     2.934
+    ],
+    [
+     2.961,
+     3.605
+    ]
+   ]
+  },
+  "slang-deep-dive-w": {
+   "text": "deep dive",
+   "h": "a691a31f",
+   "audio": "audio/slang-deep-dive-w.mp3",
+   "srt": "srt/slang-deep-dive-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.92,
+   "w": [
+    [
+     0.103,
+     0.445
+    ],
+    [
+     0.458,
+     1.01
+    ]
+   ]
+  },
+  "slang-a-no-brainer-w": {
+   "text": "a no-brainer",
+   "h": "80c9d6f1",
+   "audio": "audio/slang-a-no-brainer-w.mp3",
+   "srt": "srt/slang-a-no-brainer-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 2.02,
+   "w": [
+    [
+     0.103,
+     0.234
+    ],
+    [
+     0.247,
+     1.103
+    ]
+   ]
+  },
+  "slang-deep-dive-1": {
+   "text": "We’ll do a deep dive into the numbers next week.",
+   "h": "f900b970",
+   "audio": "audio/slang-deep-dive-1.mp3",
+   "srt": "srt/slang-deep-dive-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.58,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.326,
+     0.471
+    ],
+    [
+     0.484,
+     0.563
+    ],
+    [
+     0.576,
+     0.839
+    ],
+    [
+     0.853,
+     1.195
+    ],
+    [
+     1.208,
+     1.366
+    ],
+    [
+     1.379,
+     1.484
+    ],
+    [
+     1.497,
+     1.879
+    ],
+    [
+     1.892,
+     2.234
+    ],
+    [
+     2.247,
+     2.655
+    ]
+   ]
+  },
+  "slang-a-no-brainer-1": {
+   "text": "Taking the job was a no-brainer.",
+   "h": "d7bba37e",
+   "audio": "audio/slang-a-no-brainer-1.mp3",
+   "srt": "srt/slang-a-no-brainer-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.0,
+   "w": [
+    [
+     0.103,
+     0.484
+    ],
+    [
+     0.511,
+     0.629
+    ],
+    [
+     0.642,
+     1.037
+    ],
+    [
+     1.063,
+     1.247
+    ],
+    [
+     1.274,
+     1.326
+    ],
+    [
+     1.339,
+     2.076
+    ]
+   ]
+  },
+  "slang-push-back-w": {
+   "text": "push back",
+   "h": "cc78d910",
+   "audio": "audio/slang-push-back-w.mp3",
+   "srt": "srt/slang-push-back-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.405
+    ],
+    [
+     0.418,
+     0.918
+    ]
+   ]
+  },
+  "slang-push-back-1": {
+   "text": "The client pushed back on the deadline.",
+   "h": "0dc989e1",
+   "audio": "audio/slang-push-back-1.mp3",
+   "srt": "srt/slang-push-back-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.12,
+   "w": [
+    [
+     0.103,
+     0.274
+    ],
+    [
+     0.287,
+     0.747
+    ],
+    [
+     0.761,
+     1.076
+    ],
+    [
+     1.089,
+     1.353
+    ],
+    [
+     1.366,
+     1.471
+    ],
+    [
+     1.484,
+     1.563
+    ],
+    [
+     1.576,
+     2.208
+    ]
+   ]
+  },
+  "slang-nail-it-w": {
+   "text": "nail it",
+   "h": "14a75a72",
+   "audio": "audio/slang-nail-it-w.mp3",
+   "srt": "srt/slang-nail-it-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.524
+    ],
+    [
+     0.537,
+     0.813
+    ]
+   ]
+  },
+  "slang-nail-it-1": {
+   "text": "You totally nailed that presentation!",
+   "h": "24972a80",
+   "audio": "audio/slang-nail-it-1.mp3",
+   "srt": "srt/slang-nail-it-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.24,
+   "w": [
+    [
+     0.103,
+     0.3
+    ],
+    [
+     0.326,
+     0.866
+    ],
+    [
+     0.892,
+     1.195
+    ],
+    [
+     1.208,
+     1.379
+    ],
+    [
+     1.405,
+     2.287
+    ]
+   ]
+  },
+  "slang-swamped-w": {
+   "text": "swamped",
+   "h": "dec6c2ce",
+   "audio": "audio/slang-swamped-w.mp3",
+   "srt": "srt/slang-swamped-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.853
+    ]
+   ]
+  },
+  "slang-swamped-1": {
+   "text": "I’m swamped this week. Can we talk on Monday?",
+   "h": "365a2239",
+   "audio": "audio/slang-swamped-1.mp3",
+   "srt": "srt/slang-swamped-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.56,
+   "w": [
+    [
+     0.103,
+     0.326
+    ],
+    [
+     0.339,
+     0.774
+    ],
+    [
+     0.787,
+     0.971
+    ],
+    [
+     0.984,
+     1.432
+    ],
+    [
+     2.342,
+     2.539
+    ],
+    [
+     2.553,
+     2.671
+    ],
+    [
+     2.684,
+     2.974
+    ],
+    [
+     2.987,
+     3.105
+    ],
+    [
+     3.118,
+     3.645
+    ]
+   ]
+  },
+  "slang-knackered-w": {
+   "text": "knackered",
+   "h": "6f783c07",
+   "audio": "audio/slang-knackered-w.mp3",
+   "srt": "srt/slang-knackered-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.826
+    ]
+   ]
+  },
+  "slang-knackered-1": {
+   "text": "I’m absolutely knackered after that flight.",
+   "h": "88f304e7",
+   "audio": "audio/slang-knackered-1.mp3",
+   "srt": "srt/slang-knackered-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 3.41,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.326,
+     0.958
+    ],
+    [
+     0.971,
+     1.405
+    ],
+    [
+     1.418,
+     1.708
+    ],
+    [
+     1.721,
+     1.932
+    ],
+    [
+     1.945,
+     2.471
+    ]
+   ]
+  },
+  "slang-gutted-w": {
+   "text": "gutted",
+   "h": "0caea9e0",
+   "audio": "audio/slang-gutted-w.mp3",
+   "srt": "srt/slang-gutted-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.695
+    ]
+   ]
+  },
+  "slang-gutted-1": {
+   "text": "I was gutted when we lost the final.",
+   "h": "420f13ff",
+   "audio": "audio/slang-gutted-1.mp3",
+   "srt": "srt/slang-gutted-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.93,
+   "w": [
+    [
+     0.103,
+     0.247
+    ],
+    [
+     0.261,
+     0.432
+    ],
+    [
+     0.445,
+     0.8
+    ],
+    [
+     0.813,
+     0.918
+    ],
+    [
+     0.932,
+     1.024
+    ],
+    [
+     1.037,
+     1.392
+    ],
+    [
+     1.405,
+     1.497
+    ],
+    [
+     1.511,
+     2.011
+    ]
+   ]
+  },
+  "slang-cheers-w": {
+   "text": "cheers",
+   "h": "900a2abb",
+   "audio": "audio/slang-cheers-w.mp3",
+   "srt": "srt/slang-cheers-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.853
+    ]
+   ]
+  },
+  "slang-cheers-1": {
+   "text": "Cheers for the lift, mate!",
+   "h": "9e9152b4",
+   "audio": "audio/slang-cheers-1.mp3",
+   "srt": "srt/slang-cheers-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.76,
+   "w": [
+    [
+     0.103,
+     0.51
+    ],
+    [
+     0.524,
+     0.642
+    ],
+    [
+     0.655,
+     0.774
+    ],
+    [
+     0.787,
+     1.195
+    ],
+    [
+     1.379,
+     1.839
+    ]
+   ]
+  },
+  "slang-mate-w": {
+   "text": "mate",
+   "h": "f1889e48",
+   "audio": "audio/slang-mate-w.mp3",
+   "srt": "srt/slang-mate-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.708
+    ]
+   ]
+  },
+  "slang-mate-1": {
+   "text": "Alright, mate? Long time no see.",
+   "h": "8a9cf705",
+   "audio": "audio/slang-mate-1.mp3",
+   "srt": "srt/slang-mate-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 4.44,
+   "w": [
+    [
+     0.103,
+     0.629
+    ],
+    [
+     0.813,
+     1.247
+    ],
+    [
+     2.171,
+     2.539
+    ],
+    [
+     2.553,
+     2.842
+    ],
+    [
+     2.855,
+     3.013
+    ],
+    [
+     3.026,
+     3.513
+    ]
+   ]
+  },
+  "slang-quid-w": {
+   "text": "quid",
+   "h": "37876e06",
+   "audio": "audio/slang-quid-w.mp3",
+   "srt": "srt/slang-quid-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.695
+    ]
+   ]
+  },
+  "slang-quid-1": {
+   "text": "It cost me twenty quid.",
+   "h": "9acf1205",
+   "audio": "audio/slang-quid-1.mp3",
+   "srt": "srt/slang-quid-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.59,
+   "w": [
+    [
+     0.103,
+     0.313
+    ],
+    [
+     0.326,
+     0.682
+    ],
+    [
+     0.695,
+     0.813
+    ],
+    [
+     0.826,
+     1.155
+    ],
+    [
+     1.168,
+     1.655
+    ]
+   ]
+  },
+  "slang-fancy-w": {
+   "text": "fancy",
+   "h": "ec039cce",
+   "audio": "audio/slang-fancy-w.mp3",
+   "srt": "srt/slang-fancy-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.945
+    ]
+   ]
+  },
+  "slang-fancy-1": {
+   "text": "Do you fancy a cup of tea?",
+   "h": "f5288e85",
+   "audio": "audio/slang-fancy-1.mp3",
+   "srt": "srt/slang-fancy-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.62,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.405
+    ],
+    [
+     0.418,
+     0.866
+    ],
+    [
+     0.879,
+     0.945
+    ],
+    [
+     0.958,
+     1.182
+    ],
+    [
+     1.195,
+     1.313
+    ],
+    [
+     1.326,
+     1.695
+    ]
+   ]
+  },
+  "slang-bloody-w": {
+   "text": "bloody",
+   "h": "0cbb1d5a",
+   "audio": "audio/slang-bloody-w.mp3",
+   "srt": "srt/slang-bloody-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.682
+    ]
+   ]
+  },
+  "slang-bloody-1": {
+   "text": "It’s bloody freezing today.",
+   "h": "12388fe6",
+   "audio": "audio/slang-bloody-1.mp3",
+   "srt": "srt/slang-bloody-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.59,
+   "w": [
+    [
+     0.103,
+     0.339
+    ],
+    [
+     0.353,
+     0.721
+    ],
+    [
+     0.734,
+     1.155
+    ],
+    [
+     1.168,
+     1.655
+    ]
+   ]
+  },
+  "slang-cuppa-w": {
+   "text": "cuppa",
+   "h": "a45d7564",
+   "audio": "audio/slang-cuppa-w.mp3",
+   "srt": "srt/slang-cuppa-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.695
+    ]
+   ]
+  },
+  "slang-cuppa-1": {
+   "text": "Fancy a cuppa while we wait?",
+   "h": "dbefd1bb",
+   "audio": "audio/slang-cuppa-1.mp3",
+   "srt": "srt/slang-cuppa-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.71,
+   "w": [
+    [
+     0.103,
+     0.589
+    ],
+    [
+     0.603,
+     0.668
+    ],
+    [
+     0.682,
+     0.997
+    ],
+    [
+     1.011,
+     1.208
+    ],
+    [
+     1.221,
+     1.326
+    ],
+    [
+     1.339,
+     1.787
+    ]
+   ]
+  },
+  "slang-y-all-w": {
+   "text": "y’all",
+   "h": "e8460bf2",
+   "audio": "audio/slang-y-all-w.mp3",
+   "srt": "srt/slang-y-all-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.747
+    ]
+   ]
+  },
+  "slang-y-all-1": {
+   "text": "Are y’all coming to the barbecue on Saturday?",
+   "h": "2d76b35f",
+   "audio": "audio/slang-y-all-1.mp3",
+   "srt": "srt/slang-y-all-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.5,
+   "w": [
+    [
+     0.103,
+     0.287
+    ],
+    [
+     0.313,
+     0.563
+    ],
+    [
+     0.589,
+     0.892
+    ],
+    [
+     0.905,
+     1.01
+    ],
+    [
+     1.024,
+     1.155
+    ],
+    [
+     1.168,
+     1.734
+    ],
+    [
+     1.761,
+     1.892
+    ],
+    [
+     1.918,
+     2.55
+    ]
+   ]
+  },
+  "slang-wicked-w": {
+   "text": "wicked",
+   "h": "33175f12",
+   "audio": "audio/slang-wicked-w.mp3",
+   "srt": "srt/slang-wicked-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.76
+    ]
+   ]
+  },
+  "slang-wicked-1": {
+   "text": "That concert was wicked good.",
+   "h": "c50e519b",
+   "audio": "audio/slang-wicked-1.mp3",
+   "srt": "srt/slang-wicked-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.78,
+   "w": [
+    [
+     0.103,
+     0.405
+    ],
+    [
+     0.418,
+     0.918
+    ],
+    [
+     0.932,
+     1.089
+    ],
+    [
+     1.103,
+     1.432
+    ],
+    [
+     1.445,
+     1.866
+    ]
+   ]
+  },
+  "slang-hella-w": {
+   "text": "hella",
+   "h": "4d9f2985",
+   "audio": "audio/slang-hella-w.mp3",
+   "srt": "srt/slang-hella-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.682
+    ]
+   ]
+  },
+  "slang-soda-w": {
+   "text": "soda",
+   "h": "eb4fc6b8",
+   "audio": "audio/slang-soda-w.mp3",
+   "srt": "srt/slang-soda-w.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 1.87,
+   "w": [
+    [
+     0.103,
+     0.839
+    ]
+   ]
+  },
+  "slang-hella-1": {
+   "text": "The line was hella long, so we left.",
+   "h": "88846c80",
+   "audio": "audio/slang-hella-1.mp3",
+   "srt": "srt/slang-hella-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.19,
+   "w": [
+    [
+     0.103,
+     0.247
+    ],
+    [
+     0.274,
+     0.524
+    ],
+    [
+     0.55,
+     0.721
+    ],
+    [
+     0.747,
+     0.997
+    ],
+    [
+     1.024,
+     1.379
+    ],
+    [
+     1.576,
+     1.695
+    ],
+    [
+     1.721,
+     1.826
+    ],
+    [
+     1.853,
+     2.26
+    ]
+   ]
+  },
+  "slang-soda-1": {
+   "text": "Do you want a soda with your pizza?",
+   "h": "1f9e58ad",
+   "audio": "audio/slang-soda-1.mp3",
+   "srt": "srt/slang-soda-1.srt",
+   "voice": "en-US-AriaNeural",
+   "rate": "-5%",
+   "duration": 2.83,
+   "w": [
+    [
+     0.103,
+     0.261
+    ],
+    [
+     0.274,
+     0.379
+    ],
+    [
+     0.392,
+     0.616
+    ],
+    [
+     0.629,
+     0.695
+    ],
+    [
+     0.708,
+     1.063
+    ],
+    [
+     1.076,
+     1.208
+    ],
+    [
+     1.221,
+     1.353
+    ],
+    [
+     1.366,
+     1.905
+    ]
+   ]
+  },
+  "slang-fixin-to-w": {
+   "text": "fixin’ to",
+   "h": "80afb5e3",
+   "audio": "audio/slang-fixin-to-w.mp3",
+   "srt": "srt/slang-fixin-to-w.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 1.99,
+   "w": [
+    [
+     0.103,
+     0.682
+    ],
+    [
+     0.708,
+     1.063
+    ]
+   ]
+  },
+  "slang-fixin-to-1": {
+   "text": "I’m fixin’ to leave, so say goodbye now.",
+   "h": "8fc10933",
+   "audio": "audio/slang-fixin-to-1.mp3",
+   "srt": "srt/slang-fixin-to-1.srt",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "duration": 3.58,
+   "w": [
+    [
+     0.103,
+     0.353
+    ],
+    [
+     0.379,
+     0.787
+    ],
+    [
+     0.813,
+     0.905
+    ],
+    [
+     0.918,
+     1.261
+    ],
+    [
+     1.418,
+     1.589
+    ],
+    [
+     1.616,
+     1.853
+    ],
+    [
+     1.879,
+     2.195
+    ],
+    [
+     2.221,
+     2.629
+    ]
+   ]
   }
  },
- "generated": "2027-01-01T14:47:55+00:00",
+ "generated": "2027-01-02T02:38:44+00:00",
  "engine": "edge-tts",
  "rate": "-5%",
  "preferTts": false

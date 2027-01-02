@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,403
+This is getting long.
+
+2
+00:00:02,263 --> 00:00:03,655
+Let’s take it offline.

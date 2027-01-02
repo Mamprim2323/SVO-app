@@ -339,6 +339,27 @@ input[type=range]{min-height:var(--tap)}
 .vidvol span{min-width:48px;text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 .viderr{margin-top:8px;font-size:13px;color:var(--bad)}
 .vidnote{margin-top:6px;font-size:12px;color:var(--muted)}
+
+/* Gramática: Teste de Nível + Provas por módulo (new classes only) */
+.opt.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+.xback{margin-bottom:4px}
+.xbig{font-family:var(--font-display);font-size:48px;line-height:1.05;margin:8px 0 4px;color:var(--accent)}
+.xbig.xok{color:var(--ok)}.xbig.xno{color:var(--bad)}
+.qt.xok{color:var(--ok)}.qt.xno{color:var(--bad)}
+.xline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:var(--fs-sm);margin:7px 0}
+.xline b{font-weight:700;text-align:right}
+.xok{color:var(--ok)}.xno{color:var(--bad)}
+.cat.hasbest{position:relative}
+.cat.hasbest .ct{padding-right:46%}
+.slq{width:100%;box-sizing:border-box}
+.cbest{position:absolute;top:16px;right:16px;max-width:44%;text-align:right;color:var(--muted);font-size:12px;font-weight:700;line-height:1.3}
+.slchips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.slchips button{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer;min-height:var(--tap);touch-action:manipulation}
+.slchips button.on{background:var(--accent);color:var(--accent-t);border-color:var(--accent)}
+.slsub{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
+.xtitle{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.xtitle small{color:var(--muted);font-weight:600;white-space:nowrap}
+.xerr{border-left:3px solid var(--bad);padding:3px 0 3px 10px;margin:9px 0;font-size:14px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -1675,6 +1696,7 @@ function vocabHome(){
   var rv=el("button","main","Revisar palavras anteriores ("+n+")");rv.style.marginTop="10px";rv.onclick=reviewVocab;
   var row=el("div","actions");row.appendChild(rv);box.appendChild(row);
   box.appendChild(el("p","sub","Palavras aprendidas: "+n+" de "+VOCAB.length+". O conjunto muda todos os dias."));
+  try{slangEntry(box)}catch(e){}
 }
 function openWord(i){
   var w=VOCAB[i],box=$("vbox");box.innerHTML="";
@@ -1750,6 +1772,162 @@ function reviewVocab(){
     var b=el("button","main","Voltar às palavras do dia");b.onclick=vocabHome;
     var row=el("div","actions");row.appendChild(b);box.appendChild(row);
   });
+}
+/* ============ Vocabulário: Gírias / Slangs (new section; own storage key svo.slang.v1, never svo.exams.v1) ============ */
+var SLANG=[["no worries", "cas", "", "sem problema; tudo bem", "“Sorry I’m late!” “{No worries}, we just sat down.”", "Muito comum e simpático. Serve para responder a um pedido de desculpas. Em e-mail muito formal, prefira “That’s quite all right.”", "ok"], ["hang out", "cas", "", "passar um tempo juntos, sem grande plano", "Do you want to {hang out} after work on Friday?", "Seguro em quase qualquer situação informal. Não indica encontro romântico por si só.", "ok2"], ["catch up", "cas", "", "colocar a conversa em dia", "We should grab a coffee and {catch up} sometime.", "Neutro e natural, também em ambiente de trabalho com colegas próximos.", "catchup"], ["grab a bite", "cas", "", "comer alguma coisa rápida", "Do you want to {grab a bite} before the movie?", "Informal, mas educado. Indica uma refeição simples, não um jantar elaborado.", "bite"], ["I’m beat", "cas", "", "estou exausto", "{I’m beat}. I think I’ll just go to bed early tonight.", "Informal e muito comum nos EUA. Não use em um relatório ou e-mail formal.", "tired"], ["hit the sack", "cas", "", "ir dormir", "It’s almost midnight. I’m going to {hit the sack}.", "Comum, mas soa um pouco “de filme antigo” para os mais jovens. Só para conversa informal.", "sack"], ["a piece of cake", "cas", "", "moleza; algo muito fácil", "The test was {a piece of cake}. I finished in twenty minutes.", "Idiomatismo muito conhecido. Se você disser isso de uma tarefa difícil de outra pessoa, pode soar arrogante.", "easy"], ["my bad", "cas", "", "foi mal; minha culpa", "Oh, {my bad}. I thought that seat was free.", "Só para erros pequenos e em tom leve. Para um erro sério ou com um cliente, peça desculpas de forma completa.", "bad"], ["bummer", "cas", "", "que chato; que pena", "You missed the concert? What a {bummer}.", "Leve e amigável. Se a situação é realmente grave, soa frio demais.", "sad"], ["chill out", "cas", "", "relaxar; se acalmar", "Just {chill out}. We have plenty of time.", "Cuidado: dito a alguém irritado, costuma irritar ainda mais. Entre amigos, funciona bem.", "chill"], ["I’m down", "cas", "", "topo; por mim, tudo bem", "Pizza tonight? Yeah, {I’m down}.", "Informal. Mostra que você topa o plano. Não é o mesmo que “I’m feeling down” (estou triste).", "down"], ["for real", "cas", "", "sério?; de verdade", "You got the job? {For real}?", "Pode ser pergunta (“sério?”) ou afirmação. O tom de voz decide.", "real"], ["dude", "cas", "US", "cara; mano", "{Dude}, you won’t believe what just happened.", "Muito comum entre amigos nos EUA. Evite com chefes ou clientes.", "mate"], ["gonna", "cas", "", "vou (contração de going to)", "I’m {gonna} call her tonight and explain everything.", "Normal na fala e em mensagens. Evite em textos formais, como uma carta de apresentação.", "gonna"], ["a buck", "cas", "US", "um dólar", "That jacket only cost me fifty {bucks}.", "Use no plural (“bucks”) para valores. Não é usado para outras moedas.", "money"], ["wiped out", "cas", "", "acabado; sem energia", "After the hike, we were completely {wiped out}.", "Informal. Fala de cansaço físico ou emocional.", "tired"], ["ghost", "web", "", "sumir sem dar resposta", "He {ghosted} me after our second date.", "Usado como verbo (“to ghost someone”). Soa duro: evite para situações profissionais.", "ghost"], ["vibe", "web", "", "clima; energia de um lugar ou pessoa", "I love the {vibe} of this place. It’s so relaxed.", "Muito usado, inclusive por adultos. Pode soar vago demais em um texto formal.", "vibe"], ["no cap", "web", "", "sem mentira; é sério", "That was the best burger I’ve ever had, {no cap}.", "Gíria jovem da internet. Dito por alguém mais velho pode soar forçado.", "nocap"], ["salty", "web", "", "irritado ou ressentido (por algo pequeno)", "He’s still {salty} about losing the match.", "Comum em games e redes sociais. Pode soar provocativo se você disser na cara da pessoa.", "salty"], ["GG", "web", "", "boa partida (good game)", "{GG}, that was a close one!", "Dito no fim de uma partida online. Às vezes usado com ironia, então preste atenção no tom.", "gg"], ["noob", "web", "", "novato, principiante", "Don’t worry. Everyone is a {noob} at the beginning.", "Pode ser carinhoso ou um insulto, dependendo do tom. Com desconhecidos online, é melhor evitar.", "noob"], ["lag", "web", "", "atraso de conexão; travamento", "I lost because of the {lag}, not because I’m bad!", "Vale para jogos e videochamadas. Também é verbo: “my connection is lagging”.", "lag"], ["grind", "web", "", "repetir tarefas por muito tempo para evoluir", "I’ve been {grinding} for hours to reach level fifty.", "Em games é treino repetitivo. Fora deles, “the daily grind” é a rotina cansativa de trabalho.", "grind"], ["AFK", "web", "", "fora do teclado (away from keyboard)", "Give me five minutes. I’m going to be {AFK}.", "Lê-se letra por letra (A-F-K). Usado em chats e jogos, raramente fora deles.", "afk"], ["clutch", "web", "", "decisivo, que salva na hora certa", "That last shot was so {clutch}!", "Usado em games e esportes para quem acerta sob pressão.", "clutch"], ["nerf", "web", "", "enfraquecer (um personagem ou item)", "They {nerfed} my favorite character in the new update.", "Vocabulário de games. Seu contrário é “buff” (reforçar).", "nerf"], ["troll", "web", "", "provocar de propósito na internet", "Don’t feed the {trolls}. Just ignore their comments.", "Como substantivo, é a pessoa que provoca. Como verbo, é a ação (“to troll”).", "troll"], ["binge-watch", "web", "", "maratonar (uma série)", "I {binge-watched} the whole season in two days.", "Muito natural. Também funciona com “binge-read”.", "binge"], ["DM", "web", "", "mensagem direta; mandar mensagem privada", "Just {DM} me the details and I’ll check.", "Também é verbo: “I’ll DM you”. Em contexto profissional, só se a empresa já usa chat assim.", "dm"], ["TL;DR", "web", "", "resumindo (too long; didn’t read)", "{TL;DR}: the meeting is moved to Thursday.", "Em texto, abre um resumo curto. Em um e-mail formal pode parecer abrupto.", "tldr"], ["IRL", "web", "", "na vida real (in real life)", "We’ve only talked online. We’ve never met {IRL}.", "Aparece em mensagens e fóruns. Não costuma ser falado em voz alta.", "irl"], ["FOMO", "web", "", "medo de ficar de fora", "I only went to the party because of {FOMO}.", "Lê-se como uma palavra (“fomo”). Muito comum, até em artigos de jornal.", "fomo"], ["cringe", "web", "", "vergonha alheia; algo constrangedor", "That video was so {cringe}. I couldn’t finish it.", "Informal. Também serve para lembranças suas que dão vergonha.", "cringe"], ["flex", "web", "", "se exibir; ostentar", "He’s always {flexing} his new watch on social media.", "Pode ser crítica (ostentar) ou elogio em tom de brincadeira, conforme o contexto.", "flex"], ["touch base", "work", "", "dar um alô; alinhar rapidamente", "Let’s {touch base} on Friday to see where we are.", "Jargão de escritório muito comum. Se repetir demais, soa clichê.", "contact"], ["circle back", "work", "", "retomar o assunto depois", "I’ll {circle back} with you after the meeting.", "Jargão corporativo. Pode soar como “vou adiar”, então combine uma data.", "circle"], ["heads-up", "work", "", "aviso antecipado", "Just a quick {heads-up}: the client moved the call to 3 p.m.", "Útil e amigável. Use “a heads-up” como substantivo.", "headsup"], ["ballpark", "work", "", "estimativa aproximada", "Can you give me a {ballpark} figure for the budget?", "Comum em reuniões. Deixa claro que não precisa ser um número exato.", "ballpark"], ["on the same page", "work", "", "alinhados; com o mesmo entendimento", "Let’s make sure we’re all {on the same page} before we start.", "Natural e seguro, inclusive com clientes.", "page"], ["loop in", "work", "", "incluir alguém na conversa", "I’ll {loop you in} on the email thread.", "Comum por e-mail e chat. Também: “keep me in the loop” (me mantenha informado).", "loop"], ["bandwidth", "work", "", "tempo e energia disponíveis", "I don’t have the {bandwidth} to take on another project right now.", "Jargão de escritório. É uma forma educada de recusar mais trabalho.", "bandwidth"], ["ping", "work", "", "dar um toque; mandar mensagem rápida", "{Ping} me when you’re free and we’ll go over it.", "Muito usado em equipes de tecnologia. Também é verbo no passado: “I pinged her”.", "ping"], ["take it offline", "work", "", "discutir fora da reunião", "This is getting long. Let’s {take it offline}.", "Educado, mas pode indicar que o assunto não é para todos. Use com tato.", "offline"], ["deep dive", "work", "", "análise aprofundada", "We’ll do a {deep dive} into the numbers next week.", "Comum em reuniões e apresentações. Substantivo e verbo (“dive deep”).", "dive"], ["a no-brainer", "work", "", "decisão óbvia e fácil", "Taking the job was {a no-brainer}.", "Informal, mas aceito em reuniões. Quem disser isso sobre a decisão de outra pessoa pode parecer arrogante.", "easy"], ["push back", "work", "", "resistir; contestar", "The client {pushed back} on the deadline.", "Muito usado em ambiente de trabalho. Não é grosseiro: indica discordância.", "push"], ["nail it", "work", "", "mandar bem; acertar em cheio", "You totally {nailed} that presentation!", "Elogio caloroso. Perfeito para reconhecer um colega.", "nail"], ["swamped", "work", "", "atolado de trabalho", "I’m {swamped} this week. Can we talk on Monday?", "Informal, muito usado para explicar que você está sem tempo.", "swamped"], ["knackered", "reg", "UK", "exausto", "I’m absolutely {knackered} after that flight.", "Britânico e informal. Nos EUA, diga “exhausted” ou “beat”.", "tired"], ["gutted", "reg", "UK", "arrasado; muito decepcionado", "I was {gutted} when we lost the final.", "Britânico. Mais forte que “disappointed”.", "sad"], ["cheers", "reg", "UK", "valeu; obrigado (e também: saúde!)", "{Cheers} for the lift, mate!", "Britânico, também no sentido de “obrigado”. Nos EUA, é só brinde.", "thanks"], ["mate", "reg", "UK", "amigo; parceiro", "Alright, {mate}? Long time no see.", "Muito comum no Reino Unido e na Austrália. Nos EUA, soa estrangeiro.", "mate"], ["quid", "reg", "UK", "libra esterlina", "It cost me twenty {quid}.", "Singular e plural são iguais (“twenty quid”). Só para valores em libras.", "money"], ["fancy", "reg", "UK", "ter vontade de; gostar de", "Do you {fancy} a cup of tea?", "No Reino Unido, “fancy” é “ter vontade de”. Em frases como “I fancy you”, é atração romântica.", "fancy"], ["bloody", "reg", "UK", "muito (intensificador; palavrão leve)", "It’s {bloody} freezing today.", "Palavrão leve no Reino Unido. Evite em contexto profissional ou formal.", "bloody"], ["cuppa", "reg", "UK", "xícara de chá", "Fancy a {cuppa} while we wait?", "Britânico, amigável. É a forma curta de “cup of tea”.", "cuppa"], ["y’all", "reg", "US", "vocês (sul dos EUA)", "Are {y’all} coming to the barbecue on Saturday?", "Típico do sul dos EUA. Faz sentido com um grupo de pessoas, nunca com uma só.", "yall"], ["wicked", "reg", "US", "muito; demais (Nova Inglaterra)", "That concert was {wicked} good.", "Típico de Boston e da Nova Inglaterra. Em outros lugares, significa “malvado”.", "wicked"], ["hella", "reg", "US", "muito (Califórnia)", "The line was {hella} long, so we left.", "Típico do norte da Califórnia. Em outras regiões, pode soar como imitação.", "hella"], ["soda", "reg", "US", "refrigerante", "Do you want a {soda} with your pizza?", "Varia por região: “soda”, “pop” ou “coke”. Todos significam refrigerante.", "soda"], ["fixin’ to", "reg", "US", "estar prestes a (sul dos EUA)", "I’m {fixin’ to} leave, so say goodbye now.", "Típico do sul. Em outros lugares, soa regional demais.", "fixin"]];
+var SL_REG={cas:"Cotidiano",web:"Internet e games",work:"Trabalho informal",reg:"Regional US/UK"},SL_SHORT={cas:"dia a dia",web:"web e games",work:"trabalho",reg:""};
+var SLK="svo.slang.v1",SL={reg:"all",q:""};
+function slId(i,k){return "slang-"+vslug(SLANG[i][0])+"-"+(k<0?"w":k+1)}
+function slForm(i){return vform(SLANG[i][4])}
+function slEx(i){return vstrip(SLANG[i][4])}
+/* word spans (one per space-separated word, so the audio highlight stays in sync); the words that overlap {braces} are marked */
+function slsent(s){
+  var m=s.match(/^(.*?)\{([^}]+)\}(.*)$/),a=m[1].length,z=a+m[2].length,plain=m[1]+m[2]+m[3],p=el("p","vs"),pos=0;
+  plain.split(" ").forEach(function(tok,i){
+    var st=pos,en=pos+tok.length,sp=document.createElement("span");pos=en+1;
+    if(en>a&&st<z){var b=el("b",null,tok);b.style.color="var(--coral)";sp.appendChild(b)}else sp.textContent=tok;
+    if(i)p.appendChild(document.createTextNode(" "));p.appendChild(sp);
+  });
+  return p;
+}
+function slLoad(){try{var o=JSON.parse(localStorage.getItem(SLK)||"null");if(o&&o.v===1&&o.miss)return o}catch(e){}return {v:1,miss:{}}}
+function slSave(o){try{localStorage.setItem(SLK,JSON.stringify(o))}catch(e){}}
+function slKey(i,kind){return vslug(SLANG[i][0])+"|"+kind}
+function slIndexOf(slug){for(var i=0;i<SLANG.length;i++)if(vslug(SLANG[i][0])===slug)return i;return -1}
+/* plays the generated MP3 when it exists and is fresh; otherwise says so (the device voice is off) without touching the microphone */
+function slSay(i,k,sentEl){
+  var id=slId(i,k),text=k<0?SLANG[i][0]:slEx(i);
+  if(vmanifest(id,text)){msay(id,text,null,sentEl);return}
+  noAudio();try{say(text,0.85)}catch(e){}
+}
+function slangEntry(box){
+  box.appendChild(el("div","lvh","Gírias / Slangs"));
+  var b=el("button","topic");b.appendChild(el("span",null,"Gírias / Slangs"));b.appendChild(el("small",null,SLANG.length+" expressões"));
+  b.onclick=function(){showSlang()};box.appendChild(b);
+}
+function slMatches(){
+  var q=SL.q.trim().toLowerCase(),out=[];
+  SLANG.forEach(function(s,i){
+    if(SL.reg!=="all"&&s[1]!==SL.reg)return;
+    if(q&&(s[0]+" "+s[3]+" "+vstrip(s[4])).toLowerCase().indexOf(q)<0)return;
+    out.push(i);
+  });
+  return out;
+}
+function showSlang(){
+  var box=$("vbox");box.innerHTML="";stopAll();
+  var back=el("button","sec","← Palavras do dia");back.style.cssText="padding:6px 12px;font-size:12px";back.onclick=vocabHome;box.appendChild(back);
+  box.appendChild(el("div","kick","Vocabulário"));
+  box.appendChild(el("h2","h2","Gírias / Slangs"));
+  box.appendChild(el("p","sub","Expressões do dia a dia, da internet, do trabalho e de cada região. Cada uma tem significado, exemplo, nota de cuidado e áudio."));
+  var inp=document.createElement("input");inp.type="search";inp.placeholder="Buscar gíria, significado ou exemplo";inp.value=SL.q;inp.setAttribute("aria-label","Buscar gírias");inp.id="slq";inp.className="slq";
+  box.appendChild(inp);
+  var chips=el("div","slchips");
+  [["all","Todas"],["cas","Cotidiano"],["web","Internet e games"],["work","Trabalho"],["reg","Regional US/UK"]].forEach(function(c){
+    var b=el("button",SL.reg===c[0]?"on":"",c[1]);b.setAttribute("data-reg",c[0]);
+    b.onclick=function(){SL.reg=c[0];[].slice.call(chips.children).forEach(function(x){x.classList.toggle("on",x===b)});paint()};chips.appendChild(b);
+  });
+  box.appendChild(chips);
+  var acts=el("div","actions");box.appendChild(acts);
+  var cnt=el("p","sub");box.appendChild(cnt);var list=el("div");box.appendChild(list);
+  function paint(){
+    var idx=slMatches();cnt.textContent=idx.length+" de "+SLANG.length+" expressões"+(SL.reg!=="all"?" · "+SL_REG[SL.reg]:"")+".";
+    list.innerHTML="";acts.innerHTML="";
+    if(!idx.length)list.appendChild(el("p","sub","Nenhuma expressão encontrada. Tente outra palavra ou limpe o filtro."));
+    idx.forEach(function(i){
+      var s=SLANG[i],b=el("button","topic"),sp=el("span");sp.appendChild(el("b",null,s[0]));sp.appendChild(el("span","slsub",s[3]));
+      b.appendChild(sp);b.appendChild(el("small",null,s[2]||SL_SHORT[s[1]]));b.onclick=function(){openSlang(i)};list.appendChild(b);
+    });
+    var pool=idx.length>=4?idx:SLANG.map(function(x,k){return k});
+    var a=el("button","main","Exercício: contexto"),g=el("button","sec","Exercício: completar a lacuna");
+    a.onclick=function(){slRun(shuf(pool).slice(0,8),"ctx")};g.onclick=function(){slRun(shuf(pool).slice(0,8),"gap")};
+    acts.appendChild(a);acts.appendChild(g);
+    var m=slMissItems();if(m.length){var r=el("button","sec","Refazer erros ("+m.length+")");r.onclick=function(){slRunItems(m)};acts.appendChild(r)}
+  }
+  inp.oninput=function(){SL.q=inp.value;paint()};
+  paint();
+}
+function openSlang(i){
+  var s=SLANG[i],box=$("vbox");box.innerHTML="";stopAll();
+  var back=el("button","sec","← Gírias / Slangs");back.style.cssText="padding:6px 12px;font-size:12px";back.onclick=showSlang;box.appendChild(back);
+  box.appendChild(el("div","kick",SL_REG[s[1]]+(s[2]?" · "+(s[2]==="UK"?"Reino Unido":"EUA"):"")));
+  var hd=el("div");hd.style.cssText="display:flex;align-items:center;gap:8px";
+  hd.appendChild(el("div","vword",s[0]));
+  var sp=el("button","said","🔊");sp.setAttribute("aria-label","Ouvir a expressão");sp.onclick=function(){slSay(i,-1)};hd.appendChild(sp);box.appendChild(hd);
+  box.appendChild(el("p","sub","Significa: "+s[3]));
+  box.appendChild(el("div","lvh","Exemplo"));
+  var c=el("div","vctx"),vp=slsent(s[4]);c.appendChild(vp);
+  var b=el("button","said","🔊");b.setAttribute("aria-label","Ouvir o exemplo");b.onclick=function(){slSay(i,0,vp)};c.appendChild(b);box.appendChild(c);
+  var n=el("div","rule");n.appendChild(el("b",null,"Uso e cuidado"));n.appendChild(el("div",null,s[5]));box.appendChild(n);
+  var pr=el("button","main","Praticar esta gíria");pr.onclick=function(){slRunItems(slBuild([i],"ctx").concat(slBuild([i],"gap")),i)};
+  var row=el("div","actions");row.appendChild(pr);box.appendChild(row);
+}
+/* ---- exercises ---- */
+function slPickOthers(i,field,n){
+  var c=SLANG[i][6],val=field==="pt"?SLANG[i][3]:slForm(i),seen={},out=[];seen[val]=1;
+  shuf(SLANG.map(function(x,k){return k})).forEach(function(k){
+    if(out.length>=n||k===i||SLANG[k][6]===c)return;
+    var v=field==="pt"?SLANG[k][3]:slForm(k);if(seen[v])return;seen[v]=1;out.push(v);
+  });
+  return out;
+}
+function slBuild(idx,kind){
+  return idx.map(function(i){
+    var s=SLANG[i];
+    if(kind==="ctx"){
+      var ok=s[3];return {i:i,kind:"ctx",key:slKey(i,"ctx"),head:"Contexto",prompt:"O que “"+slForm(i)+"” quer dizer nesta frase?",sent:slEx(i),ok:ok,opts:shuf([ok].concat(slPickOthers(i,"pt",2)))};
+    }
+    var f=slForm(i);return {i:i,kind:"gap",key:slKey(i,"gap"),head:"Completar a lacuna",prompt:"Complete a frase com a gíria que significa “"+s[3]+"”:",sent:s[4].replace(/\{[^}]+\}/,"_____"),ok:f,opts:shuf([f].concat(slPickOthers(i,"form",2)))};
+  });
+}
+function slMissItems(){
+  var M=slLoad().miss,out=[];
+  Object.keys(M).forEach(function(k){var p=k.split("|"),i=slIndexOf(p[0]);if(i>=0&&(p[1]==="ctx"||p[1]==="gap"))out.push(slBuild([i],p[1])[0])});
+  return out;
+}
+function slRun(idx,kind){slRunItems(slBuild(idx,kind))}
+function slRunItems(items,backIdx){
+  var box=$("vbox"),q=0,ok=0,missed=[];
+  items=items.map(function(it){return {i:it.i,kind:it.kind,key:it.key,head:it.head,prompt:it.prompt,sent:it.sent,ok:it.ok,opts:shuf(it.opts)}});
+  stopAll();
+  (function ask(){
+    box.innerHTML="";
+    if(q>=items.length){return done()}
+    var it=items[q],s=SLANG[it.i];
+    var bk=el("button","sec","← Gírias / Slangs");bk.style.cssText="padding:6px 12px;font-size:12px";bk.onclick=function(){stopAll();showSlang()};box.appendChild(bk);
+    box.appendChild(el("div","sub","Pergunta "+(q+1)+" de "+items.length+" · "+it.head));
+    box.appendChild(el("div","qt",it.sent));
+    box.appendChild(el("p","sub",it.prompt));
+    var fb=el("div","fb"),nx=el("button","main",q+1<items.length?"Próxima →":"Ver resultado"),fin=false,bs=[],wrap=el("div");nx.hidden=true;
+    it.opts.forEach(function(o){
+      var b=el("button","opt",o);bs.push(b);
+      b.onclick=function(){
+        if(fin)return;fin=true;
+        bs.forEach(function(x){if(x.textContent===it.ok)x.classList.add("ok")});
+        var good=o===it.ok,L=slLoad();
+        if(good){ok++;delete L.miss[it.key]}else{b.classList.add("bad");missed.push(it);L.miss[it.key]=Date.now()}
+        slSave(L);
+        fb.textContent=(good?"✓ Correto! ":"✗ Quase. ")+"“"+s[0]+"” = "+s[3]+". "+s[5];nx.hidden=false;slSay(it.i,0);
+      };
+      wrap.appendChild(b);
+    });
+    box.appendChild(wrap);box.appendChild(fb);
+    nx.onclick=function(){q++;ask()};
+    var row=el("div","actions");row.appendChild(nx);box.appendChild(row);
+  })();
+  function done(){
+    box.innerHTML="";
+    box.appendChild(el("h2","h2",missed.length?"Rodada concluída":"Tudo certo! ✓"));
+    box.appendChild(el("div","qt",ok+" de "+items.length+" acertos."));
+    box.appendChild(el("p","sub",missed.length?"As que você errou ficam guardadas em “Refazer erros”. Acertar depois as tira da lista.":"Nenhum erro nesta rodada."));
+    var row=el("div","actions");
+    if(missed.length){var r=el("button","main","Refazer erros ("+missed.length+")");r.onclick=function(){slRunItems(missed,backIdx)};row.appendChild(r)}
+    var again=el("button",missed.length?"sec":"main","Nova rodada");again.onclick=function(){
+      if(backIdx!=null)openSlang(backIdx);else{var k=items[0]&&items[0].kind,pool=slMatches();if(pool.length<4)pool=SLANG.map(function(x,n){return n});slRun(shuf(pool).slice(0,8),k||"ctx")}
+    };
+    var bk=el("button","sec","← Gírias / Slangs");bk.onclick=showSlang;
+    row.appendChild(again);row.appendChild(bk);box.appendChild(row);
+  }
 }
 function lofiSet(i){
   LOFI.tr=(i+TRACKS.length)%TRACKS.length;LOFI.step=0;LOFI.li=0;
@@ -3565,7 +3743,9 @@ function wsWin(){
 /* ============ home groups ============ */
 var HUBS={
  shadow:{t:"Shadowing",items:[["🗣️","Frases",function(){return $("cd-frases").textContent},showLevels],["🎧","Conversas e histórias",function(){return $("cd-conv").textContent},showList]]},
- grammar:{t:"Gramática",items:[["✏️","Gramática","Exercícios do A1 ao C1 e treino de ouvir, completar e repetir.",showGram],["📚","Biblioteca","E-books grátis e livros divertidos para começar.",showLib]]},
+ grammar:{t:"Gramática",items:[["✏️","Gramática","Exercícios do A1 ao C1 e treino de ouvir, completar e repetir.",showGram],["📚","Biblioteca","E-books grátis e livros divertidos para começar.",showLib],
+  ["📝","Teste de Nível","A1 → C1: 30 questões e shadowing para estimar o seu nível.",function(){SVOExamEngine.level.open()},function(){return SVOExamEngine.level.bestLabel()}],
+  ["🏁","Provas por módulo","Iniciantes, A2, B1, B2 e Carreira, com nota de corte de 80%.",function(){SVOExamEngine.modules.open()},function(){return SVOExamEngine.modules.summaryLabel()}]]},
  reading:{t:"Vocabulário e leitura",items:[["🧠","Vocabulário","5 palavras novas por dia, em vários contextos.",showVocab],["📰","Artigos","Leituras em inglês, com trilha lo-fi.",showArt]]},
  career:{t:"Carreira",items:[["🗺️","Minha rota",function(){return "Preparação em 7 dias, 10 a 15 minutos por dia · "+Object.keys(PROG.cdays).length+"/7 concluídos"},careerRoute],["🎤","Treino de entrevista",function(){var n=cTrackQ().length;return n+" perguntas da sua trilha em áudio · "+cTrackQ().filter(function(q){return PROG.cq[q.id]}).length+"/"+n+" respondidas"},careerTrain],["💡","Dicas","Cartões curtos sobre antes, durante e depois da entrevista.",careerTips],["🎧","Shadowing de carreira",function(){return "30 frases e 2 entrevistas com duas vozes"+progTxt(CAREER.ph)},careerShadow]]}
 };
@@ -3581,6 +3761,7 @@ function showHub(k){
   items.forEach(function(it){
     var b=el("button","cat");b.appendChild(el("span","ic",it[0]));b.appendChild(el("span","ct",it[1]));
     b.appendChild(el("span","cd",typeof it[2]==="function"?it[2]():it[2]));
+    if(it[4]){b.classList.add("hasbest");b.appendChild(el("span","cbest",it[4]()))}
     b.onclick=function(){$("hub").hidden=true;it[3]()};box.appendChild(b);
   });
 }
@@ -4127,6 +4308,993 @@ function openTutVideo(){
   document.addEventListener("keydown",onKey);x.onclick=close;ov.onclick=function(e){if(e.target===ov)close()};
   try{x.focus()}catch(e){}
 }
+/* ============ SVOExamEngine: Teste de Nível (A1 → C1) + Provas por módulo, dentro de Gramática ============ */
+var SVOExamEngine=(function(){
+var LVS=["A1","A2","B1","B2","C1"],EXK="svo.exams.v1",EXH="svo.exams.history.v1",REP_WIN=3,HIST_MAX=6,CUT=80,BAND_MIN=75,SKIP_Q=-1;
+var MODS=[{k:"ini",t:"Iniciantes",b:"A1"},{k:"a2",t:"A2",b:"A2"},{k:"b1",t:"B1",b:"B1"},{k:"b2",t:"B2",b:"B2"},{k:"car",t:"Carreira",b:"CAR"}];
+var SKL={gram:"Gramática",vocab:"Vocabulário",read:"Leitura e escuta",speak:"Shadowing/Fala"};
+var SK_OF={gram:"gram",struct:"gram",vocab:"vocab",read:"read",listen:"read",trans:"read"};
+/* ---- banks for SVOExamEngine: every entry carries its CEFR band; distractors are shuffled at build time ---- */
+/* fixed-variant templates: [stem, correct, "wrong1|wrong2|wrong3", one-line reason (pt)] */
+var XT={
+a1poss:["A1",[
+ ["Ana is my friend. ___ brother is a doctor.","Her","She|Hers|Him","Her é o possessivo de she: her brother = o irmão dela."],
+ ["This is Tom and ___ dog.","his","he|him|hers","His = dele; vem antes do substantivo."],
+ ["We love ___ new house.","our","we|us|ours","Our = nosso; vem antes do substantivo."],
+ ["They are from Peru. ___ car is blue.","Their","They|Them|Theirs","Their = deles/delas; vem antes do substantivo."],
+ ["I forgot ___ keys at home.","my","me|I|mine","My = meu/minha; vem antes do substantivo."],
+ ["Is this ___ pen? — No, it’s mine.","your","you|yours|yourself","Your acompanha o substantivo (your pen)."],
+ ["The cat is hungry. ___ bowl is empty.","Its","It|It’s|Hers","Its (sem apóstrofo) é o possessivo de it."]]],
+a1pc:["A1",[
+ ["Look! The children ___ in the garden.","are playing","play|is playing|plays","Look! indica ação agora: are + verbo com -ing."],
+ ["Be quiet! The baby ___.","is sleeping","sleeps|are sleeping|sleeping","Ação agora com he/she/it: is + verbo com -ing."],
+ ["I can’t talk now. I ___ dinner.","am cooking","cook|is cooking|cooking","Com I, o auxiliar é am."],
+ ["Where is Tom? He ___ a shower.","is taking","takes|are taking|take","Ação agora: is + taking."],
+ ["We ___ for the bus right now.","are waiting","wait|is waiting|waits","Right now pede o presente contínuo: are waiting."],
+ ["She ___ on the phone at the moment.","is talking","talks|are talking|talk","At the moment indica ação agora: is talking."]]],
+a2comp:["A2",[
+ ["This bag is ___ than that one.","cheaper","more cheap|cheapest|the cheaper","Adjetivo curto: acrescente -er (cheap → cheaper)."],
+ ["My new phone is ___ than my old one.","better","gooder|more good|best","Good é irregular: good → better."],
+ ["This hotel is ___ than the last one.","more expensive","expensiver|most expensive|more expensiver","Adjetivo longo: more + adjetivo."],
+ ["Today is ___ than yesterday.","hotter","more hot|hottest|hoter","Hot dobra o t: hotter."],
+ ["The test was ___ than I expected.","easier","more easy|easiest|easyer","Adjetivos em -y trocam o y por i: easier."],
+ ["This book is ___ than the film.","more interesting","interestinger|most interesting|more interestinger","Adjetivo longo: more interesting."],
+ ["My sister is ___ than me.","taller","more tall|tallest|tallier","Adjetivo curto: tall → taller."],
+ ["Travelling by train is ___ than by car here.","faster","more fast|fastest|fastier","Adjetivo curto: fast → faster."]]],
+a2sup:["A2",[
+ ["She is ___ student in the class.","the smartest","the smarter|most smartest|the more smart","Superlativo curto: the + -est."],
+ ["This is ___ restaurant in town.","the most expensive","the expensivest|the more expensive|most expensives","Adjetivo longo: the most + adjetivo."],
+ ["It was ___ day of my life!","the best","the goodest|the most good|the better","Good é irregular: good → best."],
+ ["Mount Everest is ___ mountain in the world.","the highest","the higher|the most high|highest the","Superlativo curto: the highest."],
+ ["He is ___ person I know.","the funniest","the funnier|the most funny|the funnyest","Adjetivos em -y: funny → the funniest."],
+ ["This is ___ street in the city.","the oldest","the older|the most old|the oldiest","Superlativo curto: the oldest."]]],
+a2qty:["A2",[
+ ["There isn’t ___ milk in the fridge.","much","many|a few|some","Milk é incontável: no negativo, use much."],
+ ["How ___ people came to the party?","many","much|a little|less","People é contável: how many."],
+ ["I have only ___ friends in this city.","a few","a little|much|a lot","Friends é contável: a few = poucos."],
+ ["She drinks ___ water every day.","a lot of","many|a few|several","A lot of funciona com incontáveis como water."],
+ ["We don’t have ___ time.","much","many|few|a few","Time é incontável: no negativo, much."],
+ ["There are too ___ cars on this road.","many","much|little|a little","Cars é contável: too many."]]],
+a2fut:["A2",[
+ ["Tomorrow, she ___ her grandmother.","will visit","visited|is visit|will visits","Futuro com will + verbo na forma base."],
+ ["I think it ___ tomorrow.","will rain","rained|is rain|will rains","Previsão: will + verbo base."],
+ ["Next year, we ___ a bigger house.","will buy","bought|buyed|will bought","Will pede o verbo na forma base: will buy."],
+ ["They ___ to the beach on Saturday. They already have the tickets.","are going to go","went|are go|going to go","Plano já decidido: be going to + verbo."],
+ ["Look at those black clouds! It ___.","is going to rain","rained|is rain|are going to rain","Evidência no presente: is going to + verbo."],
+ ["I’m tired. I ___ to bed early tonight.","am going to go","went|am go|going to go","Intenção: am going to + verbo."]]],
+a2pcont:["A2",[
+ ["I ___ TV when the phone rang.","was watching","watched|am watching|watch","Ação em andamento no passado: was/were + -ing."],
+ ["She ___ dinner when I arrived.","was cooking","cooked|is cooking|cook","Ação em andamento interrompida por outra: was cooking."],
+ ["They ___ football when it started to rain.","were playing","played|are playing|was playing","They pede were: were playing."],
+ ["What ___ you doing at 9 o’clock last night?","were","was|did|are","Com you no passado contínuo, usa-se were."],
+ ["We ___ lunch when the power went out.","were having","had|are having|was having","Ação em andamento no passado: were having."],
+ ["He ___ a book while his wife was sleeping.","was reading","read|is reading|were reading","He pede was: was reading."]]],
+a2wh:["A2",[
+ ["___ do you usually go to work? — By bus.","How","What|Who|Where","How pergunta o meio ou o modo."],
+ ["___ is your birthday? — In October.","When","Where|Who|Why","When pergunta o tempo."],
+ ["___ did you buy that jacket? — At the mall.","Where","When|Who|How much","Where pergunta o lugar."],
+ ["___ is that man? — He’s my uncle.","Who","What|Where|Which","Who pergunta sobre pessoas."],
+ ["___ did you miss the class? — Because I was sick.","Why","Who|When|Which","Why pergunta o motivo."],
+ ["___ does this bag cost? — Twenty dollars.","How much","How many|How long|Which","How much pergunta o preço."]]],
+b1c1:["B1",[
+ ["If it ___ tomorrow, we will stay at home.","rains","will rain|rained|would rain","Primeira condicional: if + presente, will + verbo."],
+ ["If you study hard, you ___ the exam.","will pass","would pass|passed|pass","Primeira condicional: resultado com will."],
+ ["She will be angry if he ___ late again.","is","will be|was|would be","Depois de if, usa-se o presente: is."],
+ ["If we leave now, we ___ the train.","will catch","would catch|caught|catch","Primeira condicional: will + verbo."],
+ ["I’ll call you if I ___ any news.","get","will get|got|would get","Depois de if, presente simples: get."],
+ ["If the weather ___ nice, we’ll have a picnic.","is","will be|would be|was","Depois de if, presente simples: is."]]],
+b1c2:["B1",[
+ ["If I ___ more money, I would travel more.","had","have|will have|would have","Segunda condicional: if + passado, would + verbo."],
+ ["If she ___ here, she would help us.","were","will be|would be|is","Na segunda condicional, were é usado com todos os sujeitos."],
+ ["I ___ a bigger house if I won the lottery.","would buy","will buy|bought|buy","Segunda condicional: would + verbo."],
+ ["What would you do if you ___ a million dollars?","had","have|would have|will have","Se a hipótese é irreal, if + passado: had."],
+ ["If I ___ you, I would talk to the manager.","were","am|will be|would be","If I were you = se eu fosse você."],
+ ["They ___ happier if they lived near the sea.","would be","will be|are|were","Segunda condicional: would + be."]]],
+b1pass:["B1",[
+ ["The report ___ yesterday.","was written","wrote|is written|was write","Passado passivo: was/were + particípio."],
+ ["The window ___ last night.","was broken","broke|is broken|was break","Passado passivo: was + broken."],
+ ["This bridge ___ in 1990.","was built","built|is built|was build","Passado passivo: was + built."],
+ ["The cake ___ this morning.","was made","made|is made|was make","Passado passivo: was + made."],
+ ["The parcels ___ on Monday.","were sent","sent|are sent|was sent","Sujeito plural no passado passivo: were + sent."],
+ ["English ___ in many countries around the world.","is spoken","speaks|is speak|are spoken","Presente passivo com sujeito singular: is + spoken."]]],
+b1used:["B1",[
+ ["We ___ in a small town when I was a child.","used to live","use to live|were used to live|are used to living","Hábito no passado: used to + verbo."],
+ ["She ___ a lot of coffee, but now she drinks tea.","used to drink","use to drink|was used to drink|is used to drinking","Hábito passado que acabou: used to + verbo."],
+ ["I’m not ___ to the cold weather yet.","used","use|using|usual","Be used to = estar acostumado: I’m used to."],
+ ["He ___ smoke, but he stopped five years ago.","used to","is used to|was used to|use to","Used to + verbo indica hábito antigo."],
+ ["They didn’t ___ have a car.","use to","used to|using to|used","Em frases negativas com did, volta a forma use to."]]],
+b1modal:["B1",[
+ ["You ___ wear a seat belt. It is the law.","must","might|could|may","Obrigação forte vinda de uma lei: must."],
+ ["You ___ smoke in the hospital. It is forbidden.","mustn’t","don’t have to|should|might not","Mustn’t = é proibido."],
+ ["You ___ bring your passport. They don’t check it here.","don’t have to","mustn’t|can’t|don’t must","Don’t have to = não é necessário."],
+ ["You look tired. You ___ go to bed early.","should","must not|would|can’t","Should dá conselho."],
+ ["I ___ speak three languages when I was ten.","could","can|must|should","Habilidade no passado: could."],
+ ["___ I borrow your pen, please?","Could","Must|Would to|Am","Could I...? é um pedido educado."]]],
+b1rel:["B1",[
+ ["The woman ___ lives next door is a nurse.","who","which|whose|where","Who se refere a pessoas."],
+ ["This is the restaurant ___ we first met.","where","who|which|whose","Where se refere a lugar."],
+ ["He is the man ___ car was stolen.","whose","who|which|whom","Whose indica posse: cujo carro."],
+ ["The book ___ I bought yesterday is excellent.","which","who|whose|where","Which se refere a coisas."],
+ ["I know a girl ___ plays the violin very well.","who","which|whose|where","Who se refere a pessoas."],
+ ["That is the hotel ___ we stayed last summer.","where","who|whose|which","Where introduz o lugar."]]],
+b1ger:["B1",[
+ ["I enjoy ___ to music in the evening.","listening","to listen|listen|listened","Depois de enjoy, usa-se verbo com -ing."],
+ ["She decided ___ a new job.","to look for","looking for|look for|looked for","Depois de decide, usa-se to + verbo."],
+ ["He avoids ___ meat.","eating","to eat|eat|ate","Depois de avoid, usa-se verbo com -ing."],
+ ["We hope ___ you next week.","to see","seeing|see|saw","Depois de hope, usa-se to + verbo."],
+ ["Would you mind ___ the window?","closing","to close|close|closed","Depois de mind, usa-se verbo com -ing."],
+ ["They promised ___ on time.","to arrive","arriving|arrive|arrived","Depois de promise, usa-se to + verbo."],
+ ["I’m thinking of ___ my job.","changing","to change|change|changed","Depois de preposição (of), usa-se verbo com -ing."]]],
+b2c3:["B2",[
+ ["If she had studied harder, she ___ the exam.","would have passed","would pass|will pass|had passed","Terceira condicional: if + had + particípio, would have + particípio."],
+ ["If we had left earlier, we ___ the train.","wouldn’t have missed","won’t miss|didn’t miss|wouldn’t miss","Passado irreal: would have + particípio."],
+ ["I ___ you if I had known about the problem.","would have helped","would help|had helped|will have helped","Passado irreal: would have + particípio."],
+ ["If he ___ the map, he wouldn’t have got lost.","had checked","checked|would check|has checked","Na terceira condicional, if leva had + particípio."],
+ ["They ___ the match if the goalkeeper hadn’t made that mistake.","would have won","would win|had won|will have won","Passado irreal: would have won."],
+ ["If you ___ me, I would have told you the truth.","had asked","asked|have asked|would ask","Na terceira condicional, if leva had + particípio."]]],
+b2rep:["B2",[
+ ["Discurso indireto (recue o tempo verbal): “I will call you tomorrow,” he said. → He said he ___ me the next day.","would call","will call|calls|called","No discurso indireto, will vira would."],
+ ["Discurso indireto (recue o tempo verbal): “I am tired,” she said. → She said she ___ tired.","was","is|has been|will be","No discurso indireto, o presente recua para o passado: was."],
+ ["Discurso indireto (recue o tempo verbal): “We live in Lisbon,” they said. → They said they ___ in Lisbon.","lived","live|are living|will live","No discurso indireto, o presente simples vira passado simples."],
+ ["Discurso indireto (recue o tempo verbal): “I have finished,” he said. → He said he ___ finished.","had","has|have|would have","Present perfect vira past perfect: had finished."],
+ ["Discurso indireto (recue o tempo verbal): “I am leaving tomorrow,” he said. → He said he ___ the next day.","was leaving","is leaving|leaves|will leave","O presente contínuo recua para o passado contínuo: was leaving."],
+ ["Discurso indireto (recue o tempo verbal): “Where do you work?” he asked. → He asked me where I ___.","worked","do work|work|did work","No discurso indireto, a pergunta volta à ordem afirmativa e recua: worked."]]],
+b2wish:["B2",[
+ ["I wish I ___ more free time.","had","have|would have|will have","Wish + passado simples fala de um desejo no presente."],
+ ["I wish I ___ the answer yesterday.","had known","knew|would know|have known","Wish + past perfect fala de arrependimento no passado."],
+ ["She wishes she ___ in a bigger flat.","lived","lives|would lived|has lived","Wish + passado simples: lived."],
+ ["If only I ___ how to swim!","knew","know|will know|would knew","If only + passado simples expressa desejo no presente."],
+ ["I wish he ___ his phone off. It keeps ringing.","would turn","will turn|turns|has turned","Wish + would expressa irritação com um comportamento atual."]]],
+b2pperf:["B2",[
+ ["By the time we arrived, the film ___.","had already started","already started|has already started|is already starting","Ação anterior a outra no passado: past perfect."],
+ ["When I got to the station, the train ___.","had left","has left|leaves|was leave","Anterior a got: had left."],
+ ["She was tired because she ___ all night.","had been working","has been working|is working|had work","Causa anterior e contínua: had been + -ing."],
+ ["He ___ the company before he moved abroad.","had joined","has joined|joins|have joined","Anterior a moved: had joined."],
+ ["I didn’t recognise her because she ___ her hair.","had cut","has cut|cuts|was cut","Anterior a didn’t recognise: had cut."]]],
+b2ded:["B2",[
+ ["Their car is in the garage and the lights are on. They ___ at home.","must be","can’t be|won’t be|mustn’t be","Dedução forte a partir de evidência: must be."],
+ ["He has been at work since six. He ___ very tired.","must be","can’t be|might not be|shouldn’t be","Dedução forte: must be."],
+ ["She just left the office a minute ago. She ___ be home yet.","can’t","must|should|will","Dedução negativa forte: can’t be."],
+ ["The phone is off. She ___ have forgotten to charge it.","must","can’t|should|will","Dedução sobre o passado: must have + particípio."],
+ ["That ___ be Tom. He is in Spain this week.","can’t","must|should|would","Impossível por evidência: can’t be."]]],
+b2link:["B2",[
+ ["___ the heavy rain, we went to the beach.","Despite","Although|Because|However","Despite vem antes de um substantivo: despite the rain."],
+ ["___ it was raining, we went to the beach.","Although","Despite|Because of|In spite","Although vem antes de sujeito + verbo."],
+ ["He didn’t get the job ___ his excellent CV.","despite","although|because|however","Despite + substantivo (his excellent CV)."],
+ ["___ she was tired, she kept working.","Even though","Despite|Because of|During","Even though vem antes de sujeito + verbo."],
+ ["The flight was cancelled ___ the storm.","because of","because|although|despite","Because of + substantivo."],
+ ["I stayed at home ___ I had a fever.","because","because of|despite|during","Because + sujeito + verbo."]]],
+b2pass2:["B2",[
+ ["The new bridge ___ by the end of the year.","will be finished","will finish|has finished|is finish","Passivo no futuro: will be + particípio."],
+ ["The problem ___ right now.","is being discussed","is discussing|discusses|has discussed","Passivo contínuo: is being + particípio."],
+ ["The documents ___ to the client already.","have been sent","have sent|were sending|are send","Passivo no present perfect: have been + particípio."],
+ ["The room ___ cleaned every day.","is","does|has|are","Passivo simples: is + particípio."],
+ ["Mistakes ___ not be tolerated in this team.","will","are|have|do","Passivo com modal: will + not + be + particípio."]]],
+c1inv:["C1",[
+ ["Rarely ___ such a talented student.","have I seen","I have seen|I saw|have seen I","Advérbio negativo no início exige inversão: have I seen."],
+ ["Never before ___ so exhausted.","had she felt","she had felt|she felt|had felt she","Never before + inversão: had she felt."],
+ ["Not only ___ late, but he also forgot the documents.","did he arrive","he arrived|he did arrive|arrived he","Not only no início exige inversão com do: did he arrive."],
+ ["Hardly ___ the door when the alarm went off.","had she opened","she had opened|she opened|did she opened","Hardly + inversão com past perfect: had she opened."],
+ ["Under no circumstances ___ the door.","should you open","you should open|you open|open you","Expressão negativa no início exige inversão: should you open."],
+ ["Little ___ that the fire had already spread.","did he know","he knew|he did know|knew he","Little no início exige inversão: did he know."],
+ ["Only when I got home ___ my keys were missing.","did I realise","I realised|I did realise|realised I","Only when no início exige inversão: did I realise."]]],
+c1subj:["C1",[
+ ["The manager insisted that he ___ the report by Friday.","submit","submits|submitted|will submit","Subjuntivo após insist: a forma base, sem -s."],
+ ["I suggest that she ___ a doctor.","see","sees|saw|will see","Subjuntivo após suggest: a forma base."],
+ ["It is essential that everyone ___ on time.","arrive","arrives|arrived|will arrive","Subjuntivo após it is essential that: forma base."],
+ ["They demanded that the fee ___ immediately.","be paid","is paid|was paid|will pay","Subjuntivo passivo: be + particípio."],
+ ["The doctor recommended that he ___ more water.","drink","drinks|drank|would drunk","Subjuntivo após recommend: forma base."]]],
+c1condinv:["C1",[
+ ["___ I known about the delay, I would have left earlier.","Had","If|Have|Did","Inversão formal da terceira condicional: Had I known."],
+ ["___ you need any help, please call me.","Should","Would|Did|Have","Should + sujeito substitui if em condição formal."],
+ ["___ I in your position, I would accept the offer.","Were","Was|Had|Would","Inversão formal da segunda condicional: Were I."],
+ ["___ it not for his support, the project would have failed.","Had","If|Was|Would","Had it not been for = se não fosse por."],
+ ["___ anyone ask for me, tell them I’m in a meeting.","Should","Would|Did|Were","Should anyone ask = caso alguém pergunte."]]],
+c1part:["C1",[
+ ["___ the report, she sent it to the client.","Having finished","Finish|Having finishing|To finished","Particípio perfeito indica ação anterior: Having finished."],
+ ["___ the news, he called his mother at once.","Having heard","Hear|Having hearing|To heard","Ação anterior concluída: Having heard."],
+ ["___ in the city centre, the hotel is very convenient.","Located","Locating|Having locate|Been located to","Particípio passado com sentido passivo: Located."],
+ ["___ never seen snow before, the children were thrilled.","Having","Been|To have|Had","Having never seen = como nunca tinham visto."],
+ ["___ by the noise, he couldn’t fall asleep.","Disturbed","Disturbing|Having disturb|To disturb","Particípio passado com sentido passivo: Disturbed."]]],
+c1cleft:["C1",[
+ ["It was her honesty ___ impressed the committee.","that","what|who|whom","Em frases enfáticas (cleft) com coisa, usa-se that."],
+ ["It was not until midnight ___ the fire was put out.","that","when|which|who","It was not until ... that = só foi ... que."],
+ ["What I need ___ a long holiday.","is","are|do|has","What I need is = o que eu preciso é."],
+ ["It was the manager ___ made the final decision.","who","what|whose|where","Em frase enfática com pessoa, usa-se who ou that."],
+ ["All I want ___ to be left alone.","is","are|does|will","All I want is = tudo o que eu quero é."]]],
+c1mixed:["C1",[
+ ["If she had saved money, she ___ rich now.","would be","would have been|will be|had been","Condicional mista: passado irreal com resultado no presente: would be."],
+ ["If I hadn’t missed the flight, I ___ on the beach right now.","would be lying","would have lain|will lie|lay","Condicional mista: resultado no presente: would be + -ing."],
+ ["If he were more careful, he ___ the accident.","wouldn’t have had","won’t have|didn’t have|wouldn’t had","Condição no presente com resultado no passado: wouldn’t have had."],
+ ["If they had taken the job, they ___ in London today.","would be living","would have lived|will live|lived","Condicional mista: resultado no presente."]]],
+c1rather:["C1",[
+ ["I’d rather you ___ smoke here.","didn’t","don’t|won’t|not","Would rather + sujeito + passado: didn’t."],
+ ["It’s high time we ___ the problem.","solved","solve|will solve|had solve","It’s high time + passado simples: solved."],
+ ["I’d rather she ___ me earlier.","had told","tells|would tell|has told","Would rather + past perfect: lamenta algo que já passou."],
+ ["It’s about time you ___ your room.","cleaned","clean|will clean|cleaning","It’s about time + passado simples: cleaned."],
+ ["It’s time we ___ home. It’s very late.","went","go|will go|have go","It’s time + passado simples: went."]]],
+car:["B1",[
+ ["I ___ as a nurse since 2018.","have worked","worked|am working|work","Com since, usa-se o present perfect: have worked."],
+ ["I’m responsible ___ managing the team’s schedule.","for","of|to|about","Responsible for = responsável por."],
+ ["Could you tell me what the next steps ___?","are","are they|do they are|is","Pergunta indireta: ordem afirmativa (what the next steps are)."],
+ ["I’m looking forward ___ working with your team.","to","for|at|on","Look forward to + verbo com -ing."],
+ ["I would like to apply ___ the position of medical scribe.","for","to|at|in","Apply for a position = candidatar-se a uma vaga."],
+ ["If you hire me, I ___ learn the system quickly.","will","would have|am|did","Primeira condicional: if + presente, will + verbo."],
+ ["Thank you for ___ me this opportunity.","giving","give|to give|gave","Depois de preposição (for), verbo com -ing."],
+ ["My strongest skill is ___ with patients calmly.","communicating","communicate|to communicating|communicated","Depois de is (sujeito = skill), usa-se -ing: communicating."],
+ ["I ___ my shift at seven every morning.","start","am starting to|starts|starting","Rotina com I: presente simples, sem -s."],
+ ["Please ___ me know if you need more information.","let","make|tell|say","Let me know = me avise."]]],
+car2:["B2",[
+ ["By next year, I hope ___ my certification.","to have completed","having completed|to completed|completed","Hope + to have + particípio: algo concluído até certo momento."],
+ ["Had I known about the role earlier, I ___ applied sooner.","would have","will have|had|would","Terceira condicional invertida: Had I known..., I would have applied."],
+ ["I’ve been working night shifts, ___ has taught me to stay calm.","which","what|who|where","Which comenta toda a frase anterior."],
+ ["I’d like to know whether the position ___ remote work.","includes","include|to include|are include","Pergunta indireta: ordem afirmativa e verbo no presente."],
+ ["She was offered the job ___ her lack of experience.","despite","although|because|however","Despite + substantivo: despite her lack of experience."],
+ ["Patient information must ___ confidential at all times.","be kept","keep|is kept|been kept","Passivo com modal: must + be + particípio."]]]
+};
+/* word-order (structure) items: [stem, correct, "wrong|wrong|wrong", reason] */
+var XS={
+A1:[
+ ["Choose the correct sentence.","What is your name?","What your name is?|Your name what is?|What name your is?","Na pergunta, o verbo is vem logo depois da palavra interrogativa."],
+ ["Choose the correct sentence.","I always drink coffee in the morning.","I drink always coffee in the morning.|I drink coffee in the morning always.|I drink coffee always in the morning.","O advérbio de frequência vem antes do verbo principal."],
+ ["Choose the correct sentence.","Where do you live?","Where you live?|Where do you lives?|Where live you?","Pergunta com do: palavra interrogativa + do + sujeito + verbo base."],
+ ["Choose the correct sentence.","She has a small red bag.","She has a red small bag.|She has a bag small red.|She has red a small bag.","Ordem dos adjetivos: tamanho antes de cor."],
+ ["Choose the correct sentence.","They are not at home.","They not are at home.|They are at not home.|Not they are at home.","Negativa com be: sujeito + be + not."],
+ ["Choose the correct sentence.","Do you have a pen?","Do you a pen have?|You have do a pen?|Do have you a pen?","Pergunta: Do + sujeito + verbo."],
+ ["Choose the correct sentence.","My sister is a nurse.","My sister a nurse is.|Is nurse my sister a.|My sister are a nurse.","A ordem básica é sujeito + verbo + complemento."],
+ ["Choose the correct sentence.","We don’t like tea.","We not like tea.|We no like tea.|We like don’t tea.","Negativa: sujeito + don’t + verbo."]],
+A2:[
+ ["Choose the correct sentence.","He gave me a present.","He gave a present me.|He gave to me a present.|He me gave a present.","Com dois objetos, a pessoa vem antes da coisa: gave me a present."],
+ ["Choose the correct sentence.","How much does this ticket cost?","How much this ticket costs?|How much does this ticket costs?|How much costs this ticket?","Pergunta com does: o verbo volta à forma base (cost)."],
+ ["Choose the correct sentence.","She never goes to bed late.","She goes never to bed late.|Never she goes to bed late.|She goes to bed never late.","Never vem antes do verbo principal."],
+ ["Choose the correct sentence.","There isn’t any milk in the fridge.","There isn’t no milk in the fridge.|There not is any milk in the fridge.|There any isn’t milk in the fridge.","Uma só negação por frase: isn’t any."],
+ ["Choose the correct sentence.","I’m going to visit my aunt on Sunday.","I’m going visit to my aunt on Sunday.|I going to visit my aunt on Sunday.|I’m go to visiting my aunt on Sunday.","Futuro com be going to: am + going to + verbo."],
+ ["Choose the correct sentence.","Can you tell me the time, please?","Can you me tell the time, please?|You can tell me the time, please?|Can tell you me the time, please?","Pergunta com can: Can + sujeito + verbo."],
+ ["Choose the correct sentence.","She is taller than her brother.","She is more tall than her brother.|She is taller that her brother.|She taller is than her brother.","Comparativo curto + than."],
+ ["Choose the correct sentence.","There are some apples on the table.","There is some apples on the table.|There are apples some on the table.|There some are apples on the table.","There are + substantivo plural."]],
+B1:[
+ ["Choose the correct sentence.","Could you tell me where the station is?","Could you tell me where is the station?|Could you tell me where the station it is?|Could you tell me where does the station is?","Pergunta indireta volta à ordem afirmativa: where the station is."],
+ ["Choose the correct sentence.","I have never been to Japan.","I have been never to Japan.|I never am been to Japan.|Never I have been to Japan.","Never fica entre o auxiliar e o particípio."],
+ ["Choose the correct sentence.","If I were you, I would take the job.","If I would be you, I take the job.|If I am you, I would take the job.|If I were you, I will to take the job.","Segunda condicional: if + were, would + verbo."],
+ ["Choose the correct sentence.","She asked me what time the meeting started.","She asked me what time did the meeting start.|She asked me what time the meeting does start.|She asked me what time started the meeting.","Pergunta indireta: ordem afirmativa, verbo no passado."],
+ ["Choose the correct sentence.","The film was so boring that we left early.","The film was so boring than we left early.|The film was such boring that we left early.|The film was too boring that we left early.","So + adjetivo + that expressa consequência."],
+ ["Choose the correct sentence.","I’m used to getting up early.","I’m used to get up early.|I used to getting up early.|I’m use to getting up early.","Be used to + verbo com -ing."],
+ ["Choose the correct sentence.","She has been working here since 2019.","She has working here since 2019.|She is been working here since 2019.|She has been working here for 2019.","Present perfect contínuo: has been + -ing; since + ponto no tempo."],
+ ["Choose the correct sentence.","The man who lives next door is a doctor.","The man who he lives next door is a doctor.|The man lives who next door is a doctor.|The man which lives next door is a doctor.","Oração relativa: who substitui o sujeito, sem repeti-lo."]],
+B2:[
+ ["Choose the correct sentence.","The more you practise, the better you get.","The more you practise, the more good you get.|More you practise, better you get.|The more you practise, the best you get.","Comparativo duplo: the + comparativo, the + comparativo."],
+ ["Choose the correct sentence.","I wonder why she left so early.","I wonder why did she leave so early.|I wonder why she did leave so early.|I wonder why left she so early.","Depois de wonder, a pergunta volta à ordem afirmativa."],
+ ["Choose the correct sentence.","Not only was the food cold, but it was also expensive.","Not only the food was cold, but it was also expensive.|Not only was cold the food, but it was also expensive.|Not only the food was cold, but also it was expensive.","Not only no início da frase exige inversão: was the food."],
+ ["Choose the correct sentence.","I’m looking forward to seeing you again.","I’m looking forward to see you again.|I’m looking forward for seeing you again.|I’m looking forward seeing you to again.","Look forward to + verbo com -ing."],
+ ["Choose the correct sentence.","By the time we got there, the concert had already started.","By the time we got there, the concert already started has.|By the time we got there, the concert was already start.|By the time we got there, the concert has already started.","Ação anterior a outra no passado pede past perfect."],
+ ["Choose the correct sentence.","He admitted having made a mistake.","He admitted have made a mistake.|He admitted making to a mistake.|He admitted to make a mistake.","Admit + verbo com -ing."],
+ ["Choose the correct sentence.","I’d rather stay at home than go out tonight.","I’d rather to stay at home than go out tonight.|I’d rather stay at home that go out tonight.|I’d rather staying at home than go out tonight.","Would rather + verbo base."],
+ ["Choose the correct sentence.","She denied having taken the money.","She denied to have taken the money.|She denied have taken the money.|She denied took the money.","Deny + verbo com -ing."]],
+C1:[
+ ["Choose the correct sentence.","No sooner had he arrived than it started to rain.","No sooner he had arrived than it started to rain.|No sooner had he arrived when it started to rain.|No sooner he arrived than had it started to rain.","No sooner exige inversão e é seguido de than."],
+ ["Choose the correct sentence.","Only after the meeting did she realise her mistake.","Only after the meeting she realised her mistake.|Only after the meeting she did realise her mistake.|Only after the meeting realised she her mistake.","Only + expressão de tempo no início exige inversão: did she realise."],
+ ["Choose the correct sentence.","Had it not been for your help, we would have failed.","Hadn’t it been for your help, we would have failed.|If it had not for your help, we would have failed.|Had not it been for your help, we would have failed.","Inversão formal: Had it not been for..."],
+ ["Choose the correct sentence.","Rarely do we see such dedication.","Rarely we see such dedication.|Rarely we do see such dedication.|Rarely see we such dedication.","Rarely no início exige inversão com do."],
+ ["Choose the correct sentence.","Not until the lights went out did they notice the noise.","Not until the lights went out they noticed the noise.|Not until did the lights went out they noticed the noise.|Not until the lights went out noticed they the noise.","Not until + oração no início exige inversão na oração principal."],
+ ["Choose the correct sentence.","Such was her talent that she won every prize.","Such her talent was that she won every prize.|Such was she talent that she won every prize.|Such was her talent than she won every prize.","Such + be + substantivo + that."],
+ ["Choose the correct sentence.","Hardly had we sat down when the phone rang.","Hardly we had sat down when the phone rang.|Hardly had we sat down than the phone rang.|Hardly we sat down when had the phone rang.","Hardly + inversão, seguido de when."],
+ ["Choose the correct sentence.","Never have I seen such a beautiful view.","Never I have seen such a beautiful view.|Never have seen I such a beautiful view.|Never I saw such a beautiful view.","Never no início exige inversão."]]
+};
+/* slot-based generators: build a fresh variant from random parts */
+var A1BE_P=[["I","am"],["You","are"],["He","is"],["She","is"],["We","are"],["They","are"],["My brother","is"],["The children","are"],["Anna and I","are"],["My parents","are"]],
+    A1BE_T=[["It","is"],["My phone","is"],["Your keys","are"],["The shops","are"],["This bag","is"],["Those books","are"]],
+    A1BE_PP=["tired","at home","ready","in the kitchen","from Brazil","very kind","late"],
+    A1BE_TP=["here","on the table","very old","new","ready","expensive"];
+var A1_DO_S3=["He","She","My sister","Tom","The teacher"],A1_DO_PL=["I","You","We","They","My parents"],
+    A1_DO_VP=["like coffee","work on Sundays","live here","speak French","have a car","want tea"];
+var A1_AN=[["apple","an"],["umbrella","an"],["egg","an"],["orange","an"],["elephant","an"],["idea","an"],["car","a"],["banana","a"],["book","a"],["house","a"],["dog","a"],["teacher","a"],["table","a"],["window","a"]];
+var A1_PL=[["child","children","childs|childrens|childen"],["box","boxes","boxs|boxies|boxen"],["city","cities","citys|cityes|citis"],["man","men","mans|mens|manes"],["woman","women","womans|womens|womanes"],["knife","knives","knifes|knifs|knifves"],["bus","buses","buss|busies|busen"],["tooth","teeth","tooths|teeths|toothes"],["baby","babies","babys|babyes|babis"],["watch","watches","watchs|watchies|watchen"]];
+var A1_PREP=[["Monday","on"],["Friday evening","on"],["7 o’clock","at"],["night","at"],["noon","at"],["July","in"],["2020","in"],["the morning","in"],["my birthday","on"],["Sunday","on"],["the evening","in"],["midnight","at"]];
+var A2_PAST=[["go","went","gone","to the market"],["see","saw","seen","a great film"],["buy","bought","bought","a new phone"],["eat","ate","eaten","pasta for lunch"],["take","took","taken","the bus to work"],["write","wrote","written","an email to my boss"],["drink","drank","drunk","two cups of coffee"],["leave","left","left","home at seven"],["meet","met","met","an old friend"],["give","gave","given","her a present"],["come","came","come","home late"],["make","made","made","a cake"]],
+    A2_WHEN=["Yesterday","Last weekend","Two days ago","Last night","Last year"],A2_WHO=["I","we","she","they","he"];
+var B1_PP_FOR=["three years","ten minutes","a long time","two weeks","six months"],B1_PP_SINCE=["2019","Monday","I was a child","last June","9 o’clock"],
+    B1_PP_V=[["I have lived here","lived"],["She has known him","known"],["We have worked at this company","worked"],["They have been married","been"]];
+/* vocabulary: [word, pt, band] */
+var XV=[
+["happy","feliz","A1"],["sad","triste","A1"],["hot","quente","A1"],["cold","frio","A1"],["big","grande","A1"],["small","pequeno","A1"],["father","pai","A1"],["mother","mãe","A1"],["house","casa","A1"],["breakfast","café da manhã","A1"],["school","escola","A1"],["window","janela","A1"],["friend","amigo","A1"],["work","trabalho","A1"],
+["borrow","pegar emprestado","A2"],["lend","emprestar","A2"],["cheap","barato","A2"],["expensive","caro","A2"],["tired","cansado","A2"],["early","cedo","A2"],["luggage","bagagem","A2"],["ticket","passagem","A2"],["cook","cozinhar","A2"],["crowded","lotado","A2"],["lost","perdido","A2"],["neighbour","vizinho","A2"],["receipt","recibo","A2"],["fix","consertar","A2"],["invite","convidar","A2"],["pocket","bolso","A2"],["enough","suficiente","A2"],["headache","dor de cabeça","A2"],
+["achieve","alcançar","B1"],["improve","melhorar","B1"],["behave","comportar-se","B1"],["decrease","diminuir","B1"],["fair","justo","B1"],["reliable","confiável","B1"],["challenge","desafio","B1"],["attend","comparecer a","B1"],["suggest","sugerir","B1"],["fortunately","felizmente","B1"],["notice","perceber","B1"],["refuse","recusar","B1"],["unemployed","desempregado","B1"],["brave","corajoso","B1"],["warn","avisar","B1"],["environment","meio ambiente","B1"],["rent","alugar","B1"],["crowd","multidão","B1"],["lack","falta","B1"],["shy","tímido","B1"],
+["thorough","minucioso","B2"],["reluctant","relutante","B2"],["overwhelmed","sobrecarregado","B2"],["assume","presumir","B2"],["cope with","lidar com","B2"],["gather","reunir","B2"],["eventually","por fim","B2"],["resign","pedir demissão","B2"],["claim","alegar","B2"],["scarce","escasso","B2"],["blame","culpar","B2"],["tackle","enfrentar","B2"],["flaw","falha","B2"],["stubborn","teimoso","B2"],["supervise","supervisionar","B2"],["raise","aumentar","B2"],["rely on","depender de","B2"],["obvious","óbvio","B2"],["seek","procurar","B2"],["spot","avistar","B2"],
+["meticulous","meticuloso","C1"],["ubiquitous","onipresente","C1"],["ambiguous","ambíguo","C1"],["mitigate","atenuar","C1"],["undermine","minar","C1"],["scrutiny","escrutínio","C1"],["resilient","resiliente","C1"],["alleviate","aliviar","C1"],["pragmatic","pragmático","C1"],["inevitable","inevitável","C1"],["elusive","esquivo","C1"],["foster","fomentar","C1"],["hinder","atrapalhar","C1"],["lucrative","lucrativo","C1"],["candid","franco","C1"],["bias","viés","C1"],["foresee","prever","C1"],["thrive","prosperar","C1"],["oversight","descuido","C1"],["endorse","endossar","C1"]];
+var XVC=[["shift","plantão"],["ward","ala do hospital"],["discharge","alta hospitalar"],["symptom","sintoma"],["vital signs","sinais vitais"],["handover","passagem de plantão"],["dosage","dosagem"],["prescription","receita médica"],["referral","encaminhamento"],["caregiver","cuidador"],["deadline","prazo"],["workload","carga de trabalho"],["strength","ponto forte"],["weakness","ponto fraco"],["salary","salário"],["notice period","aviso prévio"],["teamwork","trabalho em equipe"],["remote","remoto"],["follow up","dar seguimento"],["confidential","confidencial"],["medical record","prontuário"],["stakeholder","parte interessada"],["bedside","beira do leito"],["bloodwork","exames de sangue"]];
+/* reading: {id, band, text, qs:[[question, correct, "wrong|wrong|wrong", reason]]} */
+var XR=[
+{id:"r-a1-1",b:"A1",t:"Tom is a student. He is twenty years old. He lives in a small flat with his sister. Every morning he gets up at seven and has breakfast. Then he goes to school by bus.",qs:[["How does Tom go to school?","By bus.","On foot.|By car.|By bike.","O texto diz: he goes to school by bus."],["Who does Tom live with?","His sister.","His mother.|His friend.|He lives alone.","O texto diz: he lives in a small flat with his sister."]]},
+{id:"r-a1-2",b:"A1",t:"Maria works in a shop. The shop opens at nine and closes at six. On Saturdays she works until two. On Sundays she stays at home and cooks with her mother.",qs:[["When does the shop close?","At six.","At nine.|At two.|At seven.","O texto diz: closes at six."],["What does Maria do on Sundays?","She cooks with her mother.","She works in the shop.|She goes to school.|She travels.","O texto diz: on Sundays she ... cooks with her mother."]]},
+{id:"r-a2-1",b:"A2",t:"Last summer, Ben visited his grandparents in Scotland. The weather was cold and rainy, so he spent most days inside, playing cards and reading. On the last weekend, the sun finally came out and they had a picnic by the lake. Ben says it was the best part of the trip.",qs:[["Why did Ben stay inside most days?","Because the weather was bad.","Because he was ill.|Because he had homework.|Because his grandparents worked.","O texto diz: cold and rainy, so he spent most days inside."],["When did they have a picnic?","On the last weekend.","On the first day.|Every Sunday.|In the evening.","O texto diz: on the last weekend ... a picnic."]]},
+{id:"r-a2-2",b:"A2",t:"Café Luna is open Monday to Saturday, from 8 am to 6 pm. It is closed on Sundays. Customers can use the free Wi-Fi: please ask for the code at the counter. Children under six eat free with an adult on Tuesdays.",qs:[["What do you need to use the Wi-Fi?","The code from the counter.","A receipt.|A card.|An adult.","O texto diz: ask for the code at the counter."],["When do children under six eat free?","On Tuesdays, with an adult.","On Sundays.|Every day.|On Saturdays, alone.","O texto diz: free with an adult on Tuesdays."]]},
+{id:"r-b1-1",b:"B1",t:"Hi Laura, I’m sorry, but I can’t come to your party on Friday. My boss asked me to finish a report by Monday, so I’ll have to work this weekend. I really wanted to see everyone, though! Could we have lunch next week instead? I’m free on Wednesday or Thursday. Let me know what suits you. Best, Paul",qs:[["Why can’t Paul come to the party?","He has to finish a report.","He is on holiday.|He is ill.|He forgot the date.","O texto diz: my boss asked me to finish a report."],["What does Paul suggest?","Having lunch the following week.","Moving the party to Monday.|Working together on Friday.|Cancelling the party.","O texto diz: Could we have lunch next week instead?"]]},
+{id:"r-b1-2",b:"B1",t:"More and more people work from home. Many say they save time because they don’t need to commute, and they feel less stressed. However, some workers feel lonely and find it difficult to separate work from free time. Companies are now trying a mixed model, with two or three days at the office each week.",qs:[["What problem do some home workers have?","They feel lonely and can’t switch off.","They earn less money.|They travel too much.|They have no computer.","O texto diz: feel lonely and find it difficult to separate work from free time."],["What are many companies trying now?","A mix of office days and home days.","Only remote work.|Only office work.|A shorter working day.","O texto diz: a mixed model, with two or three days at the office."]]},
+{id:"r-b2-1",b:"B2",t:"A recent study found that teenagers who sleep fewer than seven hours a night are twice as likely to struggle with concentration at school. Researchers point out, however, that the link is not necessarily causal: stress, screen use and irregular schedules may all play a part. The authors therefore recommend changing habits as a whole rather than focusing on bedtime alone.",qs:[["What do the researchers say about the link between sleep and concentration?","Other factors may also be involved.","Lack of sleep is the only cause.|There is no link at all.|It only affects adults.","O texto diz: the link is not necessarily causal."],["What do the authors recommend?","Adjusting overall habits, not only bedtime.","Going to bed much earlier.|Banning screens at school.|Sleeping fewer hours.","O texto diz: changing habits as a whole rather than bedtime alone."]]},
+{id:"r-b2-2",b:"B2",t:"When the company moved to a four-day week, managers expected a drop in output. Instead, productivity rose by 8 percent over the first six months, and staff turnover fell sharply. Critics argue that the results may reflect the novelty of the change, and that customer-facing teams struggled to cover all five days. The firm has decided to extend the trial for another year before making it permanent.",qs:[["What happened to productivity in the first six months?","It increased.","It fell sharply.|It stayed the same.|It was not measured.","O texto diz: productivity rose by 8 percent."],["Why did the firm extend the trial?","To check whether the results last.","Because productivity dropped.|Because staff asked for five days.|Because customers left.","O texto sugere cautela: extend the trial before making it permanent."]]},
+{id:"r-c1-1",b:"C1",t:"Although the policy was widely hailed as a breakthrough, its early effects have been uneven. Urban areas, where infrastructure was already in place, saw rapid uptake, whereas rural communities, ostensibly the intended beneficiaries, lagged behind. Analysts suggest that the design overlooked logistical barriers, and that without targeted funding the gap is likely to widen rather than close.",qs:[["What is suggested about rural communities?","They have benefited less than intended.","They adopted the policy first.|They rejected the policy.|They were not affected at all.","O texto diz: rural communities ... lagged behind."],["What is the analysts’ main concern?","That inequality may grow without specific funding.","That cities will lose funding.|That the policy is too expensive.|That the gap has already closed.","O texto diz: without targeted funding the gap is likely to widen."]]},
+{id:"r-c1-2",b:"C1",t:"The author contends that nostalgia, far from being a harmless longing for the past, often serves as a selective filter: it preserves the pleasant and quietly discards the inconvenient. Readers, she warns, should therefore treat memoirs not as records but as interpretations, shaped as much by what is omitted as by what is told.",qs:[["What does the author imply about memoirs?","They offer a partial version of events.","They are reliable historical records.|They are always dishonest.|They avoid the past.","O texto diz: interpretations, shaped as much by what is omitted."],["What does “selective filter” suggest about nostalgia?","It keeps only some memories.","It erases all memories.|It makes memories more accurate.|It only affects the future.","Selective filter = mantém o agradável e descarta o incômodo."]]},
+{id:"r-car-1",b:"B1",c:1,t:"Shift handover at 7 a.m.: Mr. Lopez in room 4 had a quiet night but still has a mild fever. He needs his antibiotics at 9 a.m. and another blood test before lunch. Mrs. Reed in room 6 is going home today; her daughter will pick her up at noon.",qs:[["What does Mr. Lopez need before lunch?","Another blood test.","His antibiotics.|A discharge letter.|A visit from his daughter.","O texto diz: another blood test before lunch."],["Who is going home today?","Mrs. Reed.","Mr. Lopez.|Her daughter.|Nobody.","O texto diz: Mrs. Reed ... is going home today."]]},
+{id:"r-a1-3",b:"A1",t:"My name is Sara. I have a dog and two cats. The dog is big and brown. The cats are small and white. I feed them every morning, and in the evening we go to the park.",qs:[["What color is the dog?","Brown.","White.|Black.|Red.","O texto diz: the dog is big and brown."],["When does Sara feed the animals?","Every morning.","In the evening.|At night.|On Sundays.","O texto diz: I feed them every morning."]]},
+{id:"r-a1-4",b:"A1",t:"Tim and Lucy are brother and sister. They like pizza, but Tim does not like fish. On Saturdays, they watch a film at home. Lucy likes comedy films. Tim likes action films.",qs:[["What does Tim not like?","Fish.","Pizza.|Films.|Saturdays.","O texto diz: Tim does not like fish."],["What kind of films does Lucy like?","Comedy films.","Action films.|Fish films.|Sad films.","O texto diz: Lucy likes comedy films."]]},
+{id:"r-a2-3",b:"A2",t:"The city library is moving to a new building next month. The old library will close on May 28 and the new one will open on June 10. During the two weeks in between, you can return books at the town hall, but you cannot borrow new ones.",qs:[["What can people do at the town hall in those two weeks?","Return books.","Borrow new books.|Read magazines.|Join the library.","O texto diz: you can return books at the town hall."],["When will the new library open?","On June 10.","On May 28.|Next week.|In two months.","O texto diz: the new one will open on June 10."]]},
+{id:"r-a2-4",b:"A2",t:"Last Sunday I went to a market with my aunt. I bought a blue scarf for my mother and a small plant for myself. My aunt bought nothing because everything was too expensive for her. We had lunch at a little café before going home.",qs:[["Who was the scarf for?","The writer’s mother.","The writer’s aunt.|The writer herself.|A friend.","O texto diz: a blue scarf for my mother."],["Why did the aunt buy nothing?","Everything was too expensive.","She was not hungry.|She forgot her money.|The market was closed.","O texto diz: everything was too expensive for her."]]},
+{id:"r-b1-3",b:"B1",t:"Dear residents, the water supply will be cut off on Thursday from 9 a.m. to 1 p.m. because of repairs on the main pipe. We recommend storing some water beforehand. If the work finishes earlier, we will send a text message.",qs:[["Why will the water be cut off?","Because of repairs.","Because of a drought.|Because of unpaid bills.|Because of a storm.","O texto diz: because of repairs on the main pipe."],["How will residents know if the work ends early?","They will receive a text message.","They will hear an announcement.|They will see a notice on the door.|They will get a letter.","O texto diz: we will send a text message."]]},
+{id:"r-b1-4",b:"B1",t:"Marta used to spend her weekends shopping, but last year she started volunteering at an animal shelter. At first she only cleaned the cages. Now she helps with adoption events, and she says it has made her more patient and confident.",qs:[["What did Marta do at first at the shelter?","She cleaned the cages.","She organised events.|She took animals home.|She trained dogs.","O texto diz: At first she only cleaned the cages."],["How does Marta say the experience has changed her?","She is more patient and confident.","She is busier and more stressed.|She spends more money.|She is less interested in animals.","O texto diz: more patient and confident."]]},
+{id:"r-b2-3",b:"B2",t:"Critics of the new parking rules argue that they penalise people who have no alternative to driving, such as those living in areas with poor public transport. Supporters reply that the extra income will fund bus services, which in the long run should reduce car use. So far, the council has not published any figures to support either claim.",qs:[["What is the supporters’ main argument?","The revenue can improve public transport.","Fewer people own cars.|Drivers will pay less.|Parking is already cheap.","O texto diz: the extra income will fund bus services."],["What does the text say about evidence?","Neither side has published data to back its claim.","Studies clearly support the supporters.|Figures prove the critics right.|The council released a detailed report.","O texto diz: the council has not published any figures."]]},
+{id:"r-b2-4",b:"B2",t:"Although remote work has increased flexibility, several managers report that informal learning has suffered. Newcomers miss the chance to overhear how experienced colleagues handle difficult calls, and small questions that would be asked across a desk often go unasked. Some firms now schedule “open office hours” on video to make up for this.",qs:[["What has suffered with remote work, according to some managers?","Informal learning.","Salaries.|Flexibility.|Video quality.","O texto diz: informal learning has suffered."],["Why do some firms schedule open office hours?","To replace casual conversations.","To reduce meetings.|To monitor staff.|To shorten the working day.","O texto diz: to make up for this (the lost informal learning)."]]},
+{id:"r-c1-3",b:"C1",t:"Proponents of the reform insist that it will streamline procedures without diluting safeguards. Detractors, however, contend that the timetable is unrealistic and that smaller institutions, lacking dedicated compliance staff, will bear a disproportionate burden. The minister has conceded that some adjustments may be necessary but has refused to postpone implementation.",qs:[["What is the detractors’ main objection?","Small institutions will be hit hardest.","The reform removes all safeguards.|The minister has resigned.|Large institutions will close.","O texto diz: smaller institutions ... will bear a disproportionate burden."],["What has the minister done?","Admitted tweaks may be needed but kept the date.","Cancelled the reform.|Delayed it by a year.|Rejected every criticism.","O texto diz: conceded adjustments ... refused to postpone."]]},
+{id:"r-car-3",b:"B1",c:1,t:"Patient chart: Ms. Gomez, 67, admitted with chest pain. Blood pressure is slightly high. The doctor ordered an ECG and asked the nurse to check her vital signs every two hours. She has no known allergies and is waiting for a bed in the cardiology ward.",qs:[["How often should her vital signs be checked?","Every two hours.","Every hour.|Once a day.|Every four hours.","O texto diz: every two hours."],["Where is Ms. Gomez waiting to go?","The cardiology ward.","The emergency room.|Home.|The pharmacy.","O texto diz: waiting for a bed in the cardiology ward."]]},
+{id:"r-car-4",b:"B2",c:1,t:"For the medical scribe role, applicants must type at least 60 words per minute and be familiar with clinical terminology. Training is provided for the electronic health record system. The position is fully remote, but scribes must be available for a set schedule and keep all patient information strictly confidential.",qs:[["What training does the company provide?","Training on the electronic health record system.","Typing lessons.|Medical school courses.|English classes.","O texto diz: Training is provided for the electronic health record system."],["What is required of all scribes?","To keep patient information confidential.","To work in the hospital every day.|To choose their own hours.|To hold a nursing licence.","O texto diz: keep all patient information strictly confidential."]]},
+{id:"r-car-2",b:"B2",c:1,t:"The interviewer asked Carla why she wanted to change careers. She explained that after eight years in nursing she had become curious about remote work and documentation. She added that her clinical background would help her understand medical terms quickly, although she was still learning the software tools used in the role.",qs:[["What does Carla see as her main advantage?","Her clinical background.","Her experience with software.|Her years in sales.|Her degree in law.","O texto diz: her clinical background would help her."],["What is she still learning?","The software tools.","Medical terms.|Nursing procedures.|English grammar.","O texto diz: still learning the software tools."]]}
+];
+
+/* ---------- small helpers ---------- */
+function rnd(n){return Math.floor(Math.random()*n)}
+function pick(a){return a[rnd(a.length)]}
+function shuf(a){var b=a.slice(),i,j,t;for(i=b.length-1;i>0;i--){j=rnd(i+1);t=b[i];b[i]=b[j];b[j]=t}return b}
+function low(s){return String(s).toLowerCase()}
+function uniq(a){var s={},o=[];a.forEach(function(x){var k=low(x);if(!s[k]){s[k]=1;o.push(x)}});return o}
+function pctF(n,d){return d>0?Math.floor(n*100/d):0}   /* integer arithmetic, always floors: 11/15 = 73% */
+function lc(s){return s==="I"||s==="Tom"?s:s.charAt(0).toLowerCase()+s.slice(1)}
+function lvLabel(i,plus){return(i<0?"Pré-A1":LVS[i])+(plus?"+":"")}
+function jget(k,def){try{var o=JSON.parse(localStorage.getItem(k)||"null");if(o&&o.v===1)return o}catch(e){}return def}
+function jset(k,o){try{localStorage.setItem(k,JSON.stringify(o))}catch(e){}}
+function exLoad(){var o=jget(EXK,null)||{v:1,level:null,mod:{}};o.mod=o.mod||{};return o}
+function histLoad(){var o=jget(EXH,null);if(!o||!o.s)o={v:1,s:[]};return o}
+function recentIds(){   /* id -> age in sessions (1 = the latest session); only the stored sessions are known */
+  var set={},h=histLoad().s,n=h.length;
+  h.forEach(function(x,k){var age=n-k;x.ids.forEach(function(i){if(!set[i]||age<set[i])set[i]=age})});return set;
+}
+function histPush(kind,ids){var h=histLoad();h.s.push({t:Date.now(),k:kind,ids:ids});if(h.s.length>HIST_MAX)h.s=h.s.slice(-HIST_MAX);jset(EXH,h)}
+function mcq(q,ok,bad,why,extra){
+  var w=uniq(bad.filter(function(x){return low(x)!==low(ok)}));w=shuf(w).slice(0,3);
+  var r={q:q,ok:ok,opts:shuf([ok].concat(w)),why:why||""};for(var k in extra)r[k]=extra[k];return r;
+}
+/* ---------- real sentences of the app, grouped by band ---------- */
+function okP(p){return p&&p.id&&p.en&&p.pt}
+function nW(s){return s.split(/\s+/).length}
+var POOLS=null;
+function pools(fresh){
+  if(POOLS&&!fresh)return POOLS;
+  var P={A1:[],A2:[],B1:[],B2:[],C1:[],CAR:[]},seen={};
+  function add(b,p){if(okP(p)&&!seen[p.id]&&nW(p.en)>=3&&P[b]){seen[p.id]=1;P[b].push(p)}}
+  try{BEGIN.mods.forEach(function(m){(m.kind==="phrase"?m.items:[]).concat(m.sh||[]).forEach(function(p){add("A1",p)})})}catch(e){}
+  try{LVS.slice(1).forEach(function(l){(AIPH[l]||[]).forEach(function(p){add(l,p)})})}catch(e){}
+  try{LIB.frases.forEach(function(p){add(p.lvl,p)})}catch(e){}
+  try{Object.keys(ESS).forEach(function(k){ESS[k].items.forEach(function(p){add("A2",p)})})}catch(e){}
+  try{CAREER.ph.forEach(function(p){add("CAR",p)})}catch(e){}
+  POOLS=P;return P;
+}
+function hasAudio(p){try{return !!manifestItem(p)}catch(e){return false}}
+/* ---------- grammar templates ---------- */
+var TPL=null;
+function fixedT(id){
+  var d=XT[id],list=d[1];
+  return {id:id,gen:function(){var i=rnd(list.length),v=list[i];return {key:id+":"+i,q:v[0],ok:v[1],bad:v[2].split("|"),why:v[3]}}};
+}
+function slotT(id,fn){return {id:id,gen:fn}}
+function tpls(){
+  if(TPL)return TPL;
+  var T={A1:[],A2:[],B1:[],B2:[],C1:[],CAR:[]};
+  ["a1poss","a1pc"].forEach(function(i){T.A1.push(fixedT(i))});
+  ["a2comp","a2sup","a2qty","a2fut","a2pcont","a2wh"].forEach(function(i){T.A2.push(fixedT(i))});
+  ["b1c1","b1c2","b1pass","b1used","b1modal","b1rel","b1ger"].forEach(function(i){T.B1.push(fixedT(i))});
+  ["b2c3","b2rep","b2wish","b2pperf","b2ded","b2link","b2pass2"].forEach(function(i){T.B2.push(fixedT(i))});
+  ["c1inv","c1subj","c1condinv","c1part","c1cleft","c1mixed","c1rather"].forEach(function(i){T.C1.push(fixedT(i))});
+  T.CAR.push(fixedT("car"));T.CAR.push(fixedT("car2"));
+  T.A1.push(slotT("a1be",function(){
+    var ppl=Math.random()<.65,s=pick(ppl?A1BE_P:A1BE_T),pr=pick(ppl?A1BE_PP:A1BE_TP);
+    return {key:"a1be:"+s[0]+"|"+pr,q:s[0]+" ___ "+pr+".",ok:s[1],bad:["am","is","are"].filter(function(x){return x!==s[1]}),why:s[0]+" combina com "+s[1]+"."};
+  }));
+  T.A1.push(slotT("a1do",function(){
+    var three=Math.random()<.5,s=pick(three?A1_DO_S3:A1_DO_PL),v=pick(A1_DO_VP);
+    if(Math.random()<.5)return {key:"a1do:s:"+s+"|"+v,q:s+" ___ "+v+".",ok:three?"doesn’t":"don’t",bad:three?["don’t","isn’t","not"]:["doesn’t","isn’t","aren’t"],why:"No presente simples negativo: "+(three?"he/she/it usam doesn’t.":"I/you/we/they usam don’t.")};
+    return {key:"a1do:q:"+s+"|"+v,q:"___ "+lc(s)+" "+v+"?",ok:three?"Does":"Do",bad:three?["Do","Is","Are"]:["Does","Is","Are"],why:"Pergunta no presente simples: "+(three?"he/she/it usam Does.":"I/you/we/they usam Do.")};
+  }));
+  T.A1.push(slotT("a1an",function(){
+    var n=pick(A1_AN);return {key:"a1an:"+n[0],q:"She has ___ "+n[0]+".",ok:n[1],bad:[n[1]==="a"?"an":"a"],why:"Use an antes de som de vogal e a antes de som de consoante."};
+  }));
+  T.A1.push(slotT("a1pl",function(){
+    var n=pick(A1_PL);return {key:"a1pl:"+n[0],q:"There are two ___ in the picture.",ok:n[1],bad:n[2].split("|"),why:"O plural de "+n[0]+" é "+n[1]+"."};
+  }));
+  T.A1.push(slotT("a1prep",function(){
+    var n=pick(A1_PREP);return {key:"a1prep:"+n[0],q:"We meet ___ "+n[0]+".",ok:n[1],bad:["in","on","at"].filter(function(x){return x!==n[1]}),why:"Use at para horas e pontos do dia, on para dias e in para meses, anos e partes do dia."};
+  }));
+  T.A2.push(slotT("a2past",function(){
+    var v=pick(A2_PAST),when=pick(A2_WHEN),who=pick(A2_WHO),reg=v[0]==="see"?"seed":(/e$/.test(v[0])?v[0]+"d":v[0]+"ed"),ing=v[0].replace(/e$/,"")+"ing";
+    var bad=uniq([v[0],v[2]!==v[1]?v[2]:ing,reg,ing]).filter(function(x){return x!==v[1]});
+    return {key:"a2past:"+v[0]+"|"+when+"|"+who,q:when+", "+who+" ___ "+v[3]+".",ok:v[1],bad:bad,why:"O passado de "+v[0]+" é irregular: "+v[1]+"."};
+  }));
+  T.B1.push(slotT("b1pp",function(){
+    var f=Math.random()<.5,vr=pick(B1_PP_V),t=pick(f?B1_PP_FOR:B1_PP_SINCE);
+    return {key:"b1pp:"+vr[0]+"|"+t,q:vr[0]+" ___ "+t+".",ok:f?"for":"since",bad:[f?"since":"for","during","from"],why:f?"For + duração (three years).":"Since + ponto no tempo (2019, Monday)."};
+  }));
+  TPL=T;return T;
+}
+/* grammar questions of the app (the 195 exercises of the Gramática topics). Five of them have a second defensible answer
+   when read alone, so the exam leaves them out; in the reported-speech topic the exam states the rule (tense backshift). */
+var GRAM_SKIP={"We ___ dinner at eight.":1,"She ___ angry if you forget her birthday.":1,"The new bridge ___ next year.":1,"I wish it ___ raining. I want to go out.":1,"She wishes her boss ___ more friendly.":1};
+function bankGramPick(band){
+  var bands=band==="CAR"?["B1","B2"]:[band],b=pick(bands);
+  try{
+    var idx=[];GRAM.forEach(function(t,ti){if(t.lvl===b)idx.push(ti)});
+    if(!idx.length)return null;
+    for(var n=0;n<12;n++){
+      var ti=pick(idx),t=GRAM[ti],qi=rnd(t.q.length),q=t.q[qi];
+      if(GRAM_SKIP[q[0]])continue;
+      return {key:"gr:"+ti+":"+qi,q:(/Discurso indireto/.test(t.title)?"Discurso indireto (recue o tempo verbal): ":"")+q[0],ok:q[1][q[2]],bad:q[1].filter(function(_,k){return k!==q[2]}),why:q[3]};
+    }
+  }catch(e){}
+  return null;
+}
+/* ---------- one generator per question type; each returns a candidate with a stable id ---------- */
+function mk(type,band,raw,extra){
+  var r=mcq(raw.q,raw.ok,raw.bad,raw.why,extra);r.id=raw.key;if(!r.ids)r.ids=[raw.key];r.type=type;r.sk=SK_OF[type];r.lvl=band;return r;
+}
+function make(type,band){
+  var T=tpls(),P,p,c,k;
+  if(type==="gram"){
+    var raw=Math.random()<.4?bankGramPick(band):null;
+    if(!raw){var list=T[band];if(band==="CAR"&&Math.random()<.35)list=T.B1.concat(T.B2);raw=pick(list).gen()}
+    return mk("gram",band,raw);
+  }
+  if(type==="struct"){
+    var bb=band==="CAR"?pick(["B1","B2"]):band,i=rnd(XS[bb].length),v=XS[bb][i];
+    return mk("struct",band,{key:"st:"+bb+":"+i,q:v[0],ok:v[1],bad:v[2].split("|"),why:v[3]});
+  }
+  if(type==="vocab"){
+    var pool,dirEN=Math.random()<.6;
+    if(band==="CAR")pool=XVC.map(function(x){return {en:x[0],pt:x[1],pos:""}});
+    else{
+      pool=XV.filter(function(x){return x[2]===band}).map(function(x){return {en:x[0],pt:x[1],pos:""}});
+      if(band==="A1")try{BEGIN.mods.forEach(function(m){if(m.kind==="word")m.items.forEach(function(w){if(w.en&&w.pt&&!/^\d+$/.test(w.en))pool.push({en:w.en,pt:w.pt,pos:""})})})}catch(e){}
+      if(band==="B1")try{VOCAB.forEach(function(w){pool.push({en:w[0],pt:w[2],pos:w[1]})})}catch(e){}
+    }
+    if(pool.length<4)return null;
+    var w=pick(pool),others=pool.filter(function(x){return x.en!==w.en&&x.pt!==w.pt&&low(x.pt.split(" ")[0])!==low(w.pt.split(" ")[0])});
+    if(others.length<3)return null;
+    others=shuf(others).slice(0,3);
+    var pos=w.pos?" ("+w.pos+")":"";
+    if(dirEN)return mk("vocab",band,{key:"vo:en:"+w.en,q:"O que significa “"+w.en+"”"+pos+"?",ok:w.pt,bad:others.map(function(x){return x.pt}),why:w.en+" = "+w.pt+"."});
+    return mk("vocab",band,{key:"vo:pt:"+w.en,q:"Qual palavra em inglês significa “"+w.pt+"”"+pos+"?",ok:w.en,bad:others.map(function(x){return x.en}),why:w.pt+" = "+w.en+"."});
+  }
+  if(type==="read"){
+    var ps=XR.filter(function(x){return band==="CAR"?x.c:(!x.c&&x.b===band)});if(!ps.length)return null;
+    var pa=pick(ps),qi2=rnd(pa.qs.length),qq=pa.qs[qi2];
+    return mk("read",band,{key:"rd:"+pa.id+":"+qi2,q:qq[0],ok:qq[1],bad:qq[2].split("|"),why:qq[3]},{ctx:pa.t});
+  }
+  P=pools()[band]||[];
+  if(type==="listen"||type==="trans"){
+    var cand=P.filter(function(x){return type==="trans"||hasAudio(x)});if(!cand.length)return null;
+    p=pick(cand);
+    var n0=nW(p.en),wset={};p.en.toLowerCase().split(/\W+/).forEach(function(x){wset[x]=1});
+    var near=P.filter(function(x){if(x.id===p.id)return false;var ws=x.en.toLowerCase().split(/\W+/),sh=ws.filter(function(y){return wset[y]}).length;return Math.abs(nW(x.en)-n0)<=6&&sh/ws.length<.6});
+    if(near.length<3)near=P.filter(function(x){return x.id!==p.id});
+    if(near.length<3)return null;
+    near=shuf(near).slice(0,3);
+    if(type==="listen")return mk("listen",band,{key:"li:"+p.id,q:"Ouça a frase e escolha o que você ouviu.",ok:p.en,bad:near.map(function(x){return x.en}),why:"Tradução: “"+p.pt+"”."},{audio:{id:p.id,en:p.en},ids:["li:"+p.id,"au:"+p.id],id:"li:"+p.id});
+    return mk("trans",band,{key:"tr:"+p.id,q:"Qual é a tradução de: “"+p.en+"”?",ok:p.pt,bad:near.map(function(x){return x.pt}),why:"“"+p.en+"” = “"+p.pt+"”."});
+  }
+  return null;
+}
+function minAge(c,recent){var a=Infinity;c.ids.forEach(function(i){if(recent[i]&&recent[i]<a)a=recent[i]});return a}
+/* a question is "fresh" when it was not in the last REP_WIN sessions; when the pool has nothing fresh left, the one seen longest ago wins */
+function gen(type,band,used,recent){
+  var best=null,bestAge=-1,t,c,a;
+  for(t=0;t<120;t++){
+    c=make(type,band);if(!c)return null;
+    if(used[c.id]||c.ids.some(function(i){return used[i]}))continue;
+    a=minAge(c,recent);
+    if(a>REP_WIN)return c;
+    if(a>bestAge){best=c;bestAge=a}
+  }
+  return best;
+}
+function take(type,band,used,recent,out){
+  var c=gen(type,band,used,recent);
+  if(!c&&(type==="listen"))c=gen("trans",band,used,recent);
+  if(!c&&(type==="read"||type==="vocab"))c=gen("gram",band,used,recent);
+  if(!c)return;
+  c.ids.forEach(function(i){used[i]=1});out.push({q:c,ans:null});
+}
+/* shadowing rounds: real sentences with an existing MP3 whenever possible */
+function shadowPick(band,used,recent){
+  var P=(pools()[band]||[]).filter(function(p){var n=nW(p.en);return n>=3&&n<=(band==="C1"?17:13)&&!used["sh:"+p.id]&&!used["au:"+p.id]&&!used["li:"+p.id]});
+  function age(p){return Math.min(recent["sh:"+p.id]||Infinity,recent["au:"+p.id]||Infinity)}
+  var fresh=P.filter(function(p){return age(p)>REP_WIN}),withA=fresh.filter(hasAudio),pool=withA.length?withA:fresh;
+  if(!pool.length){   /* nothing fresh: take the ones heard longest ago (with audio first) */
+    var mx=0;P.forEach(function(p){mx=Math.max(mx,age(p)===Infinity?99:age(p))});
+    pool=P.filter(function(p){return (age(p)===Infinity?99:age(p))===mx});var wa=pool.filter(hasAudio);if(wa.length)pool=wa;
+  }
+  if(!pool.length)return null;
+  var p=pick(pool);used["sh:"+p.id]=1;used["au:"+p.id]=1;return p;
+}
+/* ---------- sessions ---------- */
+function buildLevel(){
+  var recent=recentIds(),used={},items=[],shadow=[];
+  LVS.forEach(function(b){
+    var part=[],lis=pools()[b].some(hasAudio);
+    ["gram","gram","struct","vocab","read",(lis&&Math.random()<.6)?"listen":"trans"].forEach(function(t){take(t,b,used,recent,part)});
+    items=items.concat(shuf(part));
+  });
+  LVS.forEach(function(b){var p=shadowPick(b,used,recent);if(p)shadow.push({p:p,band:b,st:null,pct:null})});
+  var S={kind:"level",items:items,shadow:shadow,i:0,stage:"q",practice:false};
+  histPush("level",Object.keys(used));return S;
+}
+function buildModule(k){
+  var m=MODS.filter(function(x){return x.k===k})[0],b=m.b,recent=recentIds(),used={},items=[],shadow=[],lis=(pools()[b]||[]).some(hasAudio);
+  var plan=["gram","gram","gram","gram","gram","struct","struct","vocab","vocab","vocab","read","read",(lis&&Math.random()<.7)?"listen":"trans",(lis&&Math.random()<.7)?"listen":"trans","trans"];
+  plan.forEach(function(t){take(t,b,used,recent,items)});
+  items=shuf(items);
+  for(var r=0;r<3;r++){var p=shadowPick(b,used,recent);if(p)shadow.push({p:p,band:b,st:null,pct:null})}
+  var S={kind:"mod",mod:k,modTitle:m.t,items:items,shadow:shadow,i:0,stage:"q",practice:false};
+  histPush("mod:"+k,Object.keys(used));return S;
+}
+/* ---------- scoring (strict) ---------- */
+function isOk(it){return it.ans!==null&&it.ans!==""&&it.ans===it.q.ok}
+function isSkip(it){return it.ans===""||it.ans===null}
+function skillStats(items){
+  var o={};Object.keys(SKL).forEach(function(k){o[k]={n:0,c:0}});
+  items.forEach(function(x){var s=o[x.q.sk];s.n++;if(isOk(x))s.c++});
+  return o;
+}
+function speechSummary(rounds){
+  var off=rounds.filter(function(r){return r.st==="off"}).length,m=rounds.filter(function(r){return r.st==="ok"||r.st==="skip"}),pcts=m.map(function(r){return r.st==="ok"?r.pct:0});
+  return {n:rounds.length,off:off,measured:m.length,unm:rounds.filter(function(r){return r.st==="unm"}).length,mean:pcts.length?Math.floor(pcts.reduce(function(a,b){return a+b},0)/pcts.length):null};
+}
+/* ---------- views: one base class + two isolated subclasses (ES5 prototypes) ----------
+   SVOExamSectionBase      shared flow only: question screen, shadowing rounds, result frame, "Refazer erros", mic cleanup
+   SvoLevelTestView        Teste de Nível (A1 → C1): own render/start/finish, band consistency, "+" and downgrade, own "Melhor" (svo.exams.v1 → level)
+   SvoModuleExamsView      Provas por módulo: own list + exam screens, hard 80% cut, own "Melhor" per exam (svo.exams.v1 → mod.<k>)
+   Each view keeps its own session in this.S. Neither touches the Gramática topic list: the home cards come from card(). */
+var ACTIVE=null;
+function gx(){$("menu").hidden=true;$("hub").hidden=true;$("gram").hidden=false;$("gramlist").hidden=true;$("gramhead").hidden=true;$("gramex").hidden=false;var b=$("gramex");b.innerHTML="";return b}
+function inherit(C,P){C.prototype=Object.create(P.prototype);C.prototype.constructor=C;return C}
+function needs(n){return function(){throw new Error("SVOExamSectionBase."+n+"() must be implemented by the subclass")}}
+function ruleBox(title,lines){
+  var d=el("div","rule");d.appendChild(el("b",null,title));
+  lines.forEach(function(t){d.appendChild(el("div",null,t))});return d;
+}
+function titleRow(text,best){
+  var r=el("div","xtitle");r.appendChild(el("span","qt",text));r.appendChild(el("small",null,best));return r;
+}
+function shortQ(q){var t=q.audio?"Áudio":q.q;return t.length>58?t.slice(0,55)+"…":t}
+function diffLine(p,d){
+  var wrap=el("div","sent"),pos=0;
+  p.en.split(/\s+/).forEach(function(tok){
+    var k=expandWords(tok).length,rs=d.res.slice(pos,pos+k);pos+=k;
+    var c=!rs.length?"ok":rs.some(function(r){return r.st==="miss"})?"miss":rs.some(function(r){return r.st==="bad"})?"bad":"ok";
+    var w=el("span","wd "+c,tok);w.style.cursor="default";wrap.appendChild(w);
+  });
+  return wrap;
+}
+function scoreSaid(p,said){var d=diffWords(p.en,said),ok=d.res.filter(function(r){return r.st==="ok"}).length;return {status:"ok",pct:pctF(ok,d.n),said:said,d:d}}
+function examSpeak(host,p,cb){
+  var finished=false,ctl=null,rec=null,srDead=false,userStop=false;
+  host.innerHTML="";MICMSG="";LASTERR=null;
+  if(!micEnv().secure){cb({status:"unm",why:"insecure",msg:speechErrMsg("insecure").split(" Você ainda")[0]});return}
+  var live=el("div","qt","…"),info=el("div","sub","");
+  host.appendChild(el("div","kick","🎙 Ouvindo… repita a frase"));host.appendChild(live);host.appendChild(info);
+  var done=el("button","main","✓ Terminei"),row=el("div","actions");row.appendChild(done);host.appendChild(row);
+  function finishWith(t,why){
+    if(finished)return;finished=true;
+    if(t){if(rec)rec.stop();releaseMic();cb(scoreSaid(p,t));return}
+    if(!rec){releaseMic();cb({status:"unm",why:why||"no-engine",msg:MICMSG||speechErrMsg(why||"no-engine").split(" Você ainda")[0]});return}
+    info.textContent="Transcrevendo no seu computador…";
+    rec.stop().then(function(blob){
+      transcribeLocal(blob,function(txt,w2){
+        releaseMic();
+        if(txt)cb(scoreSaid(p,txt));
+        else if(w2==="local"||w2==="no-audio")cb({status:"nospeech",msg:"Não ouvi sua voz. Fale mais perto do microfone e tente de novo."});
+        else cb({status:"unm",why:why||"no-engine",msg:(MICMSG||speechErrMsg(why||"no-engine").split(" Você ainda")[0])});
+      });
+    });
+  }
+  function boot(ok){
+    if(finished){releaseMic();return}
+    if(!ok&&MICMSG)info.textContent=MICMSG;
+    try{if(ok)rec=evRecStart()}catch(e){noteErr("MediaRecorder",e);rec=null}
+    try{ctl=listenOnce(function(t){live.textContent=t||"…"},function(t,why){
+      if(!t&&rec&&!userStop&&!finished&&["network","service-not-allowed","not-allowed","audio-capture","language-not-supported","error"].indexOf(why||"error")>=0){
+        srDead=true;info.textContent="O reconhecimento do navegador falhou. Continue falando: estou gravando. Toque em “Terminei” quando acabar.";return;
+      }
+      finishWith(t,why);
+    },function(m){if(!srDead)info.textContent=m})}catch(e){noteErr("SpeechRecognition",e);ctl=null}
+    if(finished||srDead)return;
+    if(!ctl){
+      if(!rec){finished=true;releaseMic();cb({status:"unm",why:"no-mic",msg:MICMSG||"Não consegui usar o microfone aqui."});return}
+      info.textContent=noEngineInfo();ctl={stop:function(){finishWith("","no-engine")}};
+    }
+  }
+  done.onclick=function(){userStop=true;if(ctl&&!srDead)ctl.stop();else finishWith("",srDead?"no-engine":"stopped")};
+  if(IS_MOBILE&&hasSR())boot(false);else getMic(boot);
+}
+
+
+/* ===== base ===== */
+function SVOExamSectionBase(o){
+  this.kind=o.kind;                       /* "level" | "mod" */
+  this.title=o.title;                     /* breadcrumb / button text */
+  this.tag=o.tag;                         /* chip on the question screen */
+  this.storeKey=o.storeKey;               /* subtree of svo.exams.v1 owned by this view */
+  this.skipQLabel=o.skipQLabel;           /* suffix of the "Pular" button */
+  this.skipBlockLabel=o.skipBlockLabel;   /* label of "skip the whole speech block" */
+  this.skipBlockState=o.skipBlockState;   /* round state when the block is skipped: "off" (excluded) | "skip" (counts 0) */
+  this.shadowRule=o.shadowRule;           /* one rule line about skipping, shown before the speech block */
+  this.backText=o.backText;               /* label of the last result button */
+  this.S=null;                            /* this view's own session (never shared with the other view) */
+  this.route="idle";                      /* "hub" | "intro" | "q" | "shadow" | "result" */
+}
+var BP=SVOExamSectionBase.prototype;
+BP.render=needs("render");BP.start=needs("start");BP.finish=needs("finish");BP.evaluate=needs("evaluate");BP.build=needs("build");BP.card=needs("card");
+BP.open=function(){this.render()};   /* what the home card calls */
+BP.activate=function(){if(ACTIVE&&ACTIVE!==this)ACTIVE.dispose();ACTIVE=this};
+BP.dispose=function(){if(this.S)this.S.dead=true;this.S=null;this.route="idle"};
+BP.setS=function(S){if(this.S&&this.S!==S)this.S.dead=true;this.S=S;this.route=S.stage||"idle"};
+BP.host=function(){this.activate();stopAll();return gx()};
+BP.leave=function(){this.dispose();if(ACTIVE===this)ACTIVE=null;stopAll();showHub("grammar")};   /* hierarchy: exam → list → "Escolha uma área" (Gramática hub) */
+BP.back=function(){this.leave()};     /* target of the last result button; subclasses may override */
+BP.backBtn=function(box,S,atHub){
+  var self=this,armed=false,tm=null,base=atHub?"← Gramática":"← "+this.title,b=el("button","sec xback",base);
+  b.onclick=function(){
+    if(atHub){self.leave();return}
+    if(!(S&&(S.stage==="q"||S.stage==="shadow"))){self.render();return}
+    if(armed){clearTimeout(tm);if(!S.practice)toast("Prova abandonada: nada foi salvo.");self.render();return}
+    armed=true;b.textContent="Toque de novo para sair (perde a prova)";tm=setTimeout(function(){armed=false;b.textContent=base},3500);
+  };
+  box.appendChild(b);
+};
+BP.readStore=function(){return exLoad()};
+BP.begin=function(S){
+  if(!S.items.length){var box=this.host();this.setS({stage:"intro"});this.backBtn(box,this.S);box.appendChild(el("div","sub","Não consegui montar a prova agora. Tente de novo."));return}
+  this.setS(S);this.renderQ(S);
+};
+BP.redo=function(S){this.start(S.mod)};
+/* --- questions --- */
+BP.renderQ=function(S){
+  if(S.dead)return;var self=this,box=this.host(),it=S.items[S.i],q=it.q;S.stage="q";this.route="q";this.backBtn(box,S);
+  var head=el("div","meta");head.style.marginTop="14px";
+  head.appendChild(el("span","tag",S.practice?"TREINO":this.tag));
+  head.appendChild(el("span",null,"Questão "+(S.i+1)+" de "+S.items.length));box.appendChild(head);
+  var pr=el("div","prog");pr.style.marginTop="10px";var bar=document.createElement("i");bar.style.width=Math.floor(S.i*100/S.items.length)+"%";pr.appendChild(bar);box.appendChild(pr);
+  if(q.ctx)box.appendChild(el("div","rule",q.ctx));
+  if(q.audio){
+    var lb=el("button","main","▶ Ouvir a frase");lb.onclick=function(){if(hasAudio({id:q.audio.id,en:q.audio.en}))msay(q.audio.id,q.audio.en);else noAudio()};
+    var rw=el("div","actions");rw.appendChild(lb);box.appendChild(rw);
+  }
+  box.appendChild(el("div","qt",q.q));
+  var chosen=null,opts=[],fb=el("div","fb"),nx=el("button","main",S.i+1<S.items.length?"Próxima →":(S.practice?"Ver resultado":"Continuar →"));nx.hidden=true;
+  shuf(q.opts).forEach(function(o){
+    var b=el("button","opt",o);opts.push(b);
+    b.onclick=function(){
+      if(S.practice&&chosen!==null)return;chosen=o;
+      if(S.practice){
+        opts.forEach(function(x){if(x.textContent===q.ok)x.classList.add("ok")});
+        if(o===q.ok){fb.textContent="✓ Correto! "+q.why;it.ans=o}else{b.classList.add("bad");fb.textContent="✗ "+q.why;it.ans=o}
+      }else{opts.forEach(function(x){x.classList.toggle("sel",x===b)});it.ans=o}
+      nx.hidden=false;
+    };
+    box.appendChild(b);
+  });
+  box.appendChild(fb);
+  var row2=el("div","actions");
+  if(!S.practice){var sk=el("button","sec","Pular"+this.skipQLabel);sk.onclick=function(){it.ans="";self.advance(S)};row2.appendChild(sk)}
+  nx.onclick=function(){self.advance(S)};row2.appendChild(nx);box.appendChild(row2);
+};
+BP.advance=function(S){
+  if(S.dead)return;S.i++;
+  if(S.i<S.items.length){this.renderQ(S);return}
+  if(S.practice){this.practiceDone(S);return}
+  if(S.shadow.length)this.shadowIntro(S);else this.showResult(S);
+};
+/* --- shadowing rounds (audio = existing MP3 via the manifest; the mic is released after every round) --- */
+BP.shadowIntro=function(S){
+  var self=this,box=this.host();S.stage="shadow";this.route="shadow";this.backBtn(box,S);
+  box.appendChild(el("div","kick","Shadowing avaliado"));
+  box.appendChild(ruleBox("Antes de começar",[
+    S.shadow.length+" frases curtas. Em cada uma: ouça o áudio, depois toque em gravar e repita no mesmo ritmo.",
+    "O app mede quantas palavras foram reconhecidas. Em provas por módulo, 80% ou mais conta o ponto.",
+    this.shadowRule,
+    "O microfone é fechado ao terminar cada rodada."
+  ]));
+  var go=el("button","main","🎙 Começar o shadowing");go.onclick=function(){S.j=0;self.renderShadow(S)};
+  var sk=el("button","sec",this.skipBlockLabel);
+  sk.onclick=function(){S.shadow.forEach(function(r){if(!r.st)r.st=self.skipBlockState});self.showResult(S)};
+  var row=el("div","actions");row.appendChild(go);row.appendChild(sk);box.appendChild(row);
+};
+BP.renderShadow=function(S){
+  if(S.dead)return;var self=this,k=S.j,r=S.shadow[k],p=r.p,box=this.host();this.backBtn(box,S);
+  var head=el("div","meta");head.style.marginTop="14px";head.appendChild(el("span","tag","FALA"));head.appendChild(el("span",null,"Shadowing · rodada "+(k+1)+" de "+S.shadow.length));box.appendChild(head);
+  var pr=el("div","prog");pr.style.marginTop="10px";var bar=document.createElement("i");bar.style.width=Math.floor(k*100/S.shadow.length)+"%";pr.appendChild(bar);box.appendChild(pr);
+  box.appendChild(el("div","kick","1 · Ouça"));
+  var hasA=hasAudio(p),lb=el("button","main","▶ Ouvir a frase");lb.onclick=function(){if(hasA)msay(p.id,p.en);else noAudio()};
+  var r1=el("div","actions");r1.appendChild(lb);box.appendChild(r1);
+  if(!hasA)box.appendChild(el("div","sub","Este áudio ainda não foi gerado (rode o generate_svo_audio.py). Você pode ler a frase em voz alta."));
+  box.appendChild(el("div","qt",p.en));box.appendChild(el("div","sub",p.pt));
+  box.appendChild(el("div","kick","2 · Repita no mesmo ritmo"));
+  var host=el("div");box.appendChild(host);
+  function nextRound(){S.j++;if(S.j<S.shadow.length)self.renderShadow(S);else self.showResult(S)}
+  function idle(msg){
+    host.innerHTML="";if(msg)host.appendChild(el("div","sub",msg));
+    if(!hasSR())host.appendChild(el("div","sub","Este navegador não tem reconhecimento de voz"+(IS_BRAVE?" (o Brave bloqueia o do Google)":"")+". Sem a transcrição local opcional, a fala não pode ser medida e a rodada não entra na conta."));
+    var rb=el("button","main","🎙 Gravar e repetir"),sk=el("button","sec","Pular rodada (conta 0)"),row=el("div","actions");
+    rb.onclick=function(){go()};sk.onclick=function(){r.st="skip";r.pct=0;nextRound()};
+    row.appendChild(rb);row.appendChild(sk);host.appendChild(row);
+  }
+  function go(){
+    stopAll();
+    examSpeak(host,p,function(res){
+      if(S.dead)return;
+      if(res.status==="ok"){
+        r.st="ok";r.pct=res.pct;host.innerHTML="";
+        host.appendChild(el("div","qt","Clareza: "+res.pct+"%"+(res.pct>=CUT?" ✓":"")));
+        host.appendChild(diffLine(p,res.d));
+        host.appendChild(el("div","sub","Verde: reconhecida. Vermelho: não reconhecida ou trocada."));
+        var nb=el("button","main",S.j+1<S.shadow.length?"Próxima rodada →":"Ver resultado"),row=el("div","actions");nb.onclick=nextRound;row.appendChild(nb);host.appendChild(row);
+      }else if(res.status==="nospeech"){idle(res.msg)}
+      else{
+        host.innerHTML="";host.appendChild(el("div","sub",(res.msg||"Não consegui medir a fala aqui.")+" Você pode tentar de novo ou seguir sem medir: essa rodada não entra na conta."));
+        var again=el("button","main","Tentar de novo"),skipM=el("button","sec","Seguir sem medir"),row2=el("div","actions");
+        again.onclick=function(){idle("")};skipM.onclick=function(){r.st="unm";nextRound()};
+        row2.appendChild(again);row2.appendChild(skipM);host.appendChild(row2);
+      }
+    });
+  }
+  idle("");
+};
+/* --- result frame and shared blocks --- */
+BP.showResult=function(S){stopAll();S.stage="result";this.route="result";this.finish(S)};
+BP.resultFrame=function(S){var box=this.host();this.backBtn(box,S);return box};
+BP.gabarito=function(S,showLvl){
+  var box=el("div","rule");box.appendChild(el("b",null,"Gabarito dos erros"));var n=0;
+  S.items.forEach(function(it,i){
+    if(isOk(it))return;n++;
+    var d=el("div","xerr");
+    d.textContent="Q"+(i+1)+(showLvl?" · "+it.q.lvl:"")+" · "+shortQ(it.q)+" — "+(isSkip(it)?"pulada":"você: “"+it.ans+"”")+" → certo: “"+it.q.ok+"”. "+it.q.why;
+    box.appendChild(d);
+  });
+  if(!n)box.appendChild(el("div","sub","Nenhum erro. Perfeito."));
+  return box;
+};
+BP.skillBlock=function(sk,sp){
+  var box=el("div","rule");box.appendChild(el("b",null,"Por habilidade"));
+  ["gram","vocab","read"].forEach(function(k){
+    var s=sk[k],line=el("div","xline");line.appendChild(el("span",null,SKL[k]));
+    line.appendChild(el("b",null,s.n?(s.c+"/"+s.n+" · "+pctF(s.c,s.n)+"%"):"—"));box.appendChild(line);
+  });
+  var l4=el("div","xline");l4.appendChild(el("span",null,SKL.speak));
+  l4.appendChild(el("b",null,sp.measured?(sp.mean+"% de clareza"):(sp.unm?"não medido neste navegador":"não feito")));box.appendChild(l4);
+  return box;
+};
+BP.trailHint=function(bandIdx,speechWeak,carreira){
+  var self=this,box=el("div","rule");box.appendChild(el("b",null,"Onde continuar na trilha"));
+  var L=LVS[Math.max(0,Math.min(4,bandIdx))],tops=[];
+  try{GRAM.forEach(function(t,i){if(t.lvl===L&&!(PROG.grammar&&PROG.grammar[t.title]))tops.push(i)})}catch(e){}
+  if(carreira)box.appendChild(el("div",null,"Carreira no menu principal: frases, perguntas de entrevista e simulador."));
+  else if(bandIdx<=0)box.appendChild(el("div",null,"Comece ou revise o módulo Iniciantes no menu principal."));
+  if(tops.length){
+    box.appendChild(el("div",null,"Gramática "+L+": ainda não concluído."));
+    tops.slice(0,2).forEach(function(i){
+      var b=el("button","topic");b.appendChild(el("span",null,GRAM[i].title));b.appendChild(el("small",null,"abrir →"));
+      b.onclick=function(){self.dispose();if(ACTIVE===self)ACTIVE=null;stopAll();openTopic(i)};box.appendChild(b);
+    });
+  }else box.appendChild(el("div",null,"Você já concluiu os tópicos de Gramática "+L+". Revise-os ou avance para o nível seguinte."));
+  if(speechWeak)box.appendChild(el("div",null,"Fala abaixo da escrita: treine em Shadowing › Frases, no nível "+L+"."));
+  return box;
+};
+BP.resultButtons=function(S,hasErr){
+  var self=this,row=el("div","actions");
+  if(hasErr){var re=el("button","main","Refazer erros");re.onclick=function(){self.retry(S)};row.appendChild(re)}
+  var rf=el("button",hasErr?"sec":"main","Refazer prova completa");rf.onclick=function(){self.redo(S)};row.appendChild(rf);
+  var bk=el("button","sec",this.backText);bk.onclick=function(){self.back()};row.appendChild(bk);return row;
+};
+/* "Refazer erros": same questions, options reshuffled, feedback after each answer; never touches the saved best */
+BP.retry=function(S){
+  var wrong=S.items.filter(function(it){return !isOk(it)}).map(function(it){return {q:it.q,ans:null}});
+  if(!wrong.length)return;
+  var P={kind:S.kind,mod:S.mod,modTitle:S.modTitle,items:wrong,shadow:[],i:0,stage:"q",practice:true};this.setS(P);this.renderQ(P);
+};
+BP.practiceDone=function(S){
+  var self=this,box=this.host(),ok=S.items.filter(isOk).length,left=S.items.length-ok;S.stage="result";this.route="result";this.backBtn(box,S);
+  box.appendChild(el("div","kick","Treino dos erros"));
+  box.appendChild(el("div","qt","Você acertou "+ok+" de "+S.items.length+" nos itens que errou."));
+  box.appendChild(el("p","sub","O treino não altera o seu melhor resultado."));
+  var row=el("div","actions");
+  if(left){var again=el("button","main","Refazer erros");again.onclick=function(){self.retry(S)};row.appendChild(again)}
+  var rf=el("button",left?"sec":"main","Refazer prova completa");rf.onclick=function(){self.redo(S)};row.appendChild(rf);
+  var bk=el("button","sec",this.backText);bk.onclick=function(){self.back()};row.appendChild(bk);box.appendChild(row);
+};
+
+/* ===== Teste de Nível (A1 → C1) ===== */
+function SvoLevelTestView(){
+  SVOExamSectionBase.call(this,{kind:"level",title:"Teste de Nível",tag:"NÍVEL",storeKey:"level",skipQLabel:" (−0,25)",
+    skipBlockLabel:"Pular a fala (resultado sem fala)",skipBlockState:"off",backText:"Voltar à Gramática",
+    shadowRule:"Pular uma rodada conta 0. Pular o bloco inteiro deixa a fala fora do cálculo e reduz a confiança. Se o navegador não conseguir medir, a rodada não entra na conta e o resultado avisa."});
+}
+inherit(SvoLevelTestView,SVOExamSectionBase);
+var LP=SvoLevelTestView.prototype;
+LP.readBest=function(){var e=this.readStore();return e.level&&e.level.best?e.level.best:null};
+LP.readLast=function(){var e=this.readStore();return e.level&&e.level.last?e.level.last:null};
+LP.bestLabel=function(){var b=this.readBest();return b?"Melhor: "+b.label+" · "+b.pct+"%":"Melhor: —"};
+LP.writeBest=function(R){
+  var e=this.readStore(),prev=e.level&&e.level.best,now={label:R.label,rank:R.rank,pct:R.total,ts:Date.now()};
+  e.level={best:(!prev||now.rank>prev.rank||(now.rank===prev.rank&&now.pct>prev.pct))?now:prev,last:now,n:((e.level&&e.level.n)||0)+1};jset(EXK,e);
+};
+LP.card=function(){var self=this;return ["📝","Teste de Nível","A1 → C1: 30 questões e shadowing para estimar o seu nível.",function(){self.open()},function(){return self.bestLabel()}]};
+LP.rules=function(){return [
+  "30 questões (6 por faixa, de A1 a C1) + 5 rodadas curtas de shadowing.",
+  "Cada questão tem uma faixa. O nível só é liberado com 75% ou mais em TODAS as faixas até ele.",
+  "Item pulado vale −0,25 ponto: em dúvida, responda.",
+  "Se gramática e leitura estiverem acima da sua fala, o resultado recebe “+” ou é rebaixado, com o motivo explicado.",
+  "As questões são novas a cada vez e evitam repetir as das últimas provas."]};
+LP.render=function(){
+  var self=this,box=this.host();this.setS({stage:"intro"});this.route="hub";this.backBtn(box,this.S,true);
+  box.appendChild(el("div","kick","Gramática · Teste de Nível"));
+  box.appendChild(titleRow("Teste de Nível (A1 → C1)",this.bestLabel()));
+  var last=this.readLast();if(last)box.appendChild(el("div","sub","Última tentativa: "+last.label+" · "+last.pct+"%"));
+  box.appendChild(ruleBox("Como funciona",this.rules()));
+  box.appendChild(el("p","sub","O shadowing usa o microfone. Ele só liga quando você toca em gravar e é fechado ao terminar cada rodada. Sem resposta certa visível: o gabarito só aparece no fim."));
+  var go=el("button","main","Começar");go.onclick=function(){self.start()};
+  var row=el("div","actions");row.appendChild(go);box.appendChild(row);
+};
+LP.build=function(){return buildLevel()};
+LP.start=function(){stopAll();this.begin(this.build())};
+LP.bandStats=function(items,b){
+  var it=items.filter(function(x){return x.q.lvl===b}),c=0,sk=0;
+  it.forEach(function(x){if(isOk(x))c++;else if(isSkip(x))sk++});
+  var q=Math.max(0,4*c+SKIP_Q*sk);
+  return {b:b,n:it.length,c:c,skip:sk,w:it.length-c-sk,pct:pctF(q,4*it.length)};
+};
+LP.studyEst=function(idx,nextPct){
+  var T=[60,90,150,190,200],to=idx+1;if(to>4)return null;
+  var near=Math.max(0,Math.min(1,nextPct/BAND_MIN)),h=T[to]*(1-0.6*near);
+  var lo=Math.max(5,Math.round(h*0.8/5)*5),hi=Math.max(lo+5,Math.round(h*1.25/5)*5);
+  return {to:to,lo:lo,hi:hi,w1:[Math.ceil(lo/3.5),Math.ceil(hi/3.5)],w2:[Math.ceil(lo/7),Math.ceil(hi/7)]};
+};
+/* consistency: a level is released only if EVERY band up to it reaches 75%; then speech may add "+" (gap 1) or downgrade (gap ≥ 2) */
+LP.evaluate=function(S){
+  var self=this,bands=LVS.map(function(b){return self.bandStats(S.items,b)}),W=0,i;
+  while(W<5&&bands[W].n>0&&bands[W].pct>=BAND_MIN)W++;
+  W=W-1;
+  var sk=skillStats(S.items),skipped=S.items.filter(isSkip).length,nCorrect=S.items.filter(isOk).length;
+  var qsum=Math.max(0,4*nCorrect+SKIP_Q*skipped),total=pctF(qsum,4*S.items.length);
+  /* speech: the level the recorded rounds sustain (mean ≥ 75% up to that band, and the band's own round ≥ 60%) */
+  var sp=speechSummary(S.shadow),rd=S.shadow.map(function(r){return r.st==="ok"?r.pct:(r.st==="skip"?0:null)}),spIdx=-1,run=[],k;
+  if(sp.measured){
+    for(k=0;k<5;k++){
+      if(rd[k]===null||rd[k]===undefined){if(k>=rd.length)break;continue}
+      run.push(rd[k]);var mean=Math.floor(run.reduce(function(a,b){return a+b},0)/run.length);
+      if(mean>=BAND_MIN&&rd[k]>=60)spIdx=k;else break;
+    }
+  }
+  var idx=W,plus=false,note="";
+  if(sp.measured&&spIdx<W){
+    var gap=W-spIdx;
+    if(gap===1){idx=spIdx;plus=true;note="Gramática e leitura chegam a "+lvLabel(W)+", mas a fala sustenta só "+lvLabel(spIdx)+": nível "+lvLabel(idx,true)+".";}
+    else{idx=spIdx+1;note="Gramática e leitura indicam "+lvLabel(W)+", mas a fala sustenta só "+lvLabel(spIdx)+": rebaixado para "+lvLabel(idx)+".";}
+  }else if(!sp.measured){
+    note=sp.unm?"A fala não pôde ser medida neste navegador: o nível vem só de gramática, vocabulário e leitura e pode estar acima do que você fala.":"Você pulou a fala: o nível vem só de gramática, vocabulário e leitura e pode estar acima do que você fala.";
+  }
+  var nb=bands[W+1]?bands[W+1].pct:0,minQ=100;
+  for(i=0;i<=W;i++)minQ=Math.min(minQ,bands[i].pct);
+  var cs=(sp.measured?1:0)+(skipped===0?1:0)+(W>=0&&minQ>=80?1:0)+((W===4||nb<=60)?1:0),conf=cs>=4?"alta":cs===3?"média":"baixa";
+  var hi=Math.max(idx,(idx===W&&W<4&&nb>=60)?W+1:W);
+  var range=idx===hi?lvLabel(idx,plus):lvLabel(idx,plus)+" → "+lvLabel(hi);
+  var rank=(idx+1)*2+(plus?1:0),blockIdx=Math.min(4,W+1);
+  return {bands:bands,W:W,idx:idx,plus:plus,label:lvLabel(idx,plus),rank:rank,range:range,conf:conf,note:note,sk:sk,sp:sp,skipped:skipped,total:total,
+    study:this.studyEst(idx,bands[Math.min(4,idx+1)].pct),blockIdx:blockIdx,spWeak:sp.measured&&spIdx<W};
+};
+LP.finish=function(S){
+  var R=this.evaluate(S),hasErr=S.items.some(function(it){return !isOk(it)}),box=this.resultFrame(S);S.R=R;
+  if(!S.saved){S.saved=true;this.writeBest(R)}
+  box.appendChild(el("div","kick","Teste de Nível · resultado"));
+  box.appendChild(el("div","xbig",R.label));
+  box.appendChild(el("div","sub","Nível estimado. Faixa provável: "+R.range+" · confiança "+R.conf+"."));
+  if(R.note)box.appendChild(el("div","rule",R.note));
+  var bx=el("div","rule");bx.appendChild(el("b",null,"Aproveitamento por faixa (liberar exige 75%)"));
+  R.bands.forEach(function(b,i){
+    var l=el("div","xline"),okb=b.pct>=BAND_MIN,blocked=i===R.W+1;
+    l.appendChild(el("span",null,b.b+" · "+b.c+"/"+b.n+(b.skip?" (+"+b.skip+" pulada"+(b.skip>1?"s":"")+")":"")));
+    l.appendChild(el("b",okb?"xok":"xno",b.pct+"% "+(okb?"✓":"✗")+(blocked?" ← trava aqui":"")));bx.appendChild(l);
+  });
+  bx.appendChild(el("div","sub","Nota geral: "+R.total+"%"+(R.skipped?" (com "+R.skipped+" item"+(R.skipped>1?"s pulados":" pulado")+", −0,25 cada)":"")+"."));
+  box.appendChild(bx);
+  box.appendChild(this.skillBlock(R.sk,R.sp));
+  if(R.study){
+    var st=el("div","rule");st.appendChild(el("b",null,"Para chegar a "+LVS[R.study.to]));
+    st.appendChild(el("div",null,"≈ "+R.study.lo+" a "+R.study.hi+" horas de estudo. Com 30 min por dia (3,5 h por semana): ≈ "+R.study.w1[0]+" a "+R.study.w1[1]+" semanas. Com 1 hora por dia: ≈ "+R.study.w2[0]+" a "+R.study.w2[1]+" semanas."));
+    st.appendChild(el("div","sub","Estimativa grosseira, baseada em horas típicas por nível e na sua distância da faixa seguinte. O ritmo real varia."));box.appendChild(st);
+  }else box.appendChild(el("div","sub","C1 é o teto deste teste."));
+  box.appendChild(this.trailHint(R.blockIdx,R.spWeak,false));
+  box.appendChild(this.gabarito(S,true));
+  box.appendChild(el("p","sub","Esta é uma estimativa do app, não um certificado. Use-a para decidir o que estudar."));
+  box.appendChild(this.resultButtons(S,hasErr));
+};
+
+/* ===== Provas por módulo ===== */
+function SvoModuleExamsView(){
+  SVOExamSectionBase.call(this,{kind:"mod",title:"Provas por módulo",tag:"PROVA",storeKey:"mod",skipQLabel:"",
+    skipBlockLabel:"Pular o bloco de fala (conta 0)",skipBlockState:"skip",backText:"Voltar às provas",
+    shadowRule:"Pular uma rodada conta 0. Se o navegador não conseguir medir a fala, a rodada não entra na conta e o resultado avisa."});
+}
+inherit(SvoModuleExamsView,SVOExamSectionBase);
+var MP=SvoModuleExamsView.prototype;
+MP.mods=MODS;
+MP.info=function(k){return MODS.filter(function(x){return x.k===k})[0]};
+MP.readBest=function(k){var m=this.readStore().mod[k];return m&&m.best!=null?m:null};
+MP.bestLabel=function(k){var m=this.readBest(k);return m?"Melhor: "+m.best+"%"+(m.pass?" ✓":""):"Melhor: —"};
+MP.writeBest=function(k,M){
+  var e=this.readStore(),pm=e.mod[k]||{};
+  e.mod[k]={best:Math.max(pm.best==null?-1:pm.best,M.pct),pass:!!pm.pass||M.pass,n:(pm.n||0)+1,ts:Date.now()};jset(EXK,e);
+};
+MP.passedCount=function(){var e=this.readStore(),n=0;MODS.forEach(function(m){if(e.mod[m.k]&&e.mod[m.k].pass)n++});return n};
+MP.summaryLabel=function(){
+  var e=this.readStore(),best=null;MODS.forEach(function(m){var b=e.mod[m.k];if(b&&b.best!=null&&(best===null||b.best>best))best=b.best});
+  return best===null?"Melhor: —":"Melhor: "+best+"% · "+this.passedCount()+"/"+MODS.length+" ✓";
+};
+MP.card=function(){var self=this;return ["🏁","Provas por módulo","Iniciantes, A2, B1, B2 e Carreira, com nota de corte de 80%.",function(){self.open()},function(){return self.summaryLabel()}]};
+/* sub-route 1: the list of the 5 exams, each with its own "Melhor" */
+MP.render=function(){
+  var self=this,box=this.host();this.setS({stage:"hub"});this.route="hub";this.backBtn(box,this.S,true);
+  box.appendChild(el("div","kick","Gramática · Provas por módulo"));
+  box.appendChild(el("div","qt","Provas por módulo"));
+  box.appendChild(ruleBox("Nota de corte: 80%",["Abaixo disso: Reprovado / Refazer. A porcentagem nunca é arredondada para cima: 11 de 15 é 73%.","Cada prova: 15 questões + 3 rodadas de shadowing avaliado."]));
+  MODS.forEach(function(m){
+    var t=el("button","topic");t.appendChild(el("span",null,"Prova · "+m.t));t.appendChild(el("small",null,self.bestLabel(m.k)));
+    t.onclick=function(){self.openExam(m.k)};box.appendChild(t);
+  });
+};
+MP.rules=function(){return [
+  "15 questões + 3 rodadas de shadowing avaliado.",
+  "Nota de corte: 80%. Abaixo disso: Reprovado / Refazer.",
+  "Rodada de shadowing vale 1 ponto se a clareza for 80% ou mais. Pular a rodada vale 0.",
+  "As questões são novas a cada vez e evitam repetir as das últimas provas."]};
+/* sub-route 2: one exam's intro */
+MP.openExam=function(k){
+  var self=this,m=this.info(k),box=this.host();this.setS({stage:"intro",mod:k});this.route="intro";this.backBtn(box,this.S,false);
+  box.appendChild(el("div","kick","Prova por módulo · "+m.t));
+  box.appendChild(titleRow("Prova · "+m.t,this.bestLabel(k)));
+  box.appendChild(ruleBox("Como funciona",this.rules()));
+  box.appendChild(el("p","sub","O shadowing usa o microfone. Ele só liga quando você toca em gravar e é fechado ao terminar cada rodada. Sem resposta certa visível: o gabarito só aparece no fim."));
+  var go=el("button","main","Começar");go.onclick=function(){self.start(k)};
+  var row=el("div","actions");row.appendChild(go);box.appendChild(row);
+};
+MP.build=function(k){return buildModule(k)};
+MP.start=function(k){stopAll();this.begin(this.build(k))};
+MP.back=function(){this.render()};
+MP.evaluate=function(S){
+  var w=S.items.length,c=S.items.filter(isOk).length,sp=S.shadow,pass80=0,cnt=0;
+  sp.forEach(function(r){if(r.st==="ok"){cnt++;if(r.pct>=CUT)pass80++}else if(r.st==="skip")cnt++});
+  var total=w+cnt,got=c+pass80,pct=pctF(got,total),need=Math.ceil(total*CUT/100);
+  return {written:w,correct:c,shadowN:cnt,shadowPass:pass80,total:total,got:got,pct:pct,pass:pct>=CUT,need:need,missing:Math.max(0,need-got),
+    sk:skillStats(S.items),sp:speechSummary(sp)};
+};
+MP.finish=function(S){
+  var M=this.evaluate(S),hasErr=S.items.some(function(it){return !isOk(it)}),box=this.resultFrame(S),m=this.info(S.mod);S.R=M;
+  if(!S.saved){S.saved=true;this.writeBest(S.mod,M)}
+  box.appendChild(el("div","kick","Prova · "+S.modTitle+" · resultado"));
+  box.appendChild(el("div",M.pass?"xbig xok":"xbig xno",M.pct+"%"));
+  box.appendChild(el("div",M.pass?"qt xok":"qt xno",M.pass?"Aprovado ✓":"Reprovado / Refazer"));
+  box.appendChild(el("div","sub",M.got+" de "+M.total+" pontos ("+M.correct+"/"+M.written+" questões"+(M.shadowN?" + "+M.shadowPass+"/"+M.shadowN+" rodadas de fala":"")+"). Nota de corte: "+CUT+"%"+(M.pass?".":" · faltaram "+M.missing+" ponto"+(M.missing>1?"s":"")+".")+(M.sp.unm?" Rodadas de fala não medidas neste navegador não entram na conta.":"")));
+  box.appendChild(el("div","sub",this.bestLabel(S.mod)+" nesta prova."));
+  box.appendChild(this.skillBlock(M.sk,M.sp));
+  var weak=["gram","vocab","read"].filter(function(k){return M.sk[k].n}).sort(function(a,b){return M.sk[a].c/M.sk[a].n-M.sk[b].c/M.sk[b].n})[0];
+  box.appendChild(el("div","sub","Ponto mais fraco: "+SKL[weak]+"."));
+  box.appendChild(this.trailHint(m.b==="CAR"?2:LVS.indexOf(m.b),false,m.b==="CAR"));
+  box.appendChild(this.gabarito(S,false));
+  box.appendChild(this.resultButtons(S,hasErr));
+};
+
+/* ---------- the home cards (HUBS.grammar) read card() of each view; nothing is added to the Gramática topic list ---------- */
+var LEVEL=new SvoLevelTestView(),MODULES=new SvoModuleExamsView();
+return {level:LEVEL,modules:MODULES,SVOExamSectionBase:SVOExamSectionBase,SvoLevelTestView:SvoLevelTestView,SvoModuleExamsView:SvoModuleExamsView,
+  MODS:MODS,buildLevel:buildLevel,buildModule:buildModule,
+  levelResult:function(S){return LEVEL.evaluate(S)},moduleResult:function(S){return MODULES.evaluate(S)},studyEst:function(i,p){return LEVEL.studyEst(i,p)},
+  pools:pools,make:make,pctF:pctF,cur:function(){return ACTIVE?ACTIVE.S:null},active:function(){return ACTIVE},
+  load:exLoad,histLoad:histLoad,recentIds:recentIds,isOk:isOk,keys:{best:EXK,hist:EXH}};
+})();
+var SVOExamSectionBase=SVOExamEngine.SVOExamSectionBase,SvoLevelTestView=SVOExamEngine.SvoLevelTestView,SvoModuleExamsView=SVOExamEngine.SvoModuleExamsView;
 /* ============ Iniciantes: modules, 15 exercises each, and the learning path ============ */
 var BEGIN={"mods": [{"id": "cores", "ic": "🎨", "t": "Cores", "kind": "word", "ex": {"id": "in-cores-ex", "text": "Aqui estão as cores mais usadas em inglês. Para dizer a cor de algo, use “It is” mais a cor. Por exemplo, “It is red” quer dizer “É vermelho”. Ouça cada cor e repita em voz alta."}, "items": [{"id": "in-cores-01", "en": "red", "pt": "vermelho", "b": null}, {"id": "in-cores-02", "en": "blue", "pt": "azul", "b": null}, {"id": "in-cores-03", "en": "green", "pt": "verde", "b": null}, {"id": "in-cores-04", "en": "yellow", "pt": "amarelo", "b": null}, {"id": "in-cores-05", "en": "black", "pt": "preto", "b": null}, {"id": "in-cores-06", "en": "white", "pt": "branco", "b": null}, {"id": "in-cores-07", "en": "orange", "pt": "laranja", "b": null}, {"id": "in-cores-08", "en": "pink", "pt": "rosa", "b": null}, {"id": "in-cores-09", "en": "purple", "pt": "roxo", "b": null}, {"id": "in-cores-10", "en": "brown", "pt": "marrom", "b": null}], "sh": [{"id": "in-cores-sh-1", "en": "It is red.", "pt": "É vermelho.", "lvl": "A1"}, {"id": "in-cores-sh-2", "en": "It is blue.", "pt": "É azul.", "lvl": "A1"}, {"id": "in-cores-sh-3", "en": "It is green.", "pt": "É verde.", "lvl": "A1"}, {"id": "in-cores-sh-4", "en": "It is yellow.", "pt": "É amarelo.", "lvl": "A1"}, {"id": "in-cores-sh-5", "en": "It is black.", "pt": "É preto.", "lvl": "A1"}]}, {"id": "numeros", "ic": "🔢", "t": "Números", "kind": "word", "ex": {"id": "in-numeros-ex", "text": "Vamos aprender os números de zero a dez. Ouça com atenção e repita na ordem: zero, um, dois, e assim por diante. Números são muito úteis para falar de idade, preço e horas."}, "items": [{"id": "in-numeros-01", "en": "zero", "pt": "zero", "b": null}, {"id": "in-numeros-02", "en": "one", "pt": "um", "b": null}, {"id": "in-numeros-03", "en": "two", "pt": "dois", "b": null}, {"id": "in-numeros-04", "en": "three", "pt": "três", "b": null}, {"id": "in-numeros-05", "en": "four", "pt": "quatro", "b": null}, {"id": "in-numeros-06", "en": "five", "pt": "cinco", "b": null}, {"id": "in-numeros-07", "en": "six", "pt": "seis", "b": null}, {"id": "in-numeros-08", "en": "seven", "pt": "sete", "b": null}, {"id": "in-numeros-09", "en": "eight", "pt": "oito", "b": null}, {"id": "in-numeros-10", "en": "nine", "pt": "nove", "b": null}, {"id": "in-numeros-11", "en": "ten", "pt": "dez", "b": null}], "sh": [{"id": "in-numeros-sh-1", "en": "One, two, three.", "pt": "Um, dois, três.", "lvl": "A1"}, {"id": "in-numeros-sh-2", "en": "Three, four, five.", "pt": "Três, quatro, cinco.", "lvl": "A1"}, {"id": "in-numeros-sh-3", "en": "Six, seven, eight.", "pt": "Seis, sete, oito.", "lvl": "A1"}, {"id": "in-numeros-sh-4", "en": "Nine, ten.", "pt": "Nove, dez.", "lvl": "A1"}, {"id": "in-numeros-sh-5", "en": "One, two, three, four, five.", "pt": "Um, dois, três, quatro, cinco.", "lvl": "A1"}]}, {"id": "basicas", "ic": "💬", "t": "Palavras Básicas", "kind": "word", "ex": {"id": "in-basicas-ex", "text": "Estas são palavras que você usa todos os dias: sim, não, por favor, obrigado. Aprenda o som de cada uma. Com elas, você já consegue ser educado e pedir ajuda."}, "items": [{"id": "in-basicas-01", "en": "yes", "pt": "sim", "b": null}, {"id": "in-basicas-02", "en": "no", "pt": "não", "b": null}, {"id": "in-basicas-03", "en": "please", "pt": "por favor", "b": null}, {"id": "in-basicas-04", "en": "thank you", "pt": "obrigado", "b": null}, {"id": "in-basicas-05", "en": "sorry", "pt": "desculpe", "b": null}, {"id": "in-basicas-06", "en": "excuse me", "pt": "com licença", "b": null}, {"id": "in-basicas-07", "en": "help", "pt": "ajuda", "b": null}, {"id": "in-basicas-08", "en": "water", "pt": "água", "b": null}, {"id": "in-basicas-09", "en": "food", "pt": "comida", "b": null}, {"id": "in-basicas-10", "en": "good", "pt": "bom", "b": null}, {"id": "in-basicas-11", "en": "bad", "pt": "ruim", "b": null}, {"id": "in-basicas-12", "en": "friend", "pt": "amigo", "b": null}], "sh": [{"id": "in-basicas-sh-1", "en": "Yes, please.", "pt": "Sim, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-2", "en": "No, thank you.", "pt": "Não, obrigado.", "lvl": "A1"}, {"id": "in-basicas-sh-3", "en": "Excuse me, please.", "pt": "Com licença, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-4", "en": "Water, please.", "pt": "Água, por favor.", "lvl": "A1"}, {"id": "in-basicas-sh-5", "en": "Help, please.", "pt": "Ajuda, por favor.", "lvl": "A1"}]}, {"id": "dias", "ic": "📅", "t": "Dias da Semana", "kind": "word", "ex": {"id": "in-dias-ex", "text": "A semana tem sete dias. Em inglês, os dias da semana começam sempre com letra maiúscula. Aprenda também as palavras hoje, amanhã e ontem."}, "items": [{"id": "in-dias-01", "en": "Monday", "pt": "segunda-feira", "b": null}, {"id": "in-dias-02", "en": "Tuesday", "pt": "terça-feira", "b": null}, {"id": "in-dias-03", "en": "Wednesday", "pt": "quarta-feira", "b": null}, {"id": "in-dias-04", "en": "Thursday", "pt": "quinta-feira", "b": null}, {"id": "in-dias-05", "en": "Friday", "pt": "sexta-feira", "b": null}, {"id": "in-dias-06", "en": "Saturday", "pt": "sábado", "b": null}, {"id": "in-dias-07", "en": "Sunday", "pt": "domingo", "b": null}, {"id": "in-dias-08", "en": "today", "pt": "hoje", "b": null}, {"id": "in-dias-09", "en": "tomorrow", "pt": "amanhã", "b": null}, {"id": "in-dias-10", "en": "yesterday", "pt": "ontem", "b": null}], "sh": []}, {"id": "objetos", "ic": "🏠", "t": "Objetos do Dia a Dia", "kind": "word", "ex": {"id": "in-objetos-ex", "text": "Estes são objetos que você vê todos os dias, em casa e na rua. Ouça o nome de cada um e, se puder, aponte para o objeto enquanto repete."}, "items": [{"id": "in-objetos-01", "en": "book", "pt": "livro", "b": null}, {"id": "in-objetos-02", "en": "phone", "pt": "celular", "b": null}, {"id": "in-objetos-03", "en": "key", "pt": "chave", "b": null}, {"id": "in-objetos-04", "en": "bag", "pt": "bolsa", "b": null}, {"id": "in-objetos-05", "en": "table", "pt": "mesa", "b": null}, {"id": "in-objetos-06", "en": "chair", "pt": "cadeira", "b": null}, {"id": "in-objetos-07", "en": "door", "pt": "porta", "b": null}, {"id": "in-objetos-08", "en": "window", "pt": "janela", "b": null}, {"id": "in-objetos-09", "en": "cup", "pt": "xícara", "b": null}, {"id": "in-objetos-10", "en": "pen", "pt": "caneta", "b": null}, {"id": "in-objetos-11", "en": "bed", "pt": "cama", "b": null}, {"id": "in-objetos-12", "en": "clock", "pt": "relógio", "b": null}], "sh": []}, {"id": "apresentacoes", "ic": "🙋", "t": "Apresentações", "kind": "phrase", "ex": {"id": "in-apresentacoes-ex", "text": "Para se apresentar, use frases curtas. “My name is” quer dizer “meu nome é”, e “I am” quer dizer “eu sou”. Repita cada frase em voz alta e troque o nome pelo seu."}, "items": [{"id": "in-apresentacoes-01", "en": "My name is Ana.", "pt": "Meu nome é Ana.", "b": "name"}, {"id": "in-apresentacoes-02", "en": "I am Ana.", "pt": "Eu sou a Ana.", "b": "am"}, {"id": "in-apresentacoes-03", "en": "I am from Brazil.", "pt": "Eu sou do Brasil.", "b": "from"}, {"id": "in-apresentacoes-04", "en": "I am a student.", "pt": "Eu sou estudante.", "b": "student"}, {"id": "in-apresentacoes-05", "en": "I am a nurse.", "pt": "Eu sou enfermeiro.", "b": "nurse"}, {"id": "in-apresentacoes-06", "en": "Nice to meet you.", "pt": "Prazer em conhecer você.", "b": "meet"}, {"id": "in-apresentacoes-07", "en": "What is your name?", "pt": "Qual é o seu nome?", "b": "name"}, {"id": "in-apresentacoes-08", "en": "Where are you from?", "pt": "De onde você é?", "b": "from"}, {"id": "in-apresentacoes-09", "en": "I live in Brazil.", "pt": "Eu moro no Brasil.", "b": "live"}, {"id": "in-apresentacoes-10", "en": "I speak Portuguese.", "pt": "Eu falo português.", "b": "speak"}], "sh": []}, {"id": "cumprimentos", "ic": "👋", "t": "Cumprimentos", "kind": "phrase", "ex": {"id": "in-cumprimentos-ex", "text": "Cumprimentar bem é o primeiro passo de qualquer conversa. Aprenda a dizer olá, bom dia, boa tarde e tchau. Preste atenção: good night se diz ao se despedir para dormir."}, "items": [{"id": "in-cumprimentos-01", "en": "Hello.", "pt": "Olá.", "b": null}, {"id": "in-cumprimentos-02", "en": "Hi.", "pt": "Oi.", "b": null}, {"id": "in-cumprimentos-03", "en": "Good morning.", "pt": "Bom dia.", "b": "morning"}, {"id": "in-cumprimentos-04", "en": "Good afternoon.", "pt": "Boa tarde.", "b": "afternoon"}, {"id": "in-cumprimentos-05", "en": "Good evening.", "pt": "Boa noite, ao chegar.", "b": "evening"}, {"id": "in-cumprimentos-06", "en": "Good night.", "pt": "Boa noite, ao dormir.", "b": "night"}, {"id": "in-cumprimentos-07", "en": "Goodbye.", "pt": "Tchau.", "b": null}, {"id": "in-cumprimentos-08", "en": "See you later.", "pt": "Até mais tarde.", "b": "later"}, {"id": "in-cumprimentos-09", "en": "How are you?", "pt": "Como vai você?", "b": "are"}, {"id": "in-cumprimentos-10", "en": "I am fine, thank you.", "pt": "Estou bem, obrigado.", "b": "fine"}], "sh": []}, {"id": "pedidos", "ic": "🛎️", "t": "Pedidos", "kind": "phrase", "ex": {"id": "in-pedidos-ex", "text": "Para pedir algo com educação, use “please”, que quer dizer “por favor”, e “I would like”, que quer dizer “eu gostaria”. Com estas frases você pede comida, bebida e ajuda."}, "items": [{"id": "in-pedidos-01", "en": "Water, please.", "pt": "Água, por favor.", "b": "water"}, {"id": "in-pedidos-02", "en": "A coffee, please.", "pt": "Um café, por favor.", "b": "coffee"}, {"id": "in-pedidos-03", "en": "I would like a tea.", "pt": "Eu gostaria de um chá.", "b": "tea"}, {"id": "in-pedidos-04", "en": "Can I have the menu?", "pt": "Posso ver o cardápio?", "b": "menu"}, {"id": "in-pedidos-05", "en": "The bill, please.", "pt": "A conta, por favor.", "b": "bill"}, {"id": "in-pedidos-06", "en": "Can you help me?", "pt": "Você pode me ajudar?", "b": "help"}, {"id": "in-pedidos-07", "en": "I need help.", "pt": "Preciso de ajuda.", "b": "need"}, {"id": "in-pedidos-08", "en": "How much is it?", "pt": "Quanto custa?", "b": "much"}, {"id": "in-pedidos-09", "en": "More water, please.", "pt": "Mais água, por favor.", "b": "more"}, {"id": "in-pedidos-10", "en": "I want this one.", "pt": "Eu quero este.", "b": "want"}], "sh": []}, {"id": "perguntas", "ic": "❓", "t": "Perguntas Simples", "kind": "phrase", "ex": {"id": "in-perguntas-ex", "text": "As perguntas em inglês começam com palavras-chave: what, que quer dizer o quê, who, quem, e where, onde. Ouça a melodia de cada pergunta: a voz costuma subir no final."}, "items": [{"id": "in-perguntas-01", "en": "What is this?", "pt": "O que é isto?", "b": "what"}, {"id": "in-perguntas-02", "en": "Who is that?", "pt": "Quem é aquele?", "b": "who"}, {"id": "in-perguntas-03", "en": "Where is the bathroom?", "pt": "Onde fica o banheiro?", "b": "where"}, {"id": "in-perguntas-04", "en": "What time is it?", "pt": "Que horas são?", "b": "time"}, {"id": "in-perguntas-05", "en": "How old are you?", "pt": "Quantos anos você tem?", "b": "old"}, {"id": "in-perguntas-06", "en": "Do you speak English?", "pt": "Você fala inglês?", "b": "speak"}, {"id": "in-perguntas-07", "en": "Can you repeat, please?", "pt": "Pode repetir, por favor?", "b": "repeat"}, {"id": "in-perguntas-08", "en": "What day is it today?", "pt": "Que dia é hoje?", "b": "day"}, {"id": "in-perguntas-09", "en": "Is this your bag?", "pt": "Esta bolsa é sua?", "b": "bag"}, {"id": "in-perguntas-10", "en": "Where is the door?", "pt": "Onde fica a porta?", "b": "door"}], "sh": []}]};
 var BEG_N=15;

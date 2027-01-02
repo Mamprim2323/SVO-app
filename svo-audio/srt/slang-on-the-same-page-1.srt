@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,771
+Let’s make sure we’re all on the same
+
+2
+00:00:01,734 --> 00:00:03,113
+page before we start.

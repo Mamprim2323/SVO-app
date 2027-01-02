@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:02,139
+That was the best burger I’ve ever had,
+
+2
+00:00:02,313 --> 00:00:03,126
+no cap.

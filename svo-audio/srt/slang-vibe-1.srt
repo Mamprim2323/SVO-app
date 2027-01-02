@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,916
+I love the vibe of this place.
+
+2
+00:00:02,789 --> 00:00:04,076
+It’s so relaxed.

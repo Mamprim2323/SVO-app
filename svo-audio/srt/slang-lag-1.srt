@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:01,705
+I lost because of the lag,
+
+2
+00:00:01,905 --> 00:00:03,245
+not because I’m bad!

@@ -30215,6 +30215,1122 @@
    "native": false,
    "voice": "en-US-JennyNeural",
    "rate": "-15%"
+  },
+  {
+   "id": "slang-no-worries-w",
+   "kind": "slang",
+   "group": "no-worries",
+   "text": "no worries",
+   "pt": "sem problema; tudo bem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-no-worries-1",
+   "kind": "slang",
+   "group": "no-worries",
+   "text": "“Sorry I’m late!” “No worries, we just sat down.”",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-hang-out-w",
+   "kind": "slang",
+   "group": "hang-out",
+   "text": "hang out",
+   "pt": "passar um tempo juntos, sem grande plano",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-hang-out-1",
+   "kind": "slang",
+   "group": "hang-out",
+   "text": "Do you want to hang out after work on Friday?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-catch-up-w",
+   "kind": "slang",
+   "group": "catch-up",
+   "text": "catch up",
+   "pt": "colocar a conversa em dia",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-catch-up-1",
+   "kind": "slang",
+   "group": "catch-up",
+   "text": "We should grab a coffee and catch up sometime.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-grab-a-bite-w",
+   "kind": "slang",
+   "group": "grab-a-bite",
+   "text": "grab a bite",
+   "pt": "comer alguma coisa rápida",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-grab-a-bite-1",
+   "kind": "slang",
+   "group": "grab-a-bite",
+   "text": "Do you want to grab a bite before the movie?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-i-m-beat-w",
+   "kind": "slang",
+   "group": "i-m-beat",
+   "text": "I’m beat",
+   "pt": "estou exausto",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-i-m-beat-1",
+   "kind": "slang",
+   "group": "i-m-beat",
+   "text": "I’m beat. I think I’ll just go to bed early tonight.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-hit-the-sack-w",
+   "kind": "slang",
+   "group": "hit-the-sack",
+   "text": "hit the sack",
+   "pt": "ir dormir",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-hit-the-sack-1",
+   "kind": "slang",
+   "group": "hit-the-sack",
+   "text": "It’s almost midnight. I’m going to hit the sack.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-a-piece-of-cake-w",
+   "kind": "slang",
+   "group": "a-piece-of-cake",
+   "text": "a piece of cake",
+   "pt": "moleza; algo muito fácil",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-a-piece-of-cake-1",
+   "kind": "slang",
+   "group": "a-piece-of-cake",
+   "text": "The test was a piece of cake. I finished in twenty minutes.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-my-bad-w",
+   "kind": "slang",
+   "group": "my-bad",
+   "text": "my bad",
+   "pt": "foi mal; minha culpa",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-my-bad-1",
+   "kind": "slang",
+   "group": "my-bad",
+   "text": "Oh, my bad. I thought that seat was free.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-bummer-w",
+   "kind": "slang",
+   "group": "bummer",
+   "text": "bummer",
+   "pt": "que chato; que pena",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-bummer-1",
+   "kind": "slang",
+   "group": "bummer",
+   "text": "You missed the concert? What a bummer.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-chill-out-w",
+   "kind": "slang",
+   "group": "chill-out",
+   "text": "chill out",
+   "pt": "relaxar; se acalmar",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-chill-out-1",
+   "kind": "slang",
+   "group": "chill-out",
+   "text": "Just chill out. We have plenty of time.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-i-m-down-w",
+   "kind": "slang",
+   "group": "i-m-down",
+   "text": "I’m down",
+   "pt": "topo; por mim, tudo bem",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-i-m-down-1",
+   "kind": "slang",
+   "group": "i-m-down",
+   "text": "Pizza tonight? Yeah, I’m down.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-for-real-w",
+   "kind": "slang",
+   "group": "for-real",
+   "text": "for real",
+   "pt": "sério?; de verdade",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-for-real-1",
+   "kind": "slang",
+   "group": "for-real",
+   "text": "You got the job? For real?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-dude-w",
+   "kind": "slang",
+   "group": "dude",
+   "text": "dude",
+   "pt": "cara; mano",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-dude-1",
+   "kind": "slang",
+   "group": "dude",
+   "text": "Dude, you won’t believe what just happened.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-gonna-w",
+   "kind": "slang",
+   "group": "gonna",
+   "text": "gonna",
+   "pt": "vou (contração de going to)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-gonna-1",
+   "kind": "slang",
+   "group": "gonna",
+   "text": "I’m gonna call her tonight and explain everything.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-a-buck-w",
+   "kind": "slang",
+   "group": "a-buck",
+   "text": "a buck",
+   "pt": "um dólar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-a-buck-1",
+   "kind": "slang",
+   "group": "a-buck",
+   "text": "That jacket only cost me fifty bucks.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-wiped-out-w",
+   "kind": "slang",
+   "group": "wiped-out",
+   "text": "wiped out",
+   "pt": "acabado; sem energia",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-wiped-out-1",
+   "kind": "slang",
+   "group": "wiped-out",
+   "text": "After the hike, we were completely wiped out.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-ghost-w",
+   "kind": "slang",
+   "group": "ghost",
+   "text": "ghost",
+   "pt": "sumir sem dar resposta",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-ghost-1",
+   "kind": "slang",
+   "group": "ghost",
+   "text": "He ghosted me after our second date.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-vibe-w",
+   "kind": "slang",
+   "group": "vibe",
+   "text": "vibe",
+   "pt": "clima; energia de um lugar ou pessoa",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-vibe-1",
+   "kind": "slang",
+   "group": "vibe",
+   "text": "I love the vibe of this place. It’s so relaxed.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-no-cap-w",
+   "kind": "slang",
+   "group": "no-cap",
+   "text": "no cap",
+   "pt": "sem mentira; é sério",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-no-cap-1",
+   "kind": "slang",
+   "group": "no-cap",
+   "text": "That was the best burger I’ve ever had, no cap.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-salty-w",
+   "kind": "slang",
+   "group": "salty",
+   "text": "salty",
+   "pt": "irritado ou ressentido (por algo pequeno)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-salty-1",
+   "kind": "slang",
+   "group": "salty",
+   "text": "He’s still salty about losing the match.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-gg-w",
+   "kind": "slang",
+   "group": "gg",
+   "text": "GG",
+   "pt": "boa partida (good game)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-gg-1",
+   "kind": "slang",
+   "group": "gg",
+   "text": "GG, that was a close one!",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-noob-w",
+   "kind": "slang",
+   "group": "noob",
+   "text": "noob",
+   "pt": "novato, principiante",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-noob-1",
+   "kind": "slang",
+   "group": "noob",
+   "text": "Don’t worry. Everyone is a noob at the beginning.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-lag-w",
+   "kind": "slang",
+   "group": "lag",
+   "text": "lag",
+   "pt": "atraso de conexão; travamento",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-lag-1",
+   "kind": "slang",
+   "group": "lag",
+   "text": "I lost because of the lag, not because I’m bad!",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-grind-w",
+   "kind": "slang",
+   "group": "grind",
+   "text": "grind",
+   "pt": "repetir tarefas por muito tempo para evoluir",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-grind-1",
+   "kind": "slang",
+   "group": "grind",
+   "text": "I’ve been grinding for hours to reach level fifty.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-afk-w",
+   "kind": "slang",
+   "group": "afk",
+   "text": "AFK",
+   "pt": "fora do teclado (away from keyboard)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-afk-1",
+   "kind": "slang",
+   "group": "afk",
+   "text": "Give me five minutes. I’m going to be AFK.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-clutch-w",
+   "kind": "slang",
+   "group": "clutch",
+   "text": "clutch",
+   "pt": "decisivo, que salva na hora certa",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-clutch-1",
+   "kind": "slang",
+   "group": "clutch",
+   "text": "That last shot was so clutch!",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-nerf-w",
+   "kind": "slang",
+   "group": "nerf",
+   "text": "nerf",
+   "pt": "enfraquecer (um personagem ou item)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-nerf-1",
+   "kind": "slang",
+   "group": "nerf",
+   "text": "They nerfed my favorite character in the new update.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-troll-w",
+   "kind": "slang",
+   "group": "troll",
+   "text": "troll",
+   "pt": "provocar de propósito na internet",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-troll-1",
+   "kind": "slang",
+   "group": "troll",
+   "text": "Don’t feed the trolls. Just ignore their comments.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-binge-watch-w",
+   "kind": "slang",
+   "group": "binge-watch",
+   "text": "binge-watch",
+   "pt": "maratonar (uma série)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-binge-watch-1",
+   "kind": "slang",
+   "group": "binge-watch",
+   "text": "I binge-watched the whole season in two days.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-dm-w",
+   "kind": "slang",
+   "group": "dm",
+   "text": "DM",
+   "pt": "mensagem direta; mandar mensagem privada",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-dm-1",
+   "kind": "slang",
+   "group": "dm",
+   "text": "Just DM me the details and I’ll check.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-tl-dr-w",
+   "kind": "slang",
+   "group": "tl-dr",
+   "text": "TL;DR",
+   "pt": "resumindo (too long; didn’t read)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-tl-dr-1",
+   "kind": "slang",
+   "group": "tl-dr",
+   "text": "TL;DR: the meeting is moved to Thursday.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-irl-w",
+   "kind": "slang",
+   "group": "irl",
+   "text": "IRL",
+   "pt": "na vida real (in real life)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-irl-1",
+   "kind": "slang",
+   "group": "irl",
+   "text": "We’ve only talked online. We’ve never met IRL.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-fomo-w",
+   "kind": "slang",
+   "group": "fomo",
+   "text": "FOMO",
+   "pt": "medo de ficar de fora",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-fomo-1",
+   "kind": "slang",
+   "group": "fomo",
+   "text": "I only went to the party because of FOMO.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-cringe-w",
+   "kind": "slang",
+   "group": "cringe",
+   "text": "cringe",
+   "pt": "vergonha alheia; algo constrangedor",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-cringe-1",
+   "kind": "slang",
+   "group": "cringe",
+   "text": "That video was so cringe. I couldn’t finish it.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-flex-w",
+   "kind": "slang",
+   "group": "flex",
+   "text": "flex",
+   "pt": "se exibir; ostentar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-flex-1",
+   "kind": "slang",
+   "group": "flex",
+   "text": "He’s always flexing his new watch on social media.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-touch-base-w",
+   "kind": "slang",
+   "group": "touch-base",
+   "text": "touch base",
+   "pt": "dar um alô; alinhar rapidamente",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-touch-base-1",
+   "kind": "slang",
+   "group": "touch-base",
+   "text": "Let’s touch base on Friday to see where we are.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-circle-back-w",
+   "kind": "slang",
+   "group": "circle-back",
+   "text": "circle back",
+   "pt": "retomar o assunto depois",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-circle-back-1",
+   "kind": "slang",
+   "group": "circle-back",
+   "text": "I’ll circle back with you after the meeting.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-heads-up-w",
+   "kind": "slang",
+   "group": "heads-up",
+   "text": "heads-up",
+   "pt": "aviso antecipado",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-heads-up-1",
+   "kind": "slang",
+   "group": "heads-up",
+   "text": "Just a quick heads-up: the client moved the call to 3 p.m.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-ballpark-w",
+   "kind": "slang",
+   "group": "ballpark",
+   "text": "ballpark",
+   "pt": "estimativa aproximada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-ballpark-1",
+   "kind": "slang",
+   "group": "ballpark",
+   "text": "Can you give me a ballpark figure for the budget?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-on-the-same-page-w",
+   "kind": "slang",
+   "group": "on-the-same-page",
+   "text": "on the same page",
+   "pt": "alinhados; com o mesmo entendimento",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-on-the-same-page-1",
+   "kind": "slang",
+   "group": "on-the-same-page",
+   "text": "Let’s make sure we’re all on the same page before we start.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-loop-in-w",
+   "kind": "slang",
+   "group": "loop-in",
+   "text": "loop in",
+   "pt": "incluir alguém na conversa",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-loop-in-1",
+   "kind": "slang",
+   "group": "loop-in",
+   "text": "I’ll loop you in on the email thread.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-bandwidth-w",
+   "kind": "slang",
+   "group": "bandwidth",
+   "text": "bandwidth",
+   "pt": "tempo e energia disponíveis",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-bandwidth-1",
+   "kind": "slang",
+   "group": "bandwidth",
+   "text": "I don’t have the bandwidth to take on another project right now.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-ping-w",
+   "kind": "slang",
+   "group": "ping",
+   "text": "ping",
+   "pt": "dar um toque; mandar mensagem rápida",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-ping-1",
+   "kind": "slang",
+   "group": "ping",
+   "text": "Ping me when you’re free and we’ll go over it.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-take-it-offline-w",
+   "kind": "slang",
+   "group": "take-it-offline",
+   "text": "take it offline",
+   "pt": "discutir fora da reunião",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-take-it-offline-1",
+   "kind": "slang",
+   "group": "take-it-offline",
+   "text": "This is getting long. Let’s take it offline.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-deep-dive-w",
+   "kind": "slang",
+   "group": "deep-dive",
+   "text": "deep dive",
+   "pt": "análise aprofundada",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-deep-dive-1",
+   "kind": "slang",
+   "group": "deep-dive",
+   "text": "We’ll do a deep dive into the numbers next week.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-a-no-brainer-w",
+   "kind": "slang",
+   "group": "a-no-brainer",
+   "text": "a no-brainer",
+   "pt": "decisão óbvia e fácil",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-a-no-brainer-1",
+   "kind": "slang",
+   "group": "a-no-brainer",
+   "text": "Taking the job was a no-brainer.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-push-back-w",
+   "kind": "slang",
+   "group": "push-back",
+   "text": "push back",
+   "pt": "resistir; contestar",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-push-back-1",
+   "kind": "slang",
+   "group": "push-back",
+   "text": "The client pushed back on the deadline.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-nail-it-w",
+   "kind": "slang",
+   "group": "nail-it",
+   "text": "nail it",
+   "pt": "mandar bem; acertar em cheio",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-nail-it-1",
+   "kind": "slang",
+   "group": "nail-it",
+   "text": "You totally nailed that presentation!",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-swamped-w",
+   "kind": "slang",
+   "group": "swamped",
+   "text": "swamped",
+   "pt": "atolado de trabalho",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-swamped-1",
+   "kind": "slang",
+   "group": "swamped",
+   "text": "I’m swamped this week. Can we talk on Monday?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-knackered-w",
+   "kind": "slang",
+   "group": "knackered",
+   "text": "knackered",
+   "pt": "exausto",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-knackered-1",
+   "kind": "slang",
+   "group": "knackered",
+   "text": "I’m absolutely knackered after that flight.",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-gutted-w",
+   "kind": "slang",
+   "group": "gutted",
+   "text": "gutted",
+   "pt": "arrasado; muito decepcionado",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-gutted-1",
+   "kind": "slang",
+   "group": "gutted",
+   "text": "I was gutted when we lost the final.",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-cheers-w",
+   "kind": "slang",
+   "group": "cheers",
+   "text": "cheers",
+   "pt": "valeu; obrigado (e também: saúde!)",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-cheers-1",
+   "kind": "slang",
+   "group": "cheers",
+   "text": "Cheers for the lift, mate!",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-mate-w",
+   "kind": "slang",
+   "group": "mate",
+   "text": "mate",
+   "pt": "amigo; parceiro",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-mate-1",
+   "kind": "slang",
+   "group": "mate",
+   "text": "Alright, mate? Long time no see.",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-quid-w",
+   "kind": "slang",
+   "group": "quid",
+   "text": "quid",
+   "pt": "libra esterlina",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-quid-1",
+   "kind": "slang",
+   "group": "quid",
+   "text": "It cost me twenty quid.",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-fancy-w",
+   "kind": "slang",
+   "group": "fancy",
+   "text": "fancy",
+   "pt": "ter vontade de; gostar de",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-fancy-1",
+   "kind": "slang",
+   "group": "fancy",
+   "text": "Do you fancy a cup of tea?",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-bloody-w",
+   "kind": "slang",
+   "group": "bloody",
+   "text": "bloody",
+   "pt": "muito (intensificador; palavrão leve)",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-bloody-1",
+   "kind": "slang",
+   "group": "bloody",
+   "text": "It’s bloody freezing today.",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-RyanNeural"
+  },
+  {
+   "id": "slang-cuppa-w",
+   "kind": "slang",
+   "group": "cuppa",
+   "text": "cuppa",
+   "pt": "xícara de chá",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-cuppa-1",
+   "kind": "slang",
+   "group": "cuppa",
+   "text": "Fancy a cuppa while we wait?",
+   "pt": "",
+   "native": false,
+   "voice": "en-GB-SoniaNeural"
+  },
+  {
+   "id": "slang-y-all-w",
+   "kind": "slang",
+   "group": "y-all",
+   "text": "y’all",
+   "pt": "vocês (sul dos EUA)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-y-all-1",
+   "kind": "slang",
+   "group": "y-all",
+   "text": "Are y’all coming to the barbecue on Saturday?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-wicked-w",
+   "kind": "slang",
+   "group": "wicked",
+   "text": "wicked",
+   "pt": "muito; demais (Nova Inglaterra)",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-wicked-1",
+   "kind": "slang",
+   "group": "wicked",
+   "text": "That concert was wicked good.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-hella-w",
+   "kind": "slang",
+   "group": "hella",
+   "text": "hella",
+   "pt": "muito (Califórnia)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-hella-1",
+   "kind": "slang",
+   "group": "hella",
+   "text": "The line was hella long, so we left.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-soda-w",
+   "kind": "slang",
+   "group": "soda",
+   "text": "soda",
+   "pt": "refrigerante",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-soda-1",
+   "kind": "slang",
+   "group": "soda",
+   "text": "Do you want a soda with your pizza?",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "id": "slang-fixin-to-w",
+   "kind": "slang",
+   "group": "fixin-to",
+   "text": "fixin’ to",
+   "pt": "estar prestes a (sul dos EUA)",
+   "native": false,
+   "voice": "en-US-GuyNeural"
+  },
+  {
+   "id": "slang-fixin-to-1",
+   "kind": "slang",
+   "group": "fixin-to",
+   "text": "I’m fixin’ to leave, so say goodbye now.",
+   "pt": "",
+   "native": false,
+   "voice": "en-US-GuyNeural"
   }
  ]
 }

@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:00,942
+After the hike,
+
+2
+00:00:01,142 --> 00:00:02,745
+we were completely wiped out.

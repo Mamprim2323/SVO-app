@@ -1,0 +1,7 @@
+1
+00:00:00,103 --> 00:00:03,326
+Don’t worry. Everyone is a noob at the
+
+2
+00:00:03,289 --> 00:00:03,905
+beginning.
