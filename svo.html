@@ -357,6 +357,7 @@ input[type=range]{min-height:var(--tap)}
 .slchips button{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer;min-height:var(--tap);touch-action:manipulation}
 .slchips button.on{background:var(--accent);color:var(--accent-t);border-color:var(--accent)}
 .slsub{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
+.xwarn{color:var(--coral)}
 .xtitle{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .xtitle small{color:var(--muted);font-weight:600;white-space:nowrap}
 .xerr{border-left:3px solid var(--bad);padding:3px 0 3px 10px;margin:9px 0;font-size:14px;line-height:1.45}
@@ -1679,7 +1680,7 @@ function vsent(s){
   return p;
 }
 function showVocab(){
-  stopAll();st.run++;$("menu").hidden=true;$("vocab").hidden=false;vocabHome();
+  stopAll();st.run++;$("menu").hidden=true;$("vocab").hidden=false;$("vocback").parentNode.style.display="";vocabHome();
 }
 function vocabHome(){
   var box=$("vbox");box.innerHTML="";
@@ -1696,7 +1697,6 @@ function vocabHome(){
   var rv=el("button","main","Revisar palavras anteriores ("+n+")");rv.style.marginTop="10px";rv.onclick=reviewVocab;
   var row=el("div","actions");row.appendChild(rv);box.appendChild(row);
   box.appendChild(el("p","sub","Palavras aprendidas: "+n+" de "+VOCAB.length+". O conjunto muda todos os dias."));
-  try{slangEntry(box)}catch(e){}
 }
 function openWord(i){
   var w=VOCAB[i],box=$("vbox");box.innerHTML="";
@@ -1800,11 +1800,14 @@ function slSay(i,k,sentEl){
   if(vmanifest(id,text)){msay(id,text,null,sentEl);return}
   noAudio();try{say(text,0.85)}catch(e){}
 }
-function slangEntry(box){
-  box.appendChild(el("div","lvh","Gírias / Slangs"));
-  var b=el("button","topic");b.appendChild(el("span",null,"Gírias / Slangs"));b.appendChild(el("small",null,SLANG.length+" expressões"));
-  b.onclick=function(){showSlang()};box.appendChild(b);
+/* entry point from the "Vocabulário e leitura" hub card */
+function openSlangArea(){
+  stopAll();st.run++;
+  ["menu","hub","game"].forEach(function(k){$(k).hidden=true});
+  $("vocab").hidden=false;var tp=$("vocback").parentNode;tp.style.display="none";   /* this screen has its own back button (to the hub) */
+  showSlang();
 }
+function slangStatus(){var n=Object.keys(slLoad().miss).length;return SLANG.length+" expressões"+(n?" · "+n+" p/ refazer":"")}
 function slMatches(){
   var q=SL.q.trim().toLowerCase(),out=[];
   SLANG.forEach(function(s,i){
@@ -1816,8 +1819,8 @@ function slMatches(){
 }
 function showSlang(){
   var box=$("vbox");box.innerHTML="";stopAll();
-  var back=el("button","sec","← Palavras do dia");back.style.cssText="padding:6px 12px;font-size:12px";back.onclick=vocabHome;box.appendChild(back);
-  box.appendChild(el("div","kick","Vocabulário"));
+  var back=el("button","sec","← Vocabulário e leitura");back.style.cssText="padding:6px 12px;font-size:12px";back.onclick=function(){stopAll();showHub("reading")};box.appendChild(back);
+  box.appendChild(el("div","kick","Vocabulário e leitura"));
   box.appendChild(el("h2","h2","Gírias / Slangs"));
   box.appendChild(el("p","sub","Expressões do dia a dia, da internet, do trabalho e de cada região. Cada uma tem significado, exemplo, nota de cuidado e áudio."));
   var inp=document.createElement("input");inp.type="search";inp.placeholder="Buscar gíria, significado ou exemplo";inp.value=SL.q;inp.setAttribute("aria-label","Buscar gírias");inp.id="slq";inp.className="slq";
@@ -3746,7 +3749,8 @@ var HUBS={
  grammar:{t:"Gramática",items:[["✏️","Gramática","Exercícios do A1 ao C1 e treino de ouvir, completar e repetir.",showGram],["📚","Biblioteca","E-books grátis e livros divertidos para começar.",showLib],
   ["📝","Teste de Nível","A1 → C1: 30 questões e shadowing para estimar o seu nível.",function(){SVOExamEngine.level.open()},function(){return SVOExamEngine.level.bestLabel()}],
   ["🏁","Provas por módulo","Iniciantes, A2, B1, B2 e Carreira, com nota de corte de 80%.",function(){SVOExamEngine.modules.open()},function(){return SVOExamEngine.modules.summaryLabel()}]]},
- reading:{t:"Vocabulário e leitura",items:[["🧠","Vocabulário","5 palavras novas por dia, em vários contextos.",showVocab],["📰","Artigos","Leituras em inglês, com trilha lo-fi.",showArt]]},
+ reading:{t:"Vocabulário e leitura",items:[["🧠","Vocabulário","5 palavras novas por dia, em vários contextos.",showVocab],["📰","Artigos","Leituras em inglês, com trilha lo-fi.",showArt],
+  ["💬","Gírias / Slangs","Cotidiano, internet e games, trabalho e regional US/UK, com áudio e exercícios.",openSlangArea,slangStatus]]},
  career:{t:"Carreira",items:[["🗺️","Minha rota",function(){return "Preparação em 7 dias, 10 a 15 minutos por dia · "+Object.keys(PROG.cdays).length+"/7 concluídos"},careerRoute],["🎤","Treino de entrevista",function(){var n=cTrackQ().length;return n+" perguntas da sua trilha em áudio · "+cTrackQ().filter(function(q){return PROG.cq[q.id]}).length+"/"+n+" respondidas"},careerTrain],["💡","Dicas","Cartões curtos sobre antes, durante e depois da entrevista.",careerTips],["🎧","Shadowing de carreira",function(){return "30 frases e 2 entrevistas com duas vozes"+progTxt(CAREER.ph)},careerShadow]]}
 };
 function showHub(k){
@@ -4849,7 +4853,7 @@ function speechSummary(rounds){
    SvoModuleExamsView      Provas por módulo: own list + exam screens, hard 80% cut, own "Melhor" per exam (svo.exams.v1 → mod.<k>)
    Each view keeps its own session in this.S. Neither touches the Gramática topic list: the home cards come from card(). */
 var ACTIVE=null;
-function gx(){$("menu").hidden=true;$("hub").hidden=true;$("gram").hidden=false;$("gramlist").hidden=true;$("gramhead").hidden=true;$("gramex").hidden=false;var b=$("gramex");b.innerHTML="";return b}
+function gx(){$("menu").hidden=true;$("hub").hidden=true;$("game").hidden=true;$("gram").hidden=false;$("gramlist").hidden=true;$("gramhead").hidden=true;$("gramex").hidden=false;var b=$("gramex");b.innerHTML="";return b}
 function inherit(C,P){C.prototype=Object.create(P.prototype);C.prototype.constructor=C;return C}
 function needs(n){return function(){throw new Error("SVOExamSectionBase."+n+"() must be implemented by the subclass")}}
 function ruleBox(title,lines){
@@ -5451,12 +5455,89 @@ function trailSections(){
   return S;
 }
 function trailTotals(S){var d=0,g=0,t=0;S.forEach(function(sec){sec.steps.forEach(function(x){if(x.s==="done")d++;else if(x.s==="doing")g++;else t++})});return {d:d,g:g,t:t,all:d+g+t}}
+/* ---- "Conferência" tab of Minha trilha: a read-only status panel. It is NOT part of the trail steps, so the progress percentages are unchanged. ---- */
+function tcRow(box,label,val,cls){var l=el("div","xline");l.appendChild(el("span",null,label));l.appendChild(el("b",cls||null,val));box.appendChild(l)}
+function tcCard(panel,title){var d=el("div","rule");d.appendChild(el("b",null,title));panel.appendChild(d);return d}
+function tcBtn(row,label,fn,main){var b=el("button",main?"main":"sec",label);b.onclick=fn;row.appendChild(b);return b}
+function slAudioCheck(){
+  var total=0,ok=0,miss=[],stale=[],paths={},loaded=!!(MANIFEST&&MANIFEST.items);
+  SLANG.forEach(function(s,i){[[-1,s[0]],[0,slEx(i)]].forEach(function(a){
+    var id=slId(i,a[0]),it=loaded&&MANIFEST.items[id];total++;
+    if(!it||!it.audio)miss.push(id);else if(it.h!==fnv(a[1]))stale.push(id);else{ok++;paths[it.audio]=1}
+  })});
+  return {total:total,ok:ok,miss:miss,stale:stale,paths:Object.keys(paths),loaded:loaded};
+}
+function slProbe(paths,onProgress,onDone){
+  var i=0,done=0,bad=[];
+  function head(u){
+    return fetch(u,{method:"HEAD",cache:"no-store"}).then(function(r){
+      if(r.ok)return true;
+      if(r.status===405||r.status===501)return fetch(u,{headers:{Range:"bytes=0-0"},cache:"no-store"}).then(function(g){return g.ok||g.status===206});
+      return false;
+    }).catch(function(){return false});
+  }
+  function next(){
+    if(i>=paths.length){if(done>=paths.length)onDone(bad);return}
+    var p=paths[i++];
+    head(MBASE+p).then(function(ok){if(!ok)bad.push(p);done++;onProgress(done,paths.length);next()});
+  }
+  if(!paths.length){onDone(bad);return}
+  for(var k=0;k<Math.min(6,paths.length);k++)next();
+}
+function trailCheck(panel){
+  var E=SVOExamEngine,ex=E.load(),hist=E.histLoad(),row;
+  panel.appendChild(el("div","lvh","Conferência das novidades"));
+  panel.appendChild(el("p","sub","Só leitura. Estes dados não entram nos percentuais da trilha."));
+  /* 1. Teste de Nível and exams */
+  var d=tcCard(panel,"Teste de Nível e Provas por módulo"),lb=E.level.readBest();
+  tcRow(d,"Teste de Nível",lb?lb.label+" · "+lb.pct+"% (melhor)":"ainda não feito",lb?"xok":null);
+  if(ex.level&&ex.level.n)tcRow(d,"Tentativas no teste",String(ex.level.n));
+  E.MODS.forEach(function(m){var b=ex.mod[m.k],has=b&&b.best!=null;tcRow(d,"Prova · "+m.t,has?b.best+"%"+(b.pass?" ✓ aprovada":" · refazer"):"—",has?(b.pass?"xok":"xno"):null)});
+  tcRow(d,"Provas aprovadas",E.modules.passedCount()+"/"+E.MODS.length);
+  var seen={};hist.s.forEach(function(s){(s.ids||[]).forEach(function(x){seen[x]=1})});
+  tcRow(d,"Histórico anti-repetição",hist.s.length+(hist.s.length===1?" sessão":" sessões")+" · "+Object.keys(seen).length+" itens (guarda as 6 últimas)");
+  row=el("div","actions");tcBtn(row,"Abrir Teste de Nível",function(){careerStop();stopAll();E.level.open()});
+  tcBtn(row,"Abrir Provas por módulo",function(){careerStop();stopAll();E.modules.open()});d.appendChild(row);
+  /* 2. slang */
+  var g=tcCard(panel,"Gírias / Slangs"),miss=Object.keys(slLoad().miss).length,au=slAudioCheck();
+  tcRow(g,"Expressões",String(SLANG.length));
+  tcRow(g,"Erros para refazer",miss?String(miss):"nenhum",miss?"xwarn":"xok");
+  if(!au.loaded)tcRow(g,"Áudios no manifest","manifest não carregado (abra por http/https ou gere svo-audio/manifest.js)","xwarn");
+  else{
+    tcRow(g,"Áudios no manifest",au.ok+"/"+au.total+" prontos",au.ok===au.total?"xok":"xwarn");
+    if(au.miss.length)tcRow(g,"Sem áudio no manifest",au.miss.length+": "+au.miss.slice(0,3).join(", ")+(au.miss.length>3?"…":"")+" (rode o generate_svo_audio.py --only slang)","xno");
+    if(au.stale.length)tcRow(g,"Áudio desatualizado",au.stale.length+": o texto mudou depois de gerar o MP3","xwarn");
+  }
+  var res=el("div","sub");res.id="tcprobe";row=el("div","actions");
+  var pb=tcBtn(row,"Testar os MP3 de gírias agora",function(){
+    if(!au.loaded||!au.paths.length){res.textContent="Nada para testar: o manifest não tem áudios de gírias prontos.";return}
+    if(!/^https?:/.test(location.protocol)){res.textContent="O teste de arquivos só funciona por http/https (não por arquivo local).";return}
+    pb.disabled=true;res.textContent="Testando 0/"+au.paths.length+"…";
+    slProbe(au.paths,function(n,t){res.textContent="Testando "+n+"/"+t+"…"},function(bad){
+      pb.disabled=false;res.className=bad.length?"sub xwarn":"sub xok";
+      res.textContent=bad.length?bad.length+" de "+au.paths.length+" MP3 não responderam: "+bad.slice(0,3).join(", ")+(bad.length>3?"…":""):"Todos os "+au.paths.length+" MP3 de gírias responderam.";
+    });
+  });
+  tcBtn(row,"Abrir Gírias / Slangs",function(){careerStop();stopAll();openSlangArea()});g.appendChild(row);g.appendChild(res);
+  /* 3. microphone and audio */
+  var m=tcCard(panel,"Microfone e áudio"),env=micEnv(),tr=0;try{tr=activeTracks()}catch(e){}
+  tcRow(m,"Contexto seguro (HTTPS/localhost)",env.secure?"sim · "+location.protocol.replace(":",""):"não: o navegador pode bloquear o microfone",env.secure?"xok":"xno");
+  tcRow(m,"releaseMic()",typeof releaseMic==="function"?"disponível":"indisponível",typeof releaseMic==="function"?"xok":"xno");
+  tcRow(m,"Microfone aberto agora",tr?tr+" faixa"+(tr>1?"s":"")+" ativa"+(tr>1?"s":""):"fechado",tr?"xwarn":"xok");
+  tcRow(m,"Captura de áudio (getUserMedia)",env.gum?"sim":"não",env.gum?"xok":"xno");
+  tcRow(m,"Gravação (MediaRecorder)",env.mr?"sim":"não",env.mr?"xok":"xwarn");
+  tcRow(m,"Reconhecimento de voz",hasSR()?"sim":"não neste navegador",hasSR()?"xok":"xwarn");
+  tcRow(m,"Volume do app",APPMUTE?"mudo":Math.round(APPVOL*100)+"%");
+  tcRow(m,"Voz do sistema",SYSTEM_VOICE?"ligada":"desligada (só os MP3 gerados)");
+  tcRow(m,"Manifest de áudio",(MANIFEST&&MANIFEST.items)?Object.keys(MANIFEST.items).length+" itens":"não carregado",(MANIFEST&&MANIFEST.items)?"xok":"xwarn");
+}
 var TRAILTAB=null;   /* tab shown in "Minha trilha" (remembered in svo.trailtab; progress data is untouched) */
 function globalTrail(){
   var box=cOpen(showMenu,"Menu"),S=trailSections(),T=trailTotals(S);
   var pct=T.all?Math.round(T.d/T.all*100):0,pctDoing=T.all?Math.round((T.d+T.g)/T.all*100):0;
   if(TRAILTAB==null){try{TRAILTAB=localStorage.getItem("svo.trailtab")}catch(e){}}
-  var cur=-1;S.forEach(function(sec,k){if(sec.t===TRAILTAB)cur=k});
+  var TABS=S.concat([{t:"Conferência",check:true,steps:[]}]);   /* extra read-only tab: not counted in the totals above */
+  var cur=-1;TABS.forEach(function(sec,k){if(sec.t===TRAILTAB)cur=k});
   if(cur<0){   /* first time: open the tab that holds the next step */
     S.forEach(function(sec,k){if(cur<0&&sec.steps.some(function(x){return x.next}))cur=k});
     if(cur<0)cur=0;
@@ -5471,15 +5552,16 @@ function globalTrail(){
   function secStat(sec){var n=sec.steps.filter(function(x){return x.s==="done"}).length,tot=sec.steps.length;return {n:n,tot:tot,p:tot?Math.round(n/tot*100):0}}
   function draw(){
     tabs.innerHTML="";panel.innerHTML="";
-    S.forEach(function(sec,k){
+    TABS.forEach(function(sec,k){
       var st=secStat(sec),b=el("button",(k===cur?"on":"")+(st.n===st.tot&&st.tot?" fin":""));
       b.setAttribute("role","tab");b.setAttribute("aria-selected",k===cur?"true":"false");
-      b.appendChild(document.createTextNode(sec.t));b.appendChild(el("small",null,st.n+"/"+st.tot+" · "+st.p+"%"));
+      b.appendChild(document.createTextNode(sec.t));b.appendChild(el("small",null,sec.check?"status":st.n+"/"+st.tot+" · "+st.p+"%"));
       var tb=el("span","tb"),ti=document.createElement("i");ti.style.width=st.p+"%";tb.appendChild(ti);b.appendChild(tb);
       b.onclick=function(){cur=k;TRAILTAB=sec.t;try{localStorage.setItem("svo.trailtab",sec.t)}catch(e){}draw()};
       tabs.appendChild(b);
     });
-    var sec=S[cur],st=secStat(sec);
+    var sec=TABS[cur],st=secStat(sec);
+    if(sec.check){try{trailCheck(panel)}catch(e){panel.appendChild(el("p","sub","Não consegui montar a conferência."))}try{var on0=tabs.querySelector(".on");if(on0&&on0.scrollIntoView)on0.scrollIntoView({block:"nearest",inline:"center"})}catch(e){}return}
     panel.appendChild(el("div","lvh",sec.t+" · "+st.n+"/"+st.tot+" · "+st.p+"%"));
     var p2=el("div","prog"),i2=document.createElement("i");i2.style.width=st.p+"%";p2.appendChild(i2);panel.appendChild(p2);
     sec.steps.forEach(function(x){
